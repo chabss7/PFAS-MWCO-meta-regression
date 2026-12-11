@@ -1,0 +1,11 @@
+# Python 3.13. Packages for the mixed-effects steps (1 to 4, 6, 7, 12, 13, 16 to 18; step 5 with --skip-bayes).
+# Versions as in requirements.txt.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+patsy==1.0.3
+openpyxl==3.1.5
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.7.0

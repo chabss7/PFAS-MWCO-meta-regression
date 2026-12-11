@@ -1,0 +1,17 @@
+model,validation,status,folds,tuning,seconds_total,R2_logit,MAE_pct,RMSE_logit,median_study_MAE_pct
+Ridge (linear),Repeated random 80:20 (10 repeats),incomplete: 0 of 10 folds,,,,,,,
+Ridge (linear),Study-grouped 5-fold (GroupKFold),incomplete: 0 of 5 folds,,,,,,,
+Ridge (linear),Leave-one-study-out,complete,94.0,"nested, 6 candidate configurations, inner 3-fold",13.096908569335938,0.22199091157986706,8.488003969211064,1.432248594802347,6.796582086805593
+Random forest,Repeated random 80:20 (10 repeats),incomplete: 0 of 10 folds,,,,,,,
+Random forest,Study-grouped 5-fold (GroupKFold),incomplete: 0 of 5 folds,,,,,,,
+Random forest,Leave-one-study-out,complete,94.0,"nested, 6 candidate configurations, inner 3-fold",1357.5163338184357,0.2738950970380948,8.308272525829851,1.3836484290382323,6.012659908656141
+XGBoost,Repeated random 80:20 (10 repeats),incomplete: 0 of 10 folds,,,,,,,
+XGBoost,Study-grouped 5-fold (GroupKFold),incomplete: 0 of 5 folds,,,,,,,
+XGBoost,Leave-one-study-out,complete,94.0,"nested, 8 candidate configurations, inner 3-fold",657.6183738708496,0.2502918538474789,8.525184389972807,1.4059574734034213,6.738895772889936
+SVR (RBF kernel),Repeated random 80:20 (10 repeats),incomplete: 0 of 10 folds,,,,,,,
+SVR (RBF kernel),Study-grouped 5-fold (GroupKFold),incomplete: 0 of 5 folds,,,,,,,
+SVR (RBF kernel),Leave-one-study-out,complete,94.0,"nested, 10 candidate configurations, inner 3-fold",696.5689980983734,0.09737907268077395,9.007900941993025,1.5426903713859776,6.849543662836785
+TabPFN v3.5,Repeated random 80:20 (10 repeats),incomplete: 0 of 10 folds,,,,,,,
+TabPFN v3.5,Study-grouped 5-fold (GroupKFold),incomplete: 0 of 5 folds,,,,,,,
+TabPFN v3.5,Leave-one-study-out,complete,94.0,"none (pretrained, default settings)",4723.071618556976,0.31997820271114885,7.809617517890168,1.339021303377554,6.4880607009542395
+No model (median of all records),any,complete,,,,0.0,9.672435930588636,,

@@ -1,0 +1,66 @@
+item,value
+Database records,6838
+Database studies,135
+Publication years (journal volume),2006 to 2027
+Studies published since 2020,107
+Records from the Tomsovic et al. dataset,2503
+Publications of the Tomsovic et al. dataset (studies with records from it),62
+Records curated in this study,4335
+Publications with curated records,101
+  of which also in the Tomsovic et al. dataset,28
+  of which not in that dataset,73
+NF records,4708
+Adsorptive MF records,936
+RO records,668
+UF records,229
+"Other records (other adsorptive membranes, MF, membrane distillation)",297
+Ceramic membrane records,33
+Ceramic membrane studies,4
+Ceramic membrane records by class,MF (adsorptive) 18; MD (ceramic) 12; MF (ceramic) 2; UF (adsorptive) 1
+Analysis set records,2697
+Analysis set studies,93
+Analysis set: negatively charged records (%),95.66
+Analysis set: PFCA records,1279
+Analysis set: PFSA records,1040
+Analysis set: PFCA and PFSA share (%),85.98
+Analysis set: PFOS records,541
+Analysis set: PFOA records,427
+Analysis set: short-chain records,1059
+Analysis set: short-chain share (%),39.27
+Analysis set: commercial membrane records,1356
+Analysis set: laboratory-made membrane records,1341
+Analysis set: feed pH reported as a single value (%),69.11
+Analysis set: records with MWCO as size descriptor,2624
+"Analysis set: MWCO at most 1,000 Da",2363
+Analysis set: MWCO measured in the same study,1517
+Analysis set: MWCO measured in the same study (% of MWCO records),57.81
+Analysis set: MWCO reported for the same commercial membrane in other studies,355
+Analysis set: MWCO cited from earlier work,301
+Analysis set: MWCO manufacturer nominal,274
+Analysis set: MWCO without a verifiable definition,169
+Analysis set: MWCO author estimates from PFAS rejection,8
+"Analysis set: MWCO other bases (bounds, secondary compilations)",0
+Analysis set: ultrapure or model water (%),86.5
+Model B: records of non-anionic compounds,50
+Model B: non-anionic compounds,PFBSAm; PFOAAmS; PFOAB
+Model B: records with feed pH of 3 or below,8
+Model B: polyamide separation layers (%),79.02
+Model B: polyamide or aramid separation layers (%),83.32
+Model B: MWCO by 90% rejection criterion,1278
+Model B: MWCO by 90% rejection criterion (%),98.23
+Model B: probe (polyethylene glycol or other neutral solute) not distinguished,1172
+Model B: probe not distinguished (%),90.08
+"Tomsovic records changed (rejection > 0.5 pp, censoring, zeta, feed pH or concentration)",1731
+Tomsovic records changed (%),69.16
+Rejection differs by more than 0.5 percentage points: records,225
+  studies,25
+Rejection differs by more than 5 percentage points: records,16
+  studies ,6
+Recoded as censored lower bounds,340
+Zeta potential differs by more than 1 mV,884
+Zeta potential added,111
+Feed pH differs (more than 0.01),361
+Feed pH removed,137
+Feed concentration differs (more than 1%),361
+Feed concentration removed,246
+MWCO added (not in the supporting dataset),2295

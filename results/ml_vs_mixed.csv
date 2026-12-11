@@ -1,0 +1,11 @@
+Model,Validation,Records,Studies,"R2 (logit, pooled)",MAE (%-points)
+Mixed model A (fixed part),Study-grouped 5-fold,2355,83,0.19768214487635727,7.217418933220799
+Mixed model A (fixed part),Leave-one-study-out,2355,83,0.20378947854026375,7.140830279530367
+Ridge (linear),Study-grouped 5-fold,2355,83,0.1697978484553656,7.471656521324592
+Ridge (linear),Leave-one-study-out,2355,83,0.1646824691354274,7.7150964517456835
+Random forest,Study-grouped 5-fold,2355,83,0.20022018956922427,7.056588594389458
+Random forest,Leave-one-study-out,2355,83,0.2553990247980188,6.8251226909619405
+XGBoost,Study-grouped 5-fold,2355,83,0.14050731944238315,7.343020030854564
+XGBoost,Leave-one-study-out,2355,83,0.1922999636544801,7.165726704335362
+SVR (RBF kernel),Study-grouped 5-fold,2355,83,0.09142488809012883,7.613203210675783
+SVR (RBF kernel),Leave-one-study-out,2355,83,0.1260871093394179,7.7639971940009955

@@ -1,0 +1,56 @@
+ML model,PFAS,Model B MWCO at median prediction (95% CI),"ML 90% boundary, reference curve","ML 90% boundary, partial dependence",ML boundary over grouped folds,ML MWCO dependence (logit per log10 unit),Boundary inside model B CI,Dependence inside model B slope CI
+Ridge (linear),PFBA,190 (130 to 270),210,180,160 to 260,1.02,True,False
+Ridge (linear),PFPeA,250 (190 to 360),360,, to ,1.02,False,False
+Ridge (linear),PFHxA,330 (250 to 470),600,510,580 to 700,1.02,False,False
+Ridge (linear),HFPO-DA (GenX),350 (270 to 490),660,560,640 to 760,1.02,False,False
+Ridge (linear),PFHpA,420 (330 to 610),970,, to ,1.02,False,False
+Ridge (linear),PFOA,530 (410 to 840),"1,500","1,300","1,300 to >2000",1.02,False,False
+Ridge (linear),PFNA,"660 (500 to 1,100)",>2000,, to ,1.02,False,False
+Ridge (linear),PFDA,"800 (590 to 1,400)",>2000,, to ,1.02,False,False
+Ridge (linear),PFBS,250 (170 to 390),350,300,290 to 450,1.02,True,False
+Ridge (linear),PFHxS,400 (290 to 660),910,770,"810 to 1,200",1.02,False,False
+Ridge (linear),PFOS,"610 (410 to 1,100)",>2000,"1,900","1,800 to >2000",1.02,False,False
+Random forest,PFBA,190 (130 to 270),210,220,<80 to 250,2.55,True,True
+Random forest,PFPeA,250 (190 to 360),210,, to ,2.45,True,True
+Random forest,PFHxA,330 (250 to 470),490,480,440 to 610,1.79,False,False
+Random forest,HFPO-DA (GenX),350 (270 to 490),480,510,440 to 720,1.94,True,False
+Random forest,PFHpA,420 (330 to 610),480,, to ,2.09,True,False
+Random forest,PFOA,530 (410 to 840),510,"1,000","470 to 1,900",1.85,True,False
+Random forest,PFNA,"660 (500 to 1,100)","1,900",, to ,1.77,False,False
+Random forest,PFDA,"800 (590 to 1,400)",>2000,, to ,0.56,False,False
+Random forest,PFBS,250 (170 to 390),230,240,<80 to 250,2.5,True,True
+Random forest,PFHxS,400 (290 to 660),490,470,330 to 510,1.94,True,False
+Random forest,PFOS,"610 (410 to 1,100)","1,900","1,800",970 to >2000,1.14,False,False
+XGBoost,PFBA,190 (130 to 270),210,220,200 to 270,1.66,True,False
+XGBoost,PFPeA,250 (190 to 360),210,, to ,1.77,True,False
+XGBoost,PFHxA,330 (250 to 470),400,400,390 to 560,1.71,True,False
+XGBoost,HFPO-DA (GenX),350 (270 to 490),500,500,410 to >2000,1.7,False,False
+XGBoost,PFHpA,420 (330 to 610),410,, to ,1.67,True,False
+XGBoost,PFOA,530 (410 to 840),530,500,420 to >2000,1.61,True,False
+XGBoost,PFNA,"660 (500 to 1,100)","1,900",, to ,1.82,False,False
+XGBoost,PFDA,"800 (590 to 1,400)","2,000",, to ,1.04,False,False
+XGBoost,PFBS,250 (170 to 390),220,240,220 to 280,1.9,True,False
+XGBoost,PFHxS,400 (290 to 660),520,460,"440 to 1,900",1.7,True,False
+XGBoost,PFOS,"610 (410 to 1,100)","2,000","1,800","1,000 to >2000",1.3,False,False
+SVR (RBF kernel),PFBA,190 (130 to 270),250,180,140 to 300,1.65,True,False
+SVR (RBF kernel),PFPeA,250 (190 to 360),390,, to ,1.66,False,False
+SVR (RBF kernel),PFHxA,330 (250 to 470),570,400,430 to 860,1.67,False,False
+SVR (RBF kernel),HFPO-DA (GenX),350 (270 to 490),600,410,450 to 920,1.67,False,False
+SVR (RBF kernel),PFHpA,420 (330 to 610),830,, to ,1.67,False,False
+SVR (RBF kernel),PFOA,530 (410 to 840),"1,200",810,"1,000 to 2,000",1.67,False,False
+SVR (RBF kernel),PFNA,"660 (500 to 1,100)","1,700",, to ,1.67,False,False
+SVR (RBF kernel),PFDA,"800 (590 to 1,400)",>2000,, to ,1.66,False,False
+SVR (RBF kernel),PFBS,250 (170 to 390),360,250,200 to 510,1.65,True,False
+SVR (RBF kernel),PFHxS,400 (290 to 660),780,540,"590 to 1,300",1.66,False,False
+SVR (RBF kernel),PFOS,"610 (410 to 1,100)","1,600","1,100","1,200 to >2000",1.66,False,False
+TabPFN v3.5,PFBA,190 (130 to 270),<80,<80,<80 to 140,1.07,False,False
+TabPFN v3.5,PFPeA,250 (190 to 360),150,, to ,1.04,False,False
+TabPFN v3.5,PFHxA,330 (250 to 470),390,980,350 to >2000,1.0,True,False
+TabPFN v3.5,HFPO-DA (GenX),350 (270 to 490),620,>2000,440 to >2000,1.03,False,False
+TabPFN v3.5,PFHpA,420 (330 to 610),420,, to ,1.06,True,False
+TabPFN v3.5,PFOA,530 (410 to 840),"1,900","1,900",750 to >2000,1.06,False,False
+TabPFN v3.5,PFNA,"660 (500 to 1,100)",>2000,, to ,1.07,False,False
+TabPFN v3.5,PFDA,"800 (590 to 1,400)",>2000,, to ,0.78,False,False
+TabPFN v3.5,PFBS,250 (170 to 390),180,170,<80 to 260,1.18,True,False
+TabPFN v3.5,PFHxS,400 (290 to 660),700,960,"480 to 1,100",1.05,False,False
+TabPFN v3.5,PFOS,"610 (410 to 1,100)",>2000,>2000,>2000 to >2000,0.65,False,False

@@ -1,0 +1,5 @@
+item,records,studies,median,q25,q75,records_below_1,studies_below_1,estimate,se,studies_with_1_log_range,lo,hi,studies_increase,studies_decrease,conc_min_ugL,conc_max_ugL,PFOA_90
+model B: feed concentration (ug/L),1040.0,35.0,100.0,50.0,100.0,34.0,2.0,,,,,,,,,,
+model B plus log10 feed concentration: coefficient,1040.0,35.0,,,,,,0.19487521884601897,0.06815520132168003,3.0,,,,,,,
+within membrane and PFAS: effect per log10 feed concentration,901.0,25.0,,,,,,0.17868977872468086,0.07602315191463258,,0.02178570483764189,0.3355938526117198,17.0,8.0,0.03989000000000001,1000000.0,
+design MWCO factor if the within-membrane effect held over 3 log units,,,,,,,,0.6796212622929605,,,,,,,,,361.3077437186487

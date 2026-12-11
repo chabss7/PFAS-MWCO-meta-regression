@@ -1,0 +1,13 @@
+Component,Share_pct,Alone_pct,model,records,studies
+Size (ratio),13.19927624679619,23.01547790647015,A,2355,83
+Chain length and head group,11.65620363032672,21.459487525421753,A,2355,83
+"Electrostatic (charge class, feed pH, pH_miss)",8.292236312343102,8.622910029373408,A,2355,83
+Fixed effects total (marginal R2),33.14771618946602,,A,2355,83
+Between-study (random intercept),32.43767165030629,,A,2355,83
+Within-study residual,34.414612160227705,,A,2355,83
+Size (ratio),19.915039719328885,35.160835694624964,B,1301,36
+Chain length and head group,18.76845610495731,34.00779065884422,B,1301,36
+"Electrostatic (charge class, feed pH, pH_miss)",8.450519828875949,9.469930591886067,B,1301,36
+Fixed effects total (marginal R2),47.13401565316214,,B,1301,36
+Between-study (random intercept),21.931120597267537,,B,1301,36
+Within-study residual,30.93486374957033,,B,1301,36

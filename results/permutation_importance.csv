@@ -1,0 +1,2401 @@
+model,fold,feature,repeat,dR2
+Ridge (linear),0,mw,0,-0.03315467431128816
+Ridge (linear),0,mw,1,-0.010950412587713232
+Ridge (linear),0,mw,2,-0.017082469456577765
+Ridge (linear),0,mw,3,-0.004776617852543685
+Ridge (linear),0,mw,4,-0.030244822648412106
+Ridge (linear),0,mw,5,-0.003246992396809145
+Ridge (linear),0,mw,6,-0.0015200482227725187
+Ridge (linear),0,mw,7,-0.007709108020330868
+Ridge (linear),0,mw,8,-0.011707698389304522
+Ridge (linear),0,mw,9,-0.011072320307849992
+Ridge (linear),0,MW_g_mol,0,0.1526915669377238
+Ridge (linear),0,MW_g_mol,1,0.15297219668661188
+Ridge (linear),0,MW_g_mol,2,0.16686491953284321
+Ridge (linear),0,MW_g_mol,3,0.1490679230908173
+Ridge (linear),0,MW_g_mol,4,0.17336531277652079
+Ridge (linear),0,MW_g_mol,5,0.16538312870188032
+Ridge (linear),0,MW_g_mol,6,0.16833625509178896
+Ridge (linear),0,MW_g_mol,7,0.13368899799581435
+Ridge (linear),0,MW_g_mol,8,0.1654159860299409
+Ridge (linear),0,MW_g_mol,9,0.15431708810491385
+Ridge (linear),0,carbon_number,0,0.12689874087287356
+Ridge (linear),0,carbon_number,1,0.12009634503794198
+Ridge (linear),0,carbon_number,2,0.1330864168103082
+Ridge (linear),0,carbon_number,3,0.10546331339130066
+Ridge (linear),0,carbon_number,4,0.11232340663553686
+Ridge (linear),0,carbon_number,5,0.11358699898362301
+Ridge (linear),0,carbon_number,6,0.11773741089670275
+Ridge (linear),0,carbon_number,7,0.11499517044448027
+Ridge (linear),0,carbon_number,8,0.12451153264454407
+Ridge (linear),0,carbon_number,9,0.10312425103806522
+Ridge (linear),0,PFSA,0,-7.85893991916975e-06
+Ridge (linear),0,PFSA,1,0.0006849685001178996
+Ridge (linear),0,PFSA,2,0.0014762394136512702
+Ridge (linear),0,PFSA,3,-0.00041707696059301025
+Ridge (linear),0,PFSA,4,0.0018672800542410828
+Ridge (linear),0,PFSA,5,0.0008182380734429451
+Ridge (linear),0,PFSA,6,-0.0012593763866786123
+Ridge (linear),0,PFSA,7,0.0021727609966352146
+Ridge (linear),0,PFSA,8,-0.00030221368065852516
+Ridge (linear),0,PFSA,9,0.001868231999294645
+Ridge (linear),0,mz,0,0.026667468471634814
+Ridge (linear),0,mz,1,0.022278055548094367
+Ridge (linear),0,mz,2,0.02352880019851178
+Ridge (linear),0,mz,3,0.023742106187042755
+Ridge (linear),0,mz,4,0.03725184403294535
+Ridge (linear),0,mz,5,0.01764205392719065
+Ridge (linear),0,mz,6,0.03830312622091647
+Ridge (linear),0,mz,7,0.040481340494034956
+Ridge (linear),0,mz,8,0.03915043826675568
+Ridge (linear),0,mz,9,0.02517447000519424
+Ridge (linear),0,feed_pH,0,0.04107163944933978
+Ridge (linear),0,feed_pH,1,0.044048144458520566
+Ridge (linear),0,feed_pH,2,0.05537266779314576
+Ridge (linear),0,feed_pH,3,0.04383196005300882
+Ridge (linear),0,feed_pH,4,0.05494881706216426
+Ridge (linear),0,feed_pH,5,0.04305148325833952
+Ridge (linear),0,feed_pH,6,0.04021507095814836
+Ridge (linear),0,feed_pH,7,0.06401026906014584
+Ridge (linear),0,feed_pH,8,0.048304386120881504
+Ridge (linear),0,feed_pH,9,0.04926757240495483
+Ridge (linear),0,ionic_strength_mM,0,-0.002138887982726212
+Ridge (linear),0,ionic_strength_mM,1,-0.003900445815815168
+Ridge (linear),0,ionic_strength_mM,2,0.004787335649466207
+Ridge (linear),0,ionic_strength_mM,3,6.070777976818764e-05
+Ridge (linear),0,ionic_strength_mM,4,-0.0006854192555004746
+Ridge (linear),0,ionic_strength_mM,5,-0.000788543144731868
+Ridge (linear),0,ionic_strength_mM,6,-0.0033257744283439195
+Ridge (linear),0,ionic_strength_mM,7,-0.008954163875105503
+Ridge (linear),0,ionic_strength_mM,8,-0.011141241228940224
+Ridge (linear),0,ionic_strength_mM,9,-0.00711052671445922
+Ridge (linear),0,divalent_cation_mM,0,-0.006087225005552921
+Ridge (linear),0,divalent_cation_mM,1,0.00016084683424077983
+Ridge (linear),0,divalent_cation_mM,2,-0.0020796173525396977
+Ridge (linear),0,divalent_cation_mM,3,-0.003697119889408129
+Ridge (linear),0,divalent_cation_mM,4,-0.0035215349309879462
+Ridge (linear),0,divalent_cation_mM,5,-0.006285603136737317
+Ridge (linear),0,divalent_cation_mM,6,-0.0060672938254162645
+Ridge (linear),0,divalent_cation_mM,7,-0.012669364671418992
+Ridge (linear),0,divalent_cation_mM,8,-0.012957634597846712
+Ridge (linear),0,divalent_cation_mM,9,-0.003392706359957587
+Ridge (linear),0,pressure_bar,0,-0.07245582429692077
+Ridge (linear),0,pressure_bar,1,-0.0713653924615627
+Ridge (linear),0,pressure_bar,2,-0.0734443532266853
+Ridge (linear),0,pressure_bar,3,-0.07135375463471916
+Ridge (linear),0,pressure_bar,4,-0.06793884708622733
+Ridge (linear),0,pressure_bar,5,-0.0655091738914314
+Ridge (linear),0,pressure_bar,6,-0.08534009839876866
+Ridge (linear),0,pressure_bar,7,-0.06657827689133711
+Ridge (linear),0,pressure_bar,8,-0.060743744351375195
+Ridge (linear),0,pressure_bar,9,-0.07228945132843412
+Ridge (linear),0,feed_conc_ug_L,0,0.03126608430031752
+Ridge (linear),0,feed_conc_ug_L,1,0.029573495525016646
+Ridge (linear),0,feed_conc_ug_L,2,0.03220723872070652
+Ridge (linear),0,feed_conc_ug_L,3,0.030411948677761536
+Ridge (linear),0,feed_conc_ug_L,4,0.02793849611857946
+Ridge (linear),0,feed_conc_ug_L,5,0.036800594099551165
+Ridge (linear),0,feed_conc_ug_L,6,0.024994255397096876
+Ridge (linear),0,feed_conc_ug_L,7,0.03437632674953439
+Ridge (linear),0,feed_conc_ug_L,8,0.03493431512073153
+Ridge (linear),0,feed_conc_ug_L,9,0.03165739435293413
+Ridge (linear),0,DOC_mg_L,0,-0.021790106606526582
+Ridge (linear),0,DOC_mg_L,1,-0.016877783456232476
+Ridge (linear),0,DOC_mg_L,2,-0.021326146332575346
+Ridge (linear),0,DOC_mg_L,3,-0.02388522436141738
+Ridge (linear),0,DOC_mg_L,4,-0.017820180414582665
+Ridge (linear),0,DOC_mg_L,5,-0.019651443724829076
+Ridge (linear),0,DOC_mg_L,6,-0.01795132396040444
+Ridge (linear),0,DOC_mg_L,7,-0.02143977249425033
+Ridge (linear),0,DOC_mg_L,8,-0.02255196282153038
+Ridge (linear),0,DOC_mg_L,9,-0.02303575738310404
+Ridge (linear),0,PWP_LMH_bar,0,0.0060924121138127285
+Ridge (linear),0,PWP_LMH_bar,1,0.005683231520438592
+Ridge (linear),0,PWP_LMH_bar,2,0.005114526685569221
+Ridge (linear),0,PWP_LMH_bar,3,0.005745479086821104
+Ridge (linear),0,PWP_LMH_bar,4,0.004684508293420264
+Ridge (linear),0,PWP_LMH_bar,5,0.0040977733127682825
+Ridge (linear),0,PWP_LMH_bar,6,0.005934873326002399
+Ridge (linear),0,PWP_LMH_bar,7,0.004033316881599469
+Ridge (linear),0,PWP_LMH_bar,8,0.006095373633242418
+Ridge (linear),0,PWP_LMH_bar,9,0.005390476989589943
+Ridge (linear),1,mw,0,0.06602097087738934
+Ridge (linear),1,mw,1,0.05519834427374204
+Ridge (linear),1,mw,2,0.05629250114276385
+Ridge (linear),1,mw,3,0.05496859203306392
+Ridge (linear),1,mw,4,0.05471481938842648
+Ridge (linear),1,mw,5,0.05352044522980537
+Ridge (linear),1,mw,6,0.055748939263838726
+Ridge (linear),1,mw,7,0.06347980957580979
+Ridge (linear),1,mw,8,0.0527769029193802
+Ridge (linear),1,mw,9,0.07040916678423115
+Ridge (linear),1,MW_g_mol,0,0.12133159723358877
+Ridge (linear),1,MW_g_mol,1,0.14979363317440408
+Ridge (linear),1,MW_g_mol,2,0.142301167819203
+Ridge (linear),1,MW_g_mol,3,0.13158693807285948
+Ridge (linear),1,MW_g_mol,4,0.1507275234295984
+Ridge (linear),1,MW_g_mol,5,0.15195393409769598
+Ridge (linear),1,MW_g_mol,6,0.16598597861474873
+Ridge (linear),1,MW_g_mol,7,0.16993045902995463
+Ridge (linear),1,MW_g_mol,8,0.11435289428750328
+Ridge (linear),1,MW_g_mol,9,0.13098625299118383
+Ridge (linear),1,carbon_number,0,0.15229370623136573
+Ridge (linear),1,carbon_number,1,0.13914563813134573
+Ridge (linear),1,carbon_number,2,0.1376646151753672
+Ridge (linear),1,carbon_number,3,0.125477435418065
+Ridge (linear),1,carbon_number,4,0.12347744630503388
+Ridge (linear),1,carbon_number,5,0.1544264989988937
+Ridge (linear),1,carbon_number,6,0.13762327709565592
+Ridge (linear),1,carbon_number,7,0.1349645304768099
+Ridge (linear),1,carbon_number,8,0.17407372685943134
+Ridge (linear),1,carbon_number,9,0.13282674641431347
+Ridge (linear),1,PFSA,0,-0.0020455261386084223
+Ridge (linear),1,PFSA,1,-0.0022581386896036726
+Ridge (linear),1,PFSA,2,-0.002423015254083838
+Ridge (linear),1,PFSA,3,7.712444851315503e-05
+Ridge (linear),1,PFSA,4,0.00021850105269338727
+Ridge (linear),1,PFSA,5,0.0015686478430968487
+Ridge (linear),1,PFSA,6,-0.0015704632514790262
+Ridge (linear),1,PFSA,7,0.00047746075696519785
+Ridge (linear),1,PFSA,8,-0.0009570613698346442
+Ridge (linear),1,PFSA,9,-0.003531715368875088
+Ridge (linear),1,mz,0,0.008932077424519735
+Ridge (linear),1,mz,1,0.008055687406112177
+Ridge (linear),1,mz,2,0.0034824191297933016
+Ridge (linear),1,mz,3,0.0023061332213532015
+Ridge (linear),1,mz,4,0.004831697499456888
+Ridge (linear),1,mz,5,0.006610867743961135
+Ridge (linear),1,mz,6,0.0056224784017797624
+Ridge (linear),1,mz,7,0.0032914749207596516
+Ridge (linear),1,mz,8,0.005616571856085328
+Ridge (linear),1,mz,9,0.0053760865731048435
+Ridge (linear),1,feed_pH,0,-0.0015995174669788392
+Ridge (linear),1,feed_pH,1,-0.011788794137287617
+Ridge (linear),1,feed_pH,2,-0.0006285818629920836
+Ridge (linear),1,feed_pH,3,-0.02678567867105064
+Ridge (linear),1,feed_pH,4,-0.017268252325393196
+Ridge (linear),1,feed_pH,5,-0.03618121292857068
+Ridge (linear),1,feed_pH,6,-0.019034487689369106
+Ridge (linear),1,feed_pH,7,-0.0005600416880164882
+Ridge (linear),1,feed_pH,8,-0.004982654673453046
+Ridge (linear),1,feed_pH,9,-0.006081036515022564
+Ridge (linear),1,ionic_strength_mM,0,-0.0039463524219460755
+Ridge (linear),1,ionic_strength_mM,1,-0.0019722294929848116
+Ridge (linear),1,ionic_strength_mM,2,-0.002384986254823085
+Ridge (linear),1,ionic_strength_mM,3,-0.00041306379806294036
+Ridge (linear),1,ionic_strength_mM,4,-0.00260965338403063
+Ridge (linear),1,ionic_strength_mM,5,-0.0034607948386651266
+Ridge (linear),1,ionic_strength_mM,6,-0.002103729054840464
+Ridge (linear),1,ionic_strength_mM,7,-0.002891589863372901
+Ridge (linear),1,ionic_strength_mM,8,-0.0023479694760258907
+Ridge (linear),1,ionic_strength_mM,9,-0.0016352463376563264
+Ridge (linear),1,divalent_cation_mM,0,0.021779379242150676
+Ridge (linear),1,divalent_cation_mM,1,0.026176669300105426
+Ridge (linear),1,divalent_cation_mM,2,0.020234674652607865
+Ridge (linear),1,divalent_cation_mM,3,0.023581771438864085
+Ridge (linear),1,divalent_cation_mM,4,0.03234421361520845
+Ridge (linear),1,divalent_cation_mM,5,0.03693668353683255
+Ridge (linear),1,divalent_cation_mM,6,0.03202434780170105
+Ridge (linear),1,divalent_cation_mM,7,0.03166411199660535
+Ridge (linear),1,divalent_cation_mM,8,0.02808718906888663
+Ridge (linear),1,divalent_cation_mM,9,0.030345074727558097
+Ridge (linear),1,pressure_bar,0,-0.005300885573411351
+Ridge (linear),1,pressure_bar,1,0.009576949565928028
+Ridge (linear),1,pressure_bar,2,0.015207542697403209
+Ridge (linear),1,pressure_bar,3,0.013610586805199332
+Ridge (linear),1,pressure_bar,4,-0.008545796843638431
+Ridge (linear),1,pressure_bar,5,0.0026494533887643223
+Ridge (linear),1,pressure_bar,6,-0.006252576718025926
+Ridge (linear),1,pressure_bar,7,0.009174755980204119
+Ridge (linear),1,pressure_bar,8,0.010912891149481463
+Ridge (linear),1,pressure_bar,9,0.02464726576754006
+Ridge (linear),1,feed_conc_ug_L,0,0.05759551243228744
+Ridge (linear),1,feed_conc_ug_L,1,0.05078491047581646
+Ridge (linear),1,feed_conc_ug_L,2,0.05021858243538835
+Ridge (linear),1,feed_conc_ug_L,3,0.06810845525490516
+Ridge (linear),1,feed_conc_ug_L,4,0.06867434992517263
+Ridge (linear),1,feed_conc_ug_L,5,0.058865406007736154
+Ridge (linear),1,feed_conc_ug_L,6,0.05821093325043403
+Ridge (linear),1,feed_conc_ug_L,7,0.055317576134913504
+Ridge (linear),1,feed_conc_ug_L,8,0.08008367709901443
+Ridge (linear),1,feed_conc_ug_L,9,0.05217122882570191
+Ridge (linear),1,DOC_mg_L,0,0.014557165936966099
+Ridge (linear),1,DOC_mg_L,1,0.015522701915354431
+Ridge (linear),1,DOC_mg_L,2,0.020398388254495914
+Ridge (linear),1,DOC_mg_L,3,0.012946539387335476
+Ridge (linear),1,DOC_mg_L,4,0.011665325679076854
+Ridge (linear),1,DOC_mg_L,5,0.014345937106409301
+Ridge (linear),1,DOC_mg_L,6,0.008924142879867647
+Ridge (linear),1,DOC_mg_L,7,0.014247653593287168
+Ridge (linear),1,DOC_mg_L,8,0.007876564806203135
+Ridge (linear),1,DOC_mg_L,9,0.012404037778502186
+Ridge (linear),1,PWP_LMH_bar,0,0.009439279589855465
+Ridge (linear),1,PWP_LMH_bar,1,0.004534543865978069
+Ridge (linear),1,PWP_LMH_bar,2,0.00949997222122867
+Ridge (linear),1,PWP_LMH_bar,3,0.003744492361032803
+Ridge (linear),1,PWP_LMH_bar,4,0.00953715496505203
+Ridge (linear),1,PWP_LMH_bar,5,0.009096689159239557
+Ridge (linear),1,PWP_LMH_bar,6,0.00586056157354875
+Ridge (linear),1,PWP_LMH_bar,7,0.0027659103721249245
+Ridge (linear),1,PWP_LMH_bar,8,0.006509724586984844
+Ridge (linear),1,PWP_LMH_bar,9,0.0018311338859202664
+Ridge (linear),2,mw,0,0.3660132187931876
+Ridge (linear),2,mw,1,0.4011355815322396
+Ridge (linear),2,mw,2,0.3034468937545233
+Ridge (linear),2,mw,3,0.332946409547627
+Ridge (linear),2,mw,4,0.3210266323756533
+Ridge (linear),2,mw,5,0.34619976105035744
+Ridge (linear),2,mw,6,0.2761817468057314
+Ridge (linear),2,mw,7,0.324726205083533
+Ridge (linear),2,mw,8,0.3754863759364483
+Ridge (linear),2,mw,9,0.33942881293107796
+Ridge (linear),2,MW_g_mol,0,0.07530846513970968
+Ridge (linear),2,MW_g_mol,1,0.08366730882245033
+Ridge (linear),2,MW_g_mol,2,0.06431811306546076
+Ridge (linear),2,MW_g_mol,3,0.06446169307257243
+Ridge (linear),2,MW_g_mol,4,0.08349869840330182
+Ridge (linear),2,MW_g_mol,5,0.0746288118840649
+Ridge (linear),2,MW_g_mol,6,0.056189714936513036
+Ridge (linear),2,MW_g_mol,7,0.07336843100905288
+Ridge (linear),2,MW_g_mol,8,0.07693416943488363
+Ridge (linear),2,MW_g_mol,9,0.045006143563719014
+Ridge (linear),2,carbon_number,0,0.05694788503518766
+Ridge (linear),2,carbon_number,1,0.029245299904056665
+Ridge (linear),2,carbon_number,2,0.05680072608445097
+Ridge (linear),2,carbon_number,3,0.04648341515976384
+Ridge (linear),2,carbon_number,4,0.05046425460256654
+Ridge (linear),2,carbon_number,5,0.044753391516532126
+Ridge (linear),2,carbon_number,6,0.04645169465847743
+Ridge (linear),2,carbon_number,7,0.05213590801965029
+Ridge (linear),2,carbon_number,8,0.0437352124152206
+Ridge (linear),2,carbon_number,9,0.03413550100312557
+Ridge (linear),2,PFSA,0,6.859199138620209e-05
+Ridge (linear),2,PFSA,1,-1.697059554217617e-06
+Ridge (linear),2,PFSA,2,-8.15080829309478e-05
+Ridge (linear),2,PFSA,3,-0.00019279012548822916
+Ridge (linear),2,PFSA,4,5.8466529745726525e-05
+Ridge (linear),2,PFSA,5,8.311429012197724e-05
+Ridge (linear),2,PFSA,6,-0.00018212338508560855
+Ridge (linear),2,PFSA,7,-2.574747176575798e-07
+Ridge (linear),2,PFSA,8,-0.00015616460759804163
+Ridge (linear),2,PFSA,9,4.388733028082292e-05
+Ridge (linear),2,mz,0,0.05554064871534381
+Ridge (linear),2,mz,1,0.03535274699504953
+Ridge (linear),2,mz,2,0.0800396560533253
+Ridge (linear),2,mz,3,0.05037370185634782
+Ridge (linear),2,mz,4,0.05438474913410951
+Ridge (linear),2,mz,5,0.06612266616544449
+Ridge (linear),2,mz,6,0.06770323659678568
+Ridge (linear),2,mz,7,0.04436367724468426
+Ridge (linear),2,mz,8,0.040467953562391856
+Ridge (linear),2,mz,9,0.04896757566544119
+Ridge (linear),2,feed_pH,0,0.05097403390850441
+Ridge (linear),2,feed_pH,1,0.048116187438442926
+Ridge (linear),2,feed_pH,2,0.04821748663646075
+Ridge (linear),2,feed_pH,3,0.05733889459788977
+Ridge (linear),2,feed_pH,4,0.060616776545181605
+Ridge (linear),2,feed_pH,5,0.04598732389114346
+Ridge (linear),2,feed_pH,6,0.040425104004515044
+Ridge (linear),2,feed_pH,7,0.06445343199506193
+Ridge (linear),2,feed_pH,8,0.04937484820073412
+Ridge (linear),2,feed_pH,9,0.041530552222704076
+Ridge (linear),2,ionic_strength_mM,0,-0.0006456686101110609
+Ridge (linear),2,ionic_strength_mM,1,-0.0025590648267822536
+Ridge (linear),2,ionic_strength_mM,2,-0.00353461104119579
+Ridge (linear),2,ionic_strength_mM,3,-0.00180854145446796
+Ridge (linear),2,ionic_strength_mM,4,-0.0030658069800192367
+Ridge (linear),2,ionic_strength_mM,5,-0.002015298764004414
+Ridge (linear),2,ionic_strength_mM,6,-0.002408357149962348
+Ridge (linear),2,ionic_strength_mM,7,-0.0021335925790879617
+Ridge (linear),2,ionic_strength_mM,8,-0.0014226781139087263
+Ridge (linear),2,ionic_strength_mM,9,-0.0008013857658238921
+Ridge (linear),2,divalent_cation_mM,0,-0.001417274552934611
+Ridge (linear),2,divalent_cation_mM,1,-0.0020799361653964787
+Ridge (linear),2,divalent_cation_mM,2,-0.0015887599831309052
+Ridge (linear),2,divalent_cation_mM,3,-0.002265664757686192
+Ridge (linear),2,divalent_cation_mM,4,-0.0008894399468832859
+Ridge (linear),2,divalent_cation_mM,5,-0.0037096481489329314
+Ridge (linear),2,divalent_cation_mM,6,-0.001834776845010766
+Ridge (linear),2,divalent_cation_mM,7,-0.001163672967412821
+Ridge (linear),2,divalent_cation_mM,8,-0.001259303672410672
+Ridge (linear),2,divalent_cation_mM,9,0.0015887085280821278
+Ridge (linear),2,pressure_bar,0,-0.048386949002826696
+Ridge (linear),2,pressure_bar,1,-0.03991746665635598
+Ridge (linear),2,pressure_bar,2,-0.04512523254352241
+Ridge (linear),2,pressure_bar,3,-0.041088324002413135
+Ridge (linear),2,pressure_bar,4,-0.04254261595038067
+Ridge (linear),2,pressure_bar,5,-0.03910414533662798
+Ridge (linear),2,pressure_bar,6,-0.03814095486798719
+Ridge (linear),2,pressure_bar,7,-0.039284354947603184
+Ridge (linear),2,pressure_bar,8,-0.03660406373402414
+Ridge (linear),2,pressure_bar,9,-0.04037182732076949
+Ridge (linear),2,feed_conc_ug_L,0,0.0038925117060650827
+Ridge (linear),2,feed_conc_ug_L,1,0.002117905610363069
+Ridge (linear),2,feed_conc_ug_L,2,0.004091216524914398
+Ridge (linear),2,feed_conc_ug_L,3,-0.0001125623707778356
+Ridge (linear),2,feed_conc_ug_L,4,0.0012541095460395502
+Ridge (linear),2,feed_conc_ug_L,5,0.00290651873665726
+Ridge (linear),2,feed_conc_ug_L,6,0.0031254659308380672
+Ridge (linear),2,feed_conc_ug_L,7,0.00035394851451731046
+Ridge (linear),2,feed_conc_ug_L,8,0.0023160523638500186
+Ridge (linear),2,feed_conc_ug_L,9,0.0008490316252725005
+Ridge (linear),2,DOC_mg_L,0,-0.08281915931985817
+Ridge (linear),2,DOC_mg_L,1,-0.06934695279491565
+Ridge (linear),2,DOC_mg_L,2,-0.06887930828799371
+Ridge (linear),2,DOC_mg_L,3,-0.0631085492252984
+Ridge (linear),2,DOC_mg_L,4,-0.07241107459878948
+Ridge (linear),2,DOC_mg_L,5,-0.07680437800308626
+Ridge (linear),2,DOC_mg_L,6,-0.08066768572830496
+Ridge (linear),2,DOC_mg_L,7,-0.06895395147195882
+Ridge (linear),2,DOC_mg_L,8,-0.06517974522206749
+Ridge (linear),2,DOC_mg_L,9,-0.07371505508086185
+Ridge (linear),2,PWP_LMH_bar,0,-0.06896297105033156
+Ridge (linear),2,PWP_LMH_bar,1,-0.06241874121090507
+Ridge (linear),2,PWP_LMH_bar,2,-0.06959528361498124
+Ridge (linear),2,PWP_LMH_bar,3,-0.07564996893801612
+Ridge (linear),2,PWP_LMH_bar,4,-0.061526072708542934
+Ridge (linear),2,PWP_LMH_bar,5,-0.06080030954576621
+Ridge (linear),2,PWP_LMH_bar,6,-0.06095405479242044
+Ridge (linear),2,PWP_LMH_bar,7,-0.06775712702205738
+Ridge (linear),2,PWP_LMH_bar,8,-0.06310796369710936
+Ridge (linear),2,PWP_LMH_bar,9,-0.06408418294527984
+Ridge (linear),3,mw,0,0.4344628617705223
+Ridge (linear),3,mw,1,0.3846055194993242
+Ridge (linear),3,mw,2,0.4384845631837774
+Ridge (linear),3,mw,3,0.44507647304597653
+Ridge (linear),3,mw,4,0.46237431225559
+Ridge (linear),3,mw,5,0.3913061247513129
+Ridge (linear),3,mw,6,0.45144284417393854
+Ridge (linear),3,mw,7,0.4451948101001527
+Ridge (linear),3,mw,8,0.46631656279919553
+Ridge (linear),3,mw,9,0.43997452736242615
+Ridge (linear),3,MW_g_mol,0,0.017682711940029017
+Ridge (linear),3,MW_g_mol,1,0.007725011134915083
+Ridge (linear),3,MW_g_mol,2,0.0010398976357693934
+Ridge (linear),3,MW_g_mol,3,0.027509665863672206
+Ridge (linear),3,MW_g_mol,4,0.03288936964958633
+Ridge (linear),3,MW_g_mol,5,0.011962657950565503
+Ridge (linear),3,MW_g_mol,6,0.014242304618915735
+Ridge (linear),3,MW_g_mol,7,-0.0011081028132754467
+Ridge (linear),3,MW_g_mol,8,-0.003646991176569969
+Ridge (linear),3,MW_g_mol,9,0.005974347479594799
+Ridge (linear),3,carbon_number,0,0.027863768800235778
+Ridge (linear),3,carbon_number,1,-0.0011914908240004962
+Ridge (linear),3,carbon_number,2,0.02213986357853781
+Ridge (linear),3,carbon_number,3,0.01684888855619182
+Ridge (linear),3,carbon_number,4,0.012697937548113658
+Ridge (linear),3,carbon_number,5,-0.0008454988036638023
+Ridge (linear),3,carbon_number,6,-0.016524590020222885
+Ridge (linear),3,carbon_number,7,0.014884413007588027
+Ridge (linear),3,carbon_number,8,0.018736594370800108
+Ridge (linear),3,carbon_number,9,0.00047687303610655096
+Ridge (linear),3,PFSA,0,0.00020754562722691272
+Ridge (linear),3,PFSA,1,0.00042063895950772423
+Ridge (linear),3,PFSA,2,0.00026671406880551807
+Ridge (linear),3,PFSA,3,0.00043487257869989637
+Ridge (linear),3,PFSA,4,0.0011584172765607414
+Ridge (linear),3,PFSA,5,0.0004113347720761107
+Ridge (linear),3,PFSA,6,0.00046219492893895264
+Ridge (linear),3,PFSA,7,0.0002402207999468997
+Ridge (linear),3,PFSA,8,0.000514369783629065
+Ridge (linear),3,PFSA,9,0.0006850503792897866
+Ridge (linear),3,mz,0,-0.0061444984613024944
+Ridge (linear),3,mz,1,-0.008904241713661776
+Ridge (linear),3,mz,2,-0.012147249282477013
+Ridge (linear),3,mz,3,-0.01298903746539759
+Ridge (linear),3,mz,4,-0.005913699633548819
+Ridge (linear),3,mz,5,-0.003757473196762562
+Ridge (linear),3,mz,6,-0.011994795255455215
+Ridge (linear),3,mz,7,-0.0020821458062681986
+Ridge (linear),3,mz,8,-0.011831761889778747
+Ridge (linear),3,mz,9,-0.00938428567623062
+Ridge (linear),3,feed_pH,0,0.005325936237796092
+Ridge (linear),3,feed_pH,1,0.006370428965468911
+Ridge (linear),3,feed_pH,2,-0.0035590042853144155
+Ridge (linear),3,feed_pH,3,0.008601189883016613
+Ridge (linear),3,feed_pH,4,0.010409356062634711
+Ridge (linear),3,feed_pH,5,0.011907280208026672
+Ridge (linear),3,feed_pH,6,0.011381000133078079
+Ridge (linear),3,feed_pH,7,0.005241078319417114
+Ridge (linear),3,feed_pH,8,0.008813541172383643
+Ridge (linear),3,feed_pH,9,0.012559054378850631
+Ridge (linear),3,ionic_strength_mM,0,0.0011511411224311985
+Ridge (linear),3,ionic_strength_mM,1,0.0018816833886715623
+Ridge (linear),3,ionic_strength_mM,2,0.0034643896287775977
+Ridge (linear),3,ionic_strength_mM,3,-0.003345882023682911
+Ridge (linear),3,ionic_strength_mM,4,-0.0007816683905386146
+Ridge (linear),3,ionic_strength_mM,5,0.001403961571574408
+Ridge (linear),3,ionic_strength_mM,6,0.0010604019922485497
+Ridge (linear),3,ionic_strength_mM,7,0.0018141800134415798
+Ridge (linear),3,ionic_strength_mM,8,0.004310569569010214
+Ridge (linear),3,ionic_strength_mM,9,0.0009244618955818185
+Ridge (linear),3,divalent_cation_mM,0,0.0016233512863975674
+Ridge (linear),3,divalent_cation_mM,1,0.0030935408146668397
+Ridge (linear),3,divalent_cation_mM,2,0.0020835055621827303
+Ridge (linear),3,divalent_cation_mM,3,0.0012378572340845384
+Ridge (linear),3,divalent_cation_mM,4,0.0011448785767602665
+Ridge (linear),3,divalent_cation_mM,5,-0.00018559745411195205
+Ridge (linear),3,divalent_cation_mM,6,0.0028527731373415577
+Ridge (linear),3,divalent_cation_mM,7,0.0016033668214221475
+Ridge (linear),3,divalent_cation_mM,8,-0.00027959450829972976
+Ridge (linear),3,divalent_cation_mM,9,0.0020015382277517313
+Ridge (linear),3,pressure_bar,0,-0.0032697035257356344
+Ridge (linear),3,pressure_bar,1,0.0008845774030660225
+Ridge (linear),3,pressure_bar,2,-0.0025906417658712044
+Ridge (linear),3,pressure_bar,3,-0.0010029077734461378
+Ridge (linear),3,pressure_bar,4,-0.003371596637405494
+Ridge (linear),3,pressure_bar,5,-0.0009091090785915412
+Ridge (linear),3,pressure_bar,6,-0.0027104416754182292
+Ridge (linear),3,pressure_bar,7,-0.0022901316742403033
+Ridge (linear),3,pressure_bar,8,-0.0011582405629775305
+Ridge (linear),3,pressure_bar,9,-0.0019148157654184095
+Ridge (linear),3,feed_conc_ug_L,0,-0.004493520595291289
+Ridge (linear),3,feed_conc_ug_L,1,-0.009150155724294562
+Ridge (linear),3,feed_conc_ug_L,2,-0.010458948817972491
+Ridge (linear),3,feed_conc_ug_L,3,-0.012750201335385958
+Ridge (linear),3,feed_conc_ug_L,4,0.0065632705526685875
+Ridge (linear),3,feed_conc_ug_L,5,0.002516433286206876
+Ridge (linear),3,feed_conc_ug_L,6,-0.019508864734094633
+Ridge (linear),3,feed_conc_ug_L,7,-0.018772579414097157
+Ridge (linear),3,feed_conc_ug_L,8,-0.026094132199067088
+Ridge (linear),3,feed_conc_ug_L,9,-0.007214551152963433
+Ridge (linear),3,DOC_mg_L,0,0.0018815144549680918
+Ridge (linear),3,DOC_mg_L,1,0.0001651239510108704
+Ridge (linear),3,DOC_mg_L,2,0.0006794457800927134
+Ridge (linear),3,DOC_mg_L,3,0.0006257968664735714
+Ridge (linear),3,DOC_mg_L,4,0.0011977588756419966
+Ridge (linear),3,DOC_mg_L,5,0.0018417914489019527
+Ridge (linear),3,DOC_mg_L,6,0.001685384982402005
+Ridge (linear),3,DOC_mg_L,7,0.0017212476904273633
+Ridge (linear),3,DOC_mg_L,8,0.00023670334365377688
+Ridge (linear),3,DOC_mg_L,9,0.002083243398964707
+Ridge (linear),3,PWP_LMH_bar,0,-0.0032215702720029826
+Ridge (linear),3,PWP_LMH_bar,1,-0.0003658251274490931
+Ridge (linear),3,PWP_LMH_bar,2,-0.0014133158657850808
+Ridge (linear),3,PWP_LMH_bar,3,-0.0037526454657644814
+Ridge (linear),3,PWP_LMH_bar,4,-0.001953471928583861
+Ridge (linear),3,PWP_LMH_bar,5,-0.003910711364852548
+Ridge (linear),3,PWP_LMH_bar,6,0.0005347534577646584
+Ridge (linear),3,PWP_LMH_bar,7,-0.002525585240474304
+Ridge (linear),3,PWP_LMH_bar,8,-0.002292020345957879
+Ridge (linear),3,PWP_LMH_bar,9,-0.0005851854707017434
+Ridge (linear),4,mw,0,0.385280992186784
+Ridge (linear),4,mw,1,0.36200544484091857
+Ridge (linear),4,mw,2,0.42179470067001523
+Ridge (linear),4,mw,3,0.3404411428214972
+Ridge (linear),4,mw,4,0.42045112741455803
+Ridge (linear),4,mw,5,0.35864800669643715
+Ridge (linear),4,mw,6,0.4299879187400665
+Ridge (linear),4,mw,7,0.3917947514216479
+Ridge (linear),4,mw,8,0.4026478573673501
+Ridge (linear),4,mw,9,0.3760440636029626
+Ridge (linear),4,MW_g_mol,0,0.06408388661492104
+Ridge (linear),4,MW_g_mol,1,0.054805979134577965
+Ridge (linear),4,MW_g_mol,2,0.07301839806849675
+Ridge (linear),4,MW_g_mol,3,0.056999896330547806
+Ridge (linear),4,MW_g_mol,4,0.0405034608979129
+Ridge (linear),4,MW_g_mol,5,0.0783535276484465
+Ridge (linear),4,MW_g_mol,6,0.07227328347855655
+Ridge (linear),4,MW_g_mol,7,0.052880292384926975
+Ridge (linear),4,MW_g_mol,8,0.07218204616227908
+Ridge (linear),4,MW_g_mol,9,0.06773707911444826
+Ridge (linear),4,carbon_number,0,0.04090845423827805
+Ridge (linear),4,carbon_number,1,0.03468656985970908
+Ridge (linear),4,carbon_number,2,0.04848432079998177
+Ridge (linear),4,carbon_number,3,0.03777883919844616
+Ridge (linear),4,carbon_number,4,0.0375064397395235
+Ridge (linear),4,carbon_number,5,0.03482413251932137
+Ridge (linear),4,carbon_number,6,0.030795297315474923
+Ridge (linear),4,carbon_number,7,0.04342596145166122
+Ridge (linear),4,carbon_number,8,0.06060638347696379
+Ridge (linear),4,carbon_number,9,0.04829046209980559
+Ridge (linear),4,PFSA,0,1.0615314227302441e-05
+Ridge (linear),4,PFSA,1,6.068414869719874e-06
+Ridge (linear),4,PFSA,2,2.6482140403905063e-06
+Ridge (linear),4,PFSA,3,-3.1222576859502027e-06
+Ridge (linear),4,PFSA,4,-4.314547487727083e-06
+Ridge (linear),4,PFSA,5,5.138743194965656e-06
+Ridge (linear),4,PFSA,6,1.0844167193435617e-05
+Ridge (linear),4,PFSA,7,-1.4178921992069604e-07
+Ridge (linear),4,PFSA,8,-5.144820235392089e-06
+Ridge (linear),4,PFSA,9,8.50290004383858e-06
+Ridge (linear),4,mz,0,0.014082841436260818
+Ridge (linear),4,mz,1,0.02984264323002972
+Ridge (linear),4,mz,2,0.016725759851014654
+Ridge (linear),4,mz,3,0.03181157617215502
+Ridge (linear),4,mz,4,0.018364916008896115
+Ridge (linear),4,mz,5,0.022740443056052162
+Ridge (linear),4,mz,6,0.011436989627887195
+Ridge (linear),4,mz,7,0.015113018703687864
+Ridge (linear),4,mz,8,0.010208797275833348
+Ridge (linear),4,mz,9,0.02080697909080842
+Ridge (linear),4,feed_pH,0,0.029758628190076575
+Ridge (linear),4,feed_pH,1,0.026432037822989862
+Ridge (linear),4,feed_pH,2,0.02791587499487813
+Ridge (linear),4,feed_pH,3,0.036843260477399165
+Ridge (linear),4,feed_pH,4,0.03243501755392331
+Ridge (linear),4,feed_pH,5,0.039762857766304505
+Ridge (linear),4,feed_pH,6,0.03631558140396507
+Ridge (linear),4,feed_pH,7,0.021823349806340042
+Ridge (linear),4,feed_pH,8,0.03024120317207679
+Ridge (linear),4,feed_pH,9,0.031233975584947005
+Ridge (linear),4,ionic_strength_mM,0,0.01976866183935333
+Ridge (linear),4,ionic_strength_mM,1,0.04203724400618469
+Ridge (linear),4,ionic_strength_mM,2,0.04581083719705925
+Ridge (linear),4,ionic_strength_mM,3,0.03345636923645978
+Ridge (linear),4,ionic_strength_mM,4,0.013241121901985675
+Ridge (linear),4,ionic_strength_mM,5,0.023965347328171793
+Ridge (linear),4,ionic_strength_mM,6,0.00802888334362839
+Ridge (linear),4,ionic_strength_mM,7,0.0051198006816902675
+Ridge (linear),4,ionic_strength_mM,8,0.01815693832588472
+Ridge (linear),4,ionic_strength_mM,9,0.00271972098568829
+Ridge (linear),4,divalent_cation_mM,0,0.007822983793557947
+Ridge (linear),4,divalent_cation_mM,1,0.00401336425045884
+Ridge (linear),4,divalent_cation_mM,2,0.015266361208390311
+Ridge (linear),4,divalent_cation_mM,3,-0.0018854409995475718
+Ridge (linear),4,divalent_cation_mM,4,0.00020330917886290933
+Ridge (linear),4,divalent_cation_mM,5,0.00022442472455397322
+Ridge (linear),4,divalent_cation_mM,6,0.0075612753382000575
+Ridge (linear),4,divalent_cation_mM,7,0.005791911997288235
+Ridge (linear),4,divalent_cation_mM,8,0.0014194506195891465
+Ridge (linear),4,divalent_cation_mM,9,0.008914775939642183
+Ridge (linear),4,pressure_bar,0,-0.040837019357879534
+Ridge (linear),4,pressure_bar,1,-0.045042460839074816
+Ridge (linear),4,pressure_bar,2,-0.04747694228839783
+Ridge (linear),4,pressure_bar,3,-0.034524743942836444
+Ridge (linear),4,pressure_bar,4,-0.05601741970327534
+Ridge (linear),4,pressure_bar,5,-0.05801102354843857
+Ridge (linear),4,pressure_bar,6,-0.05825125453525193
+Ridge (linear),4,pressure_bar,7,-0.05092291315332653
+Ridge (linear),4,pressure_bar,8,-0.046189550862673845
+Ridge (linear),4,pressure_bar,9,-0.05393693442691383
+Ridge (linear),4,feed_conc_ug_L,0,0.012399755431617865
+Ridge (linear),4,feed_conc_ug_L,1,0.0028127516488066773
+Ridge (linear),4,feed_conc_ug_L,2,0.0021978655256741364
+Ridge (linear),4,feed_conc_ug_L,3,0.004262100011177883
+Ridge (linear),4,feed_conc_ug_L,4,0.006404182533790381
+Ridge (linear),4,feed_conc_ug_L,5,0.006356494138474056
+Ridge (linear),4,feed_conc_ug_L,6,0.006044059692931536
+Ridge (linear),4,feed_conc_ug_L,7,-0.0020436082112262888
+Ridge (linear),4,feed_conc_ug_L,8,0.006530037173543057
+Ridge (linear),4,feed_conc_ug_L,9,0.0049217104309250415
+Ridge (linear),4,DOC_mg_L,0,-0.0023702497360367225
+Ridge (linear),4,DOC_mg_L,1,-0.0009849432854759366
+Ridge (linear),4,DOC_mg_L,2,-0.0014052328787370616
+Ridge (linear),4,DOC_mg_L,3,-0.0016882671943836414
+Ridge (linear),4,DOC_mg_L,4,-0.0027533632263636587
+Ridge (linear),4,DOC_mg_L,5,-0.002609376112216011
+Ridge (linear),4,DOC_mg_L,6,-0.00146117629732756
+Ridge (linear),4,DOC_mg_L,7,-0.0017598041474021775
+Ridge (linear),4,DOC_mg_L,8,-0.001154068439790712
+Ridge (linear),4,DOC_mg_L,9,-0.0017246220274445
+Ridge (linear),4,PWP_LMH_bar,0,-0.009032393091928825
+Ridge (linear),4,PWP_LMH_bar,1,-0.016296603320696157
+Ridge (linear),4,PWP_LMH_bar,2,-0.016604062160914146
+Ridge (linear),4,PWP_LMH_bar,3,-0.03386006628656302
+Ridge (linear),4,PWP_LMH_bar,4,-0.007332629631843224
+Ridge (linear),4,PWP_LMH_bar,5,-0.018932401434041957
+Ridge (linear),4,PWP_LMH_bar,6,-0.0267307384831601
+Ridge (linear),4,PWP_LMH_bar,7,-0.016412111114268435
+Ridge (linear),4,PWP_LMH_bar,8,-0.006673826602478394
+Ridge (linear),4,PWP_LMH_bar,9,-0.014973226999403622
+Random forest,0,mw,0,0.012952268809317546
+Random forest,0,mw,1,0.004020463795345042
+Random forest,0,mw,2,-0.028510952095080144
+Random forest,0,mw,3,0.018420012769165606
+Random forest,0,mw,4,-0.014984799377757652
+Random forest,0,mw,5,-0.02131565810003866
+Random forest,0,mw,6,-0.024445354033459488
+Random forest,0,mw,7,-0.011544146491154095
+Random forest,0,mw,8,-0.0003781534266380504
+Random forest,0,mw,9,-0.0046656100708013515
+Random forest,0,MW_g_mol,0,0.2951832092644042
+Random forest,0,MW_g_mol,1,0.2558368747750055
+Random forest,0,MW_g_mol,2,0.28793106391239
+Random forest,0,MW_g_mol,3,0.24646263604269847
+Random forest,0,MW_g_mol,4,0.25027100996939633
+Random forest,0,MW_g_mol,5,0.294685726389299
+Random forest,0,MW_g_mol,6,0.27776416833887074
+Random forest,0,MW_g_mol,7,0.25427244446585306
+Random forest,0,MW_g_mol,8,0.23887058773247571
+Random forest,0,MW_g_mol,9,0.23930075042642462
+Random forest,0,carbon_number,0,0.11033663150460638
+Random forest,0,carbon_number,1,0.10390080027945048
+Random forest,0,carbon_number,2,0.12216981174789299
+Random forest,0,carbon_number,3,0.12006540261597998
+Random forest,0,carbon_number,4,0.12511177614118074
+Random forest,0,carbon_number,5,0.09181556674425051
+Random forest,0,carbon_number,6,0.12650675937570965
+Random forest,0,carbon_number,7,0.11896074471973017
+Random forest,0,carbon_number,8,0.09461781327371588
+Random forest,0,carbon_number,9,0.12145784973101104
+Random forest,0,PFSA,0,0.009485409794539823
+Random forest,0,PFSA,1,0.007468314934964249
+Random forest,0,PFSA,2,0.008870747263242884
+Random forest,0,PFSA,3,0.01183191545604878
+Random forest,0,PFSA,4,0.01156243685839864
+Random forest,0,PFSA,5,0.010846955664472913
+Random forest,0,PFSA,6,0.007899694633436316
+Random forest,0,PFSA,7,0.01104643090651558
+Random forest,0,PFSA,8,0.01329780446919937
+Random forest,0,PFSA,9,0.01003029407730538
+Random forest,0,mz,0,0.06116982579703689
+Random forest,0,mz,1,0.07887501275526121
+Random forest,0,mz,2,0.0714300861480971
+Random forest,0,mz,3,0.0765143581995843
+Random forest,0,mz,4,0.07244480042728174
+Random forest,0,mz,5,0.06692863378487812
+Random forest,0,mz,6,0.06304541727656665
+Random forest,0,mz,7,0.06623905600484936
+Random forest,0,mz,8,0.07055436773107704
+Random forest,0,mz,9,0.08308442115509851
+Random forest,0,feed_pH,0,0.00976217884271402
+Random forest,0,feed_pH,1,0.026359570930202136
+Random forest,0,feed_pH,2,0.02025569279976558
+Random forest,0,feed_pH,3,0.030664127517491813
+Random forest,0,feed_pH,4,0.036644366868879175
+Random forest,0,feed_pH,5,0.010727004297946707
+Random forest,0,feed_pH,6,0.031222693718304217
+Random forest,0,feed_pH,7,0.030447172244907006
+Random forest,0,feed_pH,8,0.03875717903600284
+Random forest,0,feed_pH,9,0.03871120297360886
+Random forest,0,ionic_strength_mM,0,-0.0037586791946967457
+Random forest,0,ionic_strength_mM,1,0.003934699186373014
+Random forest,0,ionic_strength_mM,2,-0.001602332360585046
+Random forest,0,ionic_strength_mM,3,0.0024043316320621066
+Random forest,0,ionic_strength_mM,4,0.004950944948921343
+Random forest,0,ionic_strength_mM,5,0.0038520427639918697
+Random forest,0,ionic_strength_mM,6,0.01677187220760168
+Random forest,0,ionic_strength_mM,7,-0.004645908912666807
+Random forest,0,ionic_strength_mM,8,-0.004883001761252448
+Random forest,0,ionic_strength_mM,9,-0.006066906080948065
+Random forest,0,divalent_cation_mM,0,-0.009647323660434193
+Random forest,0,divalent_cation_mM,1,-0.010361627862789713
+Random forest,0,divalent_cation_mM,2,-0.008844877243283422
+Random forest,0,divalent_cation_mM,3,-0.009644980521513746
+Random forest,0,divalent_cation_mM,4,-0.007537743171293632
+Random forest,0,divalent_cation_mM,5,-0.007477743306489204
+Random forest,0,divalent_cation_mM,6,-0.006355652733031514
+Random forest,0,divalent_cation_mM,7,-0.014052035309966904
+Random forest,0,divalent_cation_mM,8,-0.006951421728602192
+Random forest,0,divalent_cation_mM,9,-0.008142853956443652
+Random forest,0,pressure_bar,0,-0.019483252798505712
+Random forest,0,pressure_bar,1,-0.020390451543853105
+Random forest,0,pressure_bar,2,-0.01623172959849173
+Random forest,0,pressure_bar,3,-0.022113483518894195
+Random forest,0,pressure_bar,4,-0.022515149465576978
+Random forest,0,pressure_bar,5,-0.01433888763292257
+Random forest,0,pressure_bar,6,-0.0217153147043333
+Random forest,0,pressure_bar,7,-0.022595610749223893
+Random forest,0,pressure_bar,8,-0.021798425300690982
+Random forest,0,pressure_bar,9,-0.02609224702087376
+Random forest,0,feed_conc_ug_L,0,0.006882263145962186
+Random forest,0,feed_conc_ug_L,1,0.013620731254747498
+Random forest,0,feed_conc_ug_L,2,0.007006641215591025
+Random forest,0,feed_conc_ug_L,3,0.005844513153746123
+Random forest,0,feed_conc_ug_L,4,0.008196540104706052
+Random forest,0,feed_conc_ug_L,5,0.01429189612543369
+Random forest,0,feed_conc_ug_L,6,0.00695721623208978
+Random forest,0,feed_conc_ug_L,7,0.005779100036500617
+Random forest,0,feed_conc_ug_L,8,0.014293584269821302
+Random forest,0,feed_conc_ug_L,9,0.0005444716979237096
+Random forest,0,DOC_mg_L,0,-0.0002673733978920678
+Random forest,0,DOC_mg_L,1,-0.002072486723465383
+Random forest,0,DOC_mg_L,2,-0.0005387316222233984
+Random forest,0,DOC_mg_L,3,-0.0022716752909792692
+Random forest,0,DOC_mg_L,4,-0.00012171745662248323
+Random forest,0,DOC_mg_L,5,-0.0011612996913014095
+Random forest,0,DOC_mg_L,6,0.0001589170610462043
+Random forest,0,DOC_mg_L,7,-0.00018122141430065852
+Random forest,0,DOC_mg_L,8,3.563634871395216e-05
+Random forest,0,DOC_mg_L,9,-0.0007183165812664205
+Random forest,0,PWP_LMH_bar,0,0.0067082661827782
+Random forest,0,PWP_LMH_bar,1,0.009605748434165728
+Random forest,0,PWP_LMH_bar,2,0.011875637912636128
+Random forest,0,PWP_LMH_bar,3,0.005526428577424913
+Random forest,0,PWP_LMH_bar,4,-0.0009947113182328104
+Random forest,0,PWP_LMH_bar,5,-0.001674750959842819
+Random forest,0,PWP_LMH_bar,6,-0.004820522360029944
+Random forest,0,PWP_LMH_bar,7,0.008993415813149497
+Random forest,0,PWP_LMH_bar,8,0.0003809599648439965
+Random forest,0,PWP_LMH_bar,9,-0.002493203505825492
+Random forest,1,mw,0,0.07353020456707526
+Random forest,1,mw,1,0.10056258089496917
+Random forest,1,mw,2,0.09408085346980255
+Random forest,1,mw,3,0.07651419804818849
+Random forest,1,mw,4,0.06519138202930264
+Random forest,1,mw,5,0.0715039550636396
+Random forest,1,mw,6,0.05607278606197641
+Random forest,1,mw,7,0.08631593940634286
+Random forest,1,mw,8,0.07566494930125989
+Random forest,1,mw,9,0.052155547931083235
+Random forest,1,MW_g_mol,0,0.12846699141916373
+Random forest,1,MW_g_mol,1,0.1125951317465671
+Random forest,1,MW_g_mol,2,0.15161607118224918
+Random forest,1,MW_g_mol,3,0.09717434168572348
+Random forest,1,MW_g_mol,4,0.12461889260111292
+Random forest,1,MW_g_mol,5,0.13045224183702298
+Random forest,1,MW_g_mol,6,0.11655110039381711
+Random forest,1,MW_g_mol,7,0.10462895791170945
+Random forest,1,MW_g_mol,8,0.11043700037016513
+Random forest,1,MW_g_mol,9,0.10798485389163448
+Random forest,1,carbon_number,0,0.20294213230434366
+Random forest,1,carbon_number,1,0.1621587784000964
+Random forest,1,carbon_number,2,0.16861297888798532
+Random forest,1,carbon_number,3,0.18295948011977348
+Random forest,1,carbon_number,4,0.19290898954199243
+Random forest,1,carbon_number,5,0.2237933934629538
+Random forest,1,carbon_number,6,0.1958937645962474
+Random forest,1,carbon_number,7,0.1656832919708514
+Random forest,1,carbon_number,8,0.23549635851133
+Random forest,1,carbon_number,9,0.2097900162975732
+Random forest,1,PFSA,0,-0.000747963289212783
+Random forest,1,PFSA,1,-0.0029689966244793586
+Random forest,1,PFSA,2,-0.002305772847587262
+Random forest,1,PFSA,3,0.001266386949799414
+Random forest,1,PFSA,4,0.0018005314733519073
+Random forest,1,PFSA,5,-0.0034542054124842014
+Random forest,1,PFSA,6,0.0010262031029463214
+Random forest,1,PFSA,7,-0.001474839956903784
+Random forest,1,PFSA,8,0.0009674558866534788
+Random forest,1,PFSA,9,-0.00018144304981027037
+Random forest,1,mz,0,-0.008833038609514343
+Random forest,1,mz,1,0.013039794736889765
+Random forest,1,mz,2,-0.004946495676411922
+Random forest,1,mz,3,0.0048323497377962266
+Random forest,1,mz,4,-0.000361728710630671
+Random forest,1,mz,5,0.008104495177521431
+Random forest,1,mz,6,0.002467826525959671
+Random forest,1,mz,7,0.006194654325336391
+Random forest,1,mz,8,-0.0048462880263592245
+Random forest,1,mz,9,-0.002825607387440199
+Random forest,1,feed_pH,0,0.0108669553459112
+Random forest,1,feed_pH,1,-0.027603830213161595
+Random forest,1,feed_pH,2,-0.03612183076997977
+Random forest,1,feed_pH,3,-0.018562161457904902
+Random forest,1,feed_pH,4,-0.02937024462990645
+Random forest,1,feed_pH,5,-0.012954420140738998
+Random forest,1,feed_pH,6,-0.034786631220214415
+Random forest,1,feed_pH,7,-0.022630031180855936
+Random forest,1,feed_pH,8,-0.018698436431724086
+Random forest,1,feed_pH,9,-0.01691010454375852
+Random forest,1,ionic_strength_mM,0,0.028287221961448727
+Random forest,1,ionic_strength_mM,1,0.040947278096392536
+Random forest,1,ionic_strength_mM,2,0.02347574886736492
+Random forest,1,ionic_strength_mM,3,0.036841268988921816
+Random forest,1,ionic_strength_mM,4,0.04275917459485801
+Random forest,1,ionic_strength_mM,5,0.04150810356821
+Random forest,1,ionic_strength_mM,6,0.036028176407904455
+Random forest,1,ionic_strength_mM,7,0.03682174300959229
+Random forest,1,ionic_strength_mM,8,0.035928374869495294
+Random forest,1,ionic_strength_mM,9,0.02771609914434936
+Random forest,1,divalent_cation_mM,0,0.009143230881675901
+Random forest,1,divalent_cation_mM,1,0.009729336602384397
+Random forest,1,divalent_cation_mM,2,0.008047429992972588
+Random forest,1,divalent_cation_mM,3,0.015570287393853466
+Random forest,1,divalent_cation_mM,4,0.01215876215548517
+Random forest,1,divalent_cation_mM,5,0.009481290436785805
+Random forest,1,divalent_cation_mM,6,0.01348010356927265
+Random forest,1,divalent_cation_mM,7,0.009227483447486695
+Random forest,1,divalent_cation_mM,8,0.012732015008486974
+Random forest,1,divalent_cation_mM,9,0.00964298320901269
+Random forest,1,pressure_bar,0,-0.0026938322046660135
+Random forest,1,pressure_bar,1,-0.022533381797437024
+Random forest,1,pressure_bar,2,-0.006598237353204084
+Random forest,1,pressure_bar,3,-0.003644754507141079
+Random forest,1,pressure_bar,4,0.0028432891798026994
+Random forest,1,pressure_bar,5,-0.012628416977774282
+Random forest,1,pressure_bar,6,0.0033744936567630113
+Random forest,1,pressure_bar,7,-0.011699730954323861
+Random forest,1,pressure_bar,8,-0.012061372148532201
+Random forest,1,pressure_bar,9,-0.005800164104408534
+Random forest,1,feed_conc_ug_L,0,0.03327729925851031
+Random forest,1,feed_conc_ug_L,1,0.01853213342904836
+Random forest,1,feed_conc_ug_L,2,0.010777922071331103
+Random forest,1,feed_conc_ug_L,3,0.018336941872701074
+Random forest,1,feed_conc_ug_L,4,0.018216767678855494
+Random forest,1,feed_conc_ug_L,5,0.02798948690147407
+Random forest,1,feed_conc_ug_L,6,0.01670148631059598
+Random forest,1,feed_conc_ug_L,7,0.025261938805977713
+Random forest,1,feed_conc_ug_L,8,0.034720685383734184
+Random forest,1,feed_conc_ug_L,9,0.029149038623381696
+Random forest,1,DOC_mg_L,0,0.0057881048241194
+Random forest,1,DOC_mg_L,1,0.0038302533417985396
+Random forest,1,DOC_mg_L,2,0.005551706931172573
+Random forest,1,DOC_mg_L,3,0.002892935510514283
+Random forest,1,DOC_mg_L,4,0.008647782139772131
+Random forest,1,DOC_mg_L,5,0.005254496867214131
+Random forest,1,DOC_mg_L,6,0.003824940636641183
+Random forest,1,DOC_mg_L,7,0.00018339187053961759
+Random forest,1,DOC_mg_L,8,0.005590322822811689
+Random forest,1,DOC_mg_L,9,0.004973974386964564
+Random forest,1,PWP_LMH_bar,0,0.056482552021878574
+Random forest,1,PWP_LMH_bar,1,0.05750106841834879
+Random forest,1,PWP_LMH_bar,2,0.05647042808502645
+Random forest,1,PWP_LMH_bar,3,0.060691739488774155
+Random forest,1,PWP_LMH_bar,4,0.04004891378550668
+Random forest,1,PWP_LMH_bar,5,0.059325809894878345
+Random forest,1,PWP_LMH_bar,6,0.059779929864299586
+Random forest,1,PWP_LMH_bar,7,0.04942878882464696
+Random forest,1,PWP_LMH_bar,8,0.04613293714059574
+Random forest,1,PWP_LMH_bar,9,0.03817915173067543
+Random forest,2,mw,0,0.5494015515456041
+Random forest,2,mw,1,0.5969011283246908
+Random forest,2,mw,2,0.6487181115661089
+Random forest,2,mw,3,0.5589350173229588
+Random forest,2,mw,4,0.5191797951917498
+Random forest,2,mw,5,0.5972005363710713
+Random forest,2,mw,6,0.4793099461553554
+Random forest,2,mw,7,0.4933690454537605
+Random forest,2,mw,8,0.5428873966816214
+Random forest,2,mw,9,0.4208904226007044
+Random forest,2,MW_g_mol,0,0.07800593060262329
+Random forest,2,MW_g_mol,1,0.036630675876340724
+Random forest,2,MW_g_mol,2,0.05658754442313785
+Random forest,2,MW_g_mol,3,0.06231088384129513
+Random forest,2,MW_g_mol,4,0.07399178679651786
+Random forest,2,MW_g_mol,5,0.07084272063033148
+Random forest,2,MW_g_mol,6,0.07250799833958121
+Random forest,2,MW_g_mol,7,0.05934778706480104
+Random forest,2,MW_g_mol,8,0.051226178149657464
+Random forest,2,MW_g_mol,9,0.03452407169062632
+Random forest,2,carbon_number,0,0.05954810973534308
+Random forest,2,carbon_number,1,0.050272091895910975
+Random forest,2,carbon_number,2,0.06091842647756085
+Random forest,2,carbon_number,3,0.056394355180836575
+Random forest,2,carbon_number,4,0.06439571026713731
+Random forest,2,carbon_number,5,0.08099318117727128
+Random forest,2,carbon_number,6,0.038416697701323055
+Random forest,2,carbon_number,7,0.04794351898886495
+Random forest,2,carbon_number,8,0.055258009578131984
+Random forest,2,carbon_number,9,0.08737667065532517
+Random forest,2,PFSA,0,-0.004344625479106856
+Random forest,2,PFSA,1,-0.0019324255872246177
+Random forest,2,PFSA,2,-0.004306810800066674
+Random forest,2,PFSA,3,-0.0002921286487626018
+Random forest,2,PFSA,4,-0.0028254630022089833
+Random forest,2,PFSA,5,-0.005759697369224215
+Random forest,2,PFSA,6,0.0025927151379540048
+Random forest,2,PFSA,7,-0.0028364306381565285
+Random forest,2,PFSA,8,-0.002813933150468295
+Random forest,2,PFSA,9,-0.0019809822575521663
+Random forest,2,mz,0,0.16840342455887192
+Random forest,2,mz,1,0.152014476696273
+Random forest,2,mz,2,0.15774874080814172
+Random forest,2,mz,3,0.16300877273591952
+Random forest,2,mz,4,0.15279593660032953
+Random forest,2,mz,5,0.1388425062701537
+Random forest,2,mz,6,0.15105430848375923
+Random forest,2,mz,7,0.13368265501959997
+Random forest,2,mz,8,0.16362772747688958
+Random forest,2,mz,9,0.16391588500497134
+Random forest,2,feed_pH,0,0.08654380204144063
+Random forest,2,feed_pH,1,0.08526164944054582
+Random forest,2,feed_pH,2,0.09178152423353847
+Random forest,2,feed_pH,3,0.07106536581335987
+Random forest,2,feed_pH,4,0.08649675656562072
+Random forest,2,feed_pH,5,0.08578616471740319
+Random forest,2,feed_pH,6,0.09305056888855656
+Random forest,2,feed_pH,7,0.08631157341205009
+Random forest,2,feed_pH,8,0.08382909791202353
+Random forest,2,feed_pH,9,0.08112838650253007
+Random forest,2,ionic_strength_mM,0,0.018784415128450527
+Random forest,2,ionic_strength_mM,1,0.005126154739208522
+Random forest,2,ionic_strength_mM,2,0.005964016031805075
+Random forest,2,ionic_strength_mM,3,-0.007058639852567605
+Random forest,2,ionic_strength_mM,4,-0.004032831292681505
+Random forest,2,ionic_strength_mM,5,0.009991862091041415
+Random forest,2,ionic_strength_mM,6,0.0019358715296386997
+Random forest,2,ionic_strength_mM,7,0.01760957494209059
+Random forest,2,ionic_strength_mM,8,-0.0021567764508941822
+Random forest,2,ionic_strength_mM,9,0.0012312027412147986
+Random forest,2,divalent_cation_mM,0,-0.01640407520226672
+Random forest,2,divalent_cation_mM,1,-0.02148623874437916
+Random forest,2,divalent_cation_mM,2,-0.02282927853096517
+Random forest,2,divalent_cation_mM,3,-0.025597245566698512
+Random forest,2,divalent_cation_mM,4,-0.018917034414286493
+Random forest,2,divalent_cation_mM,5,-0.016586843496270043
+Random forest,2,divalent_cation_mM,6,-0.016510129678491525
+Random forest,2,divalent_cation_mM,7,-0.019810378756631497
+Random forest,2,divalent_cation_mM,8,-0.019841750424330118
+Random forest,2,divalent_cation_mM,9,-0.019001856157349728
+Random forest,2,pressure_bar,0,0.04213952188067083
+Random forest,2,pressure_bar,1,0.039782413496417424
+Random forest,2,pressure_bar,2,0.033213897978623286
+Random forest,2,pressure_bar,3,0.042921608258648436
+Random forest,2,pressure_bar,4,0.035161172826258746
+Random forest,2,pressure_bar,5,0.039302380222258626
+Random forest,2,pressure_bar,6,0.04370030871019759
+Random forest,2,pressure_bar,7,0.032442173691696996
+Random forest,2,pressure_bar,8,0.036246478841686414
+Random forest,2,pressure_bar,9,0.03645667048367396
+Random forest,2,feed_conc_ug_L,0,0.03477490263895733
+Random forest,2,feed_conc_ug_L,1,0.011875112569379787
+Random forest,2,feed_conc_ug_L,2,0.04312073017538132
+Random forest,2,feed_conc_ug_L,3,0.02411299439840553
+Random forest,2,feed_conc_ug_L,4,0.02090251103666385
+Random forest,2,feed_conc_ug_L,5,0.031616424611761396
+Random forest,2,feed_conc_ug_L,6,0.02757336714765657
+Random forest,2,feed_conc_ug_L,7,0.04442758975461625
+Random forest,2,feed_conc_ug_L,8,0.025723063131162904
+Random forest,2,feed_conc_ug_L,9,0.01158027750195123
+Random forest,2,DOC_mg_L,0,-0.060583281961718805
+Random forest,2,DOC_mg_L,1,-0.06789074396563166
+Random forest,2,DOC_mg_L,2,-0.06956204480370409
+Random forest,2,DOC_mg_L,3,-0.07004232656369769
+Random forest,2,DOC_mg_L,4,-0.07263832699930106
+Random forest,2,DOC_mg_L,5,-0.08602948951402412
+Random forest,2,DOC_mg_L,6,-0.07541850275005513
+Random forest,2,DOC_mg_L,7,-0.08330069878847157
+Random forest,2,DOC_mg_L,8,-0.06141648111951725
+Random forest,2,DOC_mg_L,9,-0.08130597343238577
+Random forest,2,PWP_LMH_bar,0,0.01972394508119235
+Random forest,2,PWP_LMH_bar,1,0.012055324075754492
+Random forest,2,PWP_LMH_bar,2,0.026418337402231096
+Random forest,2,PWP_LMH_bar,3,0.011067929793331488
+Random forest,2,PWP_LMH_bar,4,0.014424689100346
+Random forest,2,PWP_LMH_bar,5,0.02152509756508869
+Random forest,2,PWP_LMH_bar,6,0.020664195877982405
+Random forest,2,PWP_LMH_bar,7,0.02414042614196865
+Random forest,2,PWP_LMH_bar,8,0.012738064130570326
+Random forest,2,PWP_LMH_bar,9,0.0170747624381683
+Random forest,3,mw,0,0.15998725887881293
+Random forest,3,mw,1,0.13805743936984816
+Random forest,3,mw,2,0.13676459694602128
+Random forest,3,mw,3,0.07826492547723962
+Random forest,3,mw,4,0.12083132240137662
+Random forest,3,mw,5,0.11466070312730614
+Random forest,3,mw,6,0.13649608446222405
+Random forest,3,mw,7,0.12886265412498166
+Random forest,3,mw,8,0.11410930857703849
+Random forest,3,mw,9,0.11979318102536107
+Random forest,3,MW_g_mol,0,0.008096135046810171
+Random forest,3,MW_g_mol,1,0.027905676019480352
+Random forest,3,MW_g_mol,2,0.01218466903455151
+Random forest,3,MW_g_mol,3,0.04446009823083241
+Random forest,3,MW_g_mol,4,0.019151250747928894
+Random forest,3,MW_g_mol,5,0.010846394402212911
+Random forest,3,MW_g_mol,6,0.02134679342021739
+Random forest,3,MW_g_mol,7,0.033593508358962576
+Random forest,3,MW_g_mol,8,0.011934407155274496
+Random forest,3,MW_g_mol,9,0.007591402641868639
+Random forest,3,carbon_number,0,0.019582181507974306
+Random forest,3,carbon_number,1,0.03434734187652855
+Random forest,3,carbon_number,2,0.020572744943591514
+Random forest,3,carbon_number,3,0.027100264462990742
+Random forest,3,carbon_number,4,0.0252129534576222
+Random forest,3,carbon_number,5,0.01974596204410739
+Random forest,3,carbon_number,6,-0.0014638114873941621
+Random forest,3,carbon_number,7,0.03557022904084073
+Random forest,3,carbon_number,8,0.01798130874635362
+Random forest,3,carbon_number,9,0.008302288933774826
+Random forest,3,PFSA,0,0.0018898456863734037
+Random forest,3,PFSA,1,0.0013524702320749649
+Random forest,3,PFSA,2,0.0009476757211621667
+Random forest,3,PFSA,3,-0.0015077396835425638
+Random forest,3,PFSA,4,0.0027169982088448563
+Random forest,3,PFSA,5,0.0007063226530815703
+Random forest,3,PFSA,6,-0.0007180442414010946
+Random forest,3,PFSA,7,0.0012018122572762246
+Random forest,3,PFSA,8,-0.0001643923214442733
+Random forest,3,PFSA,9,0.0013486023177773365
+Random forest,3,mz,0,-0.034719448066911296
+Random forest,3,mz,1,-0.03470379160058745
+Random forest,3,mz,2,-0.017082085044429318
+Random forest,3,mz,3,-0.028288663769215572
+Random forest,3,mz,4,-0.041473944898454906
+Random forest,3,mz,5,-0.015437491100498857
+Random forest,3,mz,6,-0.02784234679849329
+Random forest,3,mz,7,-0.03958618877096254
+Random forest,3,mz,8,-0.03470777853346951
+Random forest,3,mz,9,-0.03183596881471362
+Random forest,3,feed_pH,0,0.030262570173331227
+Random forest,3,feed_pH,1,0.025048195234249504
+Random forest,3,feed_pH,2,0.017163171850423597
+Random forest,3,feed_pH,3,0.00906701159739598
+Random forest,3,feed_pH,4,0.0170776747115694
+Random forest,3,feed_pH,5,0.015069024131428299
+Random forest,3,feed_pH,6,0.025430002375195104
+Random forest,3,feed_pH,7,0.012166778522875177
+Random forest,3,feed_pH,8,0.02526715031714999
+Random forest,3,feed_pH,9,0.028979893806964196
+Random forest,3,ionic_strength_mM,0,-0.000194295930916355
+Random forest,3,ionic_strength_mM,1,0.00855639383209783
+Random forest,3,ionic_strength_mM,2,0.003351555864167244
+Random forest,3,ionic_strength_mM,3,0.013082357257343635
+Random forest,3,ionic_strength_mM,4,0.008412170370349803
+Random forest,3,ionic_strength_mM,5,0.0075793619886556085
+Random forest,3,ionic_strength_mM,6,0.008398935641767635
+Random forest,3,ionic_strength_mM,7,-0.005069547939302366
+Random forest,3,ionic_strength_mM,8,-0.006285218235465462
+Random forest,3,ionic_strength_mM,9,0.007717671728860953
+Random forest,3,divalent_cation_mM,0,-0.00011188354002567014
+Random forest,3,divalent_cation_mM,1,-0.00025505299753381117
+Random forest,3,divalent_cation_mM,2,0.0009929703317927974
+Random forest,3,divalent_cation_mM,3,-0.0003775518428409397
+Random forest,3,divalent_cation_mM,4,-0.0006938723317676532
+Random forest,3,divalent_cation_mM,5,1.1906705309483456e-06
+Random forest,3,divalent_cation_mM,6,-0.002320455365735552
+Random forest,3,divalent_cation_mM,7,-0.003444247887242513
+Random forest,3,divalent_cation_mM,8,-0.002750751578861621
+Random forest,3,divalent_cation_mM,9,0.0011617131084714627
+Random forest,3,pressure_bar,0,-0.01288821643072835
+Random forest,3,pressure_bar,1,-0.01168794646469773
+Random forest,3,pressure_bar,2,-0.011013980661594647
+Random forest,3,pressure_bar,3,-0.01525191675208648
+Random forest,3,pressure_bar,4,-0.007672635083190493
+Random forest,3,pressure_bar,5,-0.009982962003805329
+Random forest,3,pressure_bar,6,-0.013664251738785382
+Random forest,3,pressure_bar,7,-0.009162905581276526
+Random forest,3,pressure_bar,8,-0.008581367302450849
+Random forest,3,pressure_bar,9,-0.014370842433593323
+Random forest,3,feed_conc_ug_L,0,0.02124853715248798
+Random forest,3,feed_conc_ug_L,1,0.018908707272155434
+Random forest,3,feed_conc_ug_L,2,0.05071691018564817
+Random forest,3,feed_conc_ug_L,3,0.05450258981009726
+Random forest,3,feed_conc_ug_L,4,0.07178086483015056
+Random forest,3,feed_conc_ug_L,5,0.06961061007040481
+Random forest,3,feed_conc_ug_L,6,0.06462954241248409
+Random forest,3,feed_conc_ug_L,7,0.04203589534351704
+Random forest,3,feed_conc_ug_L,8,0.06395207837781491
+Random forest,3,feed_conc_ug_L,9,0.06006301761660959
+Random forest,3,DOC_mg_L,0,-0.001625793149442667
+Random forest,3,DOC_mg_L,1,-0.0027067979763081285
+Random forest,3,DOC_mg_L,2,-0.002141154137040524
+Random forest,3,DOC_mg_L,3,-0.0018207649040378193
+Random forest,3,DOC_mg_L,4,-0.001905516020832998
+Random forest,3,DOC_mg_L,5,-0.0012354511624695919
+Random forest,3,DOC_mg_L,6,-0.0006739008705188843
+Random forest,3,DOC_mg_L,7,0.00014779903701389596
+Random forest,3,DOC_mg_L,8,-0.0022604927010699827
+Random forest,3,DOC_mg_L,9,-0.001971216517299701
+Random forest,3,PWP_LMH_bar,0,0.028437770961183162
+Random forest,3,PWP_LMH_bar,1,0.04524155300474009
+Random forest,3,PWP_LMH_bar,2,0.04702760194999944
+Random forest,3,PWP_LMH_bar,3,0.03167095154068755
+Random forest,3,PWP_LMH_bar,4,0.04715823803308228
+Random forest,3,PWP_LMH_bar,5,0.04325673063932545
+Random forest,3,PWP_LMH_bar,6,0.03416860655906173
+Random forest,3,PWP_LMH_bar,7,0.03531622148465885
+Random forest,3,PWP_LMH_bar,8,0.02723730765313581
+Random forest,3,PWP_LMH_bar,9,0.038784418083607886
+Random forest,4,mw,0,0.36716291676637225
+Random forest,4,mw,1,0.38564666788732194
+Random forest,4,mw,2,0.3646675660389219
+Random forest,4,mw,3,0.448160927136373
+Random forest,4,mw,4,0.4177974882409826
+Random forest,4,mw,5,0.37002439941036414
+Random forest,4,mw,6,0.3855698975384766
+Random forest,4,mw,7,0.38358339780395323
+Random forest,4,mw,8,0.43801663605475827
+Random forest,4,mw,9,0.30683834386855324
+Random forest,4,MW_g_mol,0,0.0957164718218304
+Random forest,4,MW_g_mol,1,0.07471294663781736
+Random forest,4,MW_g_mol,2,0.06410161402549808
+Random forest,4,MW_g_mol,3,0.08156338666785645
+Random forest,4,MW_g_mol,4,0.08567165091637607
+Random forest,4,MW_g_mol,5,0.06786887257711871
+Random forest,4,MW_g_mol,6,0.12596958806113367
+Random forest,4,MW_g_mol,7,0.09103499876142385
+Random forest,4,MW_g_mol,8,0.08771843863963702
+Random forest,4,MW_g_mol,9,0.11292862915070578
+Random forest,4,carbon_number,0,0.0804876399160308
+Random forest,4,carbon_number,1,0.04783200375072438
+Random forest,4,carbon_number,2,0.05454677511786732
+Random forest,4,carbon_number,3,0.04353671362129541
+Random forest,4,carbon_number,4,0.0766815467941141
+Random forest,4,carbon_number,5,0.05455099108248462
+Random forest,4,carbon_number,6,0.08409307086134832
+Random forest,4,carbon_number,7,0.05997631997703878
+Random forest,4,carbon_number,8,0.06375700322113809
+Random forest,4,carbon_number,9,0.06340391656320687
+Random forest,4,PFSA,0,0.013661679014084882
+Random forest,4,PFSA,1,0.010173795185381973
+Random forest,4,PFSA,2,0.015230653017537898
+Random forest,4,PFSA,3,0.014416239476533588
+Random forest,4,PFSA,4,0.012958886123521252
+Random forest,4,PFSA,5,0.015231890057607278
+Random forest,4,PFSA,6,0.012510135582286863
+Random forest,4,PFSA,7,0.01585745272389616
+Random forest,4,PFSA,8,0.010696740241985525
+Random forest,4,PFSA,9,0.016427333790147935
+Random forest,4,mz,0,0.006126437111541927
+Random forest,4,mz,1,0.014557468326864775
+Random forest,4,mz,2,0.019248744941413154
+Random forest,4,mz,3,0.015283381259458384
+Random forest,4,mz,4,0.018363022149044728
+Random forest,4,mz,5,0.016780605838817464
+Random forest,4,mz,6,0.007533289792680975
+Random forest,4,mz,7,0.016220227052222924
+Random forest,4,mz,8,0.015301885318288577
+Random forest,4,mz,9,0.013378612071320628
+Random forest,4,feed_pH,0,0.07195178787270418
+Random forest,4,feed_pH,1,0.08363833489179473
+Random forest,4,feed_pH,2,0.06861698528616555
+Random forest,4,feed_pH,3,0.09201604605724456
+Random forest,4,feed_pH,4,0.0819687849153482
+Random forest,4,feed_pH,5,0.07477078661487724
+Random forest,4,feed_pH,6,0.08836870516714357
+Random forest,4,feed_pH,7,0.054193506193319196
+Random forest,4,feed_pH,8,0.0710505084816806
+Random forest,4,feed_pH,9,0.08304182682153527
+Random forest,4,ionic_strength_mM,0,-0.016520483750426584
+Random forest,4,ionic_strength_mM,1,-0.006924591802254132
+Random forest,4,ionic_strength_mM,2,-0.0119007985523375
+Random forest,4,ionic_strength_mM,3,-0.014906792854434303
+Random forest,4,ionic_strength_mM,4,-0.010285702659210472
+Random forest,4,ionic_strength_mM,5,-0.02686459316555223
+Random forest,4,ionic_strength_mM,6,-0.015407184313702249
+Random forest,4,ionic_strength_mM,7,-0.009227999827608468
+Random forest,4,ionic_strength_mM,8,-0.01487027165691912
+Random forest,4,ionic_strength_mM,9,-0.012190807040491691
+Random forest,4,divalent_cation_mM,0,-0.003998371268580048
+Random forest,4,divalent_cation_mM,1,-0.002451232137617332
+Random forest,4,divalent_cation_mM,2,0.0004883906025634488
+Random forest,4,divalent_cation_mM,3,-0.0022127158236109334
+Random forest,4,divalent_cation_mM,4,-0.0006254320669737412
+Random forest,4,divalent_cation_mM,5,-0.0021940647918996525
+Random forest,4,divalent_cation_mM,6,-0.003322316224112609
+Random forest,4,divalent_cation_mM,7,-0.004640466000976673
+Random forest,4,divalent_cation_mM,8,-0.003223844344337534
+Random forest,4,divalent_cation_mM,9,-0.0030302602722893646
+Random forest,4,pressure_bar,0,-0.016130943019475263
+Random forest,4,pressure_bar,1,-0.003285108013029503
+Random forest,4,pressure_bar,2,-0.011715204093398768
+Random forest,4,pressure_bar,3,-0.00530766449195641
+Random forest,4,pressure_bar,4,0.0016700816954194897
+Random forest,4,pressure_bar,5,-0.01426771786633263
+Random forest,4,pressure_bar,6,-0.006400819122751034
+Random forest,4,pressure_bar,7,0.0064502187359666285
+Random forest,4,pressure_bar,8,-0.0031136366537893867
+Random forest,4,pressure_bar,9,-0.015814370536523792
+Random forest,4,feed_conc_ug_L,0,0.0050759231265751215
+Random forest,4,feed_conc_ug_L,1,0.029060395695442942
+Random forest,4,feed_conc_ug_L,2,0.01145560340191476
+Random forest,4,feed_conc_ug_L,3,0.012787924889369195
+Random forest,4,feed_conc_ug_L,4,-0.0014389651087376443
+Random forest,4,feed_conc_ug_L,5,0.005221313013782147
+Random forest,4,feed_conc_ug_L,6,0.01990899297774129
+Random forest,4,feed_conc_ug_L,7,0.012556014961633943
+Random forest,4,feed_conc_ug_L,8,0.01990410189062841
+Random forest,4,feed_conc_ug_L,9,0.031925381422490684
+Random forest,4,DOC_mg_L,0,0.007343129676874449
+Random forest,4,DOC_mg_L,1,0.006939840411992582
+Random forest,4,DOC_mg_L,2,0.004882454177434048
+Random forest,4,DOC_mg_L,3,0.0048710395815408924
+Random forest,4,DOC_mg_L,4,0.006437035541329572
+Random forest,4,DOC_mg_L,5,0.0056116911559805915
+Random forest,4,DOC_mg_L,6,0.004644342245252342
+Random forest,4,DOC_mg_L,7,0.006024218431199713
+Random forest,4,DOC_mg_L,8,0.005798544867744226
+Random forest,4,DOC_mg_L,9,0.004981524039822549
+Random forest,4,PWP_LMH_bar,0,0.04643166969312906
+Random forest,4,PWP_LMH_bar,1,0.042954010082514316
+Random forest,4,PWP_LMH_bar,2,0.042925096786353034
+Random forest,4,PWP_LMH_bar,3,0.027962261568006408
+Random forest,4,PWP_LMH_bar,4,0.034911196563682134
+Random forest,4,PWP_LMH_bar,5,0.03916181072494329
+Random forest,4,PWP_LMH_bar,6,0.03440937604212302
+Random forest,4,PWP_LMH_bar,7,0.03345926044103864
+Random forest,4,PWP_LMH_bar,8,0.03738108235260973
+Random forest,4,PWP_LMH_bar,9,0.037187271552309276
+XGBoost,0,mw,0,0.04243000203461611
+XGBoost,0,mw,1,0.05956067260807263
+XGBoost,0,mw,2,0.07336853009779509
+XGBoost,0,mw,3,0.04998541303890214
+XGBoost,0,mw,4,0.053662392242077694
+XGBoost,0,mw,5,0.08544030877086928
+XGBoost,0,mw,6,0.04878699899102645
+XGBoost,0,mw,7,0.07574506816605098
+XGBoost,0,mw,8,0.10853499849735793
+XGBoost,0,mw,9,0.03774939765721952
+XGBoost,0,MW_g_mol,0,0.31283844330291855
+XGBoost,0,MW_g_mol,1,0.3013159018576701
+XGBoost,0,MW_g_mol,2,0.2858554628020016
+XGBoost,0,MW_g_mol,3,0.30732098743224046
+XGBoost,0,MW_g_mol,4,0.3263259256196014
+XGBoost,0,MW_g_mol,5,0.2849951968740754
+XGBoost,0,MW_g_mol,6,0.2877793135312612
+XGBoost,0,MW_g_mol,7,0.2926272208316052
+XGBoost,0,MW_g_mol,8,0.2879258362853123
+XGBoost,0,MW_g_mol,9,0.2761403607694959
+XGBoost,0,carbon_number,0,0.11739158863008536
+XGBoost,0,carbon_number,1,0.12081860420775381
+XGBoost,0,carbon_number,2,0.12016624747274884
+XGBoost,0,carbon_number,3,0.08834433853881352
+XGBoost,0,carbon_number,4,0.10447189815092084
+XGBoost,0,carbon_number,5,0.10823321586208035
+XGBoost,0,carbon_number,6,0.1111200785722587
+XGBoost,0,carbon_number,7,0.1264177439718126
+XGBoost,0,carbon_number,8,0.09946261298222403
+XGBoost,0,carbon_number,9,0.11444071915622744
+XGBoost,0,PFSA,0,0.01302924386964377
+XGBoost,0,PFSA,1,0.016176841388562346
+XGBoost,0,PFSA,2,0.013664359029866291
+XGBoost,0,PFSA,3,0.014646738805338178
+XGBoost,0,PFSA,4,0.014126603419162165
+XGBoost,0,PFSA,5,0.01672566698906741
+XGBoost,0,PFSA,6,0.014736431527589966
+XGBoost,0,PFSA,7,0.012972653701236792
+XGBoost,0,PFSA,8,0.01184398751292648
+XGBoost,0,PFSA,9,0.009278469641252118
+XGBoost,0,mz,0,0.039916275103331844
+XGBoost,0,mz,1,0.055620246513592764
+XGBoost,0,mz,2,0.038841005113524396
+XGBoost,0,mz,3,0.0458001353633678
+XGBoost,0,mz,4,0.038740546527364916
+XGBoost,0,mz,5,0.03272580193482699
+XGBoost,0,mz,6,0.029358140300050573
+XGBoost,0,mz,7,0.038549505399271156
+XGBoost,0,mz,8,0.03832719619115055
+XGBoost,0,mz,9,0.054720095145841086
+XGBoost,0,feed_pH,0,0.037549310764074084
+XGBoost,0,feed_pH,1,0.055492480941322087
+XGBoost,0,feed_pH,2,0.033105765380370245
+XGBoost,0,feed_pH,3,0.046203432444302694
+XGBoost,0,feed_pH,4,0.03699609793568037
+XGBoost,0,feed_pH,5,0.035728323125993944
+XGBoost,0,feed_pH,6,0.038180294228835954
+XGBoost,0,feed_pH,7,0.05147418450610286
+XGBoost,0,feed_pH,8,0.046920393902899704
+XGBoost,0,feed_pH,9,0.04848541914867088
+XGBoost,0,ionic_strength_mM,0,-0.00821674615718282
+XGBoost,0,ionic_strength_mM,1,-0.028889161490902815
+XGBoost,0,ionic_strength_mM,2,-0.03866327544749815
+XGBoost,0,ionic_strength_mM,3,-0.025924350329630252
+XGBoost,0,ionic_strength_mM,4,-0.03847140454186504
+XGBoost,0,ionic_strength_mM,5,-0.04154203145636082
+XGBoost,0,ionic_strength_mM,6,-0.039972658728191
+XGBoost,0,ionic_strength_mM,7,-0.024105296789673658
+XGBoost,0,ionic_strength_mM,8,-0.02255295160793691
+XGBoost,0,ionic_strength_mM,9,-0.013159948441911706
+XGBoost,0,divalent_cation_mM,0,0.0005917779802302459
+XGBoost,0,divalent_cation_mM,1,0.005614280418703044
+XGBoost,0,divalent_cation_mM,2,-0.011436819152507605
+XGBoost,0,divalent_cation_mM,3,-0.00436825081169645
+XGBoost,0,divalent_cation_mM,4,0.0014848010968533387
+XGBoost,0,divalent_cation_mM,5,-0.00037867760956178387
+XGBoost,0,divalent_cation_mM,6,0.0055186881953015465
+XGBoost,0,divalent_cation_mM,7,-0.0002999373655956372
+XGBoost,0,divalent_cation_mM,8,4.7507406038538313e-05
+XGBoost,0,divalent_cation_mM,9,0.008489045271698026
+XGBoost,0,pressure_bar,0,-0.04262333410136321
+XGBoost,0,pressure_bar,1,-0.023849271788182635
+XGBoost,0,pressure_bar,2,-0.031308281201594235
+XGBoost,0,pressure_bar,3,-0.03362680714744948
+XGBoost,0,pressure_bar,4,-0.024155259236307347
+XGBoost,0,pressure_bar,5,-0.03862188988349469
+XGBoost,0,pressure_bar,6,-0.0393014377799803
+XGBoost,0,pressure_bar,7,-0.02883819707288393
+XGBoost,0,pressure_bar,8,-0.02162128241461958
+XGBoost,0,pressure_bar,9,-0.03256219576196073
+XGBoost,0,feed_conc_ug_L,0,0.016125066823578726
+XGBoost,0,feed_conc_ug_L,1,0.022206593296962063
+XGBoost,0,feed_conc_ug_L,2,0.018889085484681267
+XGBoost,0,feed_conc_ug_L,3,0.018548797869137434
+XGBoost,0,feed_conc_ug_L,4,0.008373779893644406
+XGBoost,0,feed_conc_ug_L,5,0.01967736084154359
+XGBoost,0,feed_conc_ug_L,6,0.029083645428514715
+XGBoost,0,feed_conc_ug_L,7,0.03057675167322138
+XGBoost,0,feed_conc_ug_L,8,0.016721023416043534
+XGBoost,0,feed_conc_ug_L,9,0.013297079246862631
+XGBoost,0,DOC_mg_L,0,0.0031138521047647805
+XGBoost,0,DOC_mg_L,1,0.007763016109543108
+XGBoost,0,DOC_mg_L,2,0.009951994231112371
+XGBoost,0,DOC_mg_L,3,0.005382155192934057
+XGBoost,0,DOC_mg_L,4,0.0008751606778103493
+XGBoost,0,DOC_mg_L,5,0.0037087486938616188
+XGBoost,0,DOC_mg_L,6,0.004674815921608677
+XGBoost,0,DOC_mg_L,7,0.0022066879824829133
+XGBoost,0,DOC_mg_L,8,0.006651844372579818
+XGBoost,0,DOC_mg_L,9,0.0067665565427115215
+XGBoost,0,PWP_LMH_bar,0,-0.002737900485269451
+XGBoost,0,PWP_LMH_bar,1,0.007018853393406355
+XGBoost,0,PWP_LMH_bar,2,0.037078252115247845
+XGBoost,0,PWP_LMH_bar,3,-0.0017536760375382876
+XGBoost,0,PWP_LMH_bar,4,-0.02594950919411021
+XGBoost,0,PWP_LMH_bar,5,-0.003832023619873448
+XGBoost,0,PWP_LMH_bar,6,-0.019958690885227726
+XGBoost,0,PWP_LMH_bar,7,-0.011073104217906415
+XGBoost,0,PWP_LMH_bar,8,-0.0057267896009209895
+XGBoost,0,PWP_LMH_bar,9,-0.013677243243593984
+XGBoost,1,mw,0,0.06336092938006155
+XGBoost,1,mw,1,0.03795848133946833
+XGBoost,1,mw,2,0.01940517200247527
+XGBoost,1,mw,3,0.06661039562057836
+XGBoost,1,mw,4,0.05295160975763247
+XGBoost,1,mw,5,0.08478281321420156
+XGBoost,1,mw,6,0.04785578137470414
+XGBoost,1,mw,7,0.03584548659485243
+XGBoost,1,mw,8,0.07618674803040115
+XGBoost,1,mw,9,0.09202295482285394
+XGBoost,1,MW_g_mol,0,0.12123354347468251
+XGBoost,1,MW_g_mol,1,0.09837624616512519
+XGBoost,1,MW_g_mol,2,0.1259860915816342
+XGBoost,1,MW_g_mol,3,0.16247597569295769
+XGBoost,1,MW_g_mol,4,0.1132856673006416
+XGBoost,1,MW_g_mol,5,0.10391830008394398
+XGBoost,1,MW_g_mol,6,0.1128036708815181
+XGBoost,1,MW_g_mol,7,0.10027290437478587
+XGBoost,1,MW_g_mol,8,0.14465687001422944
+XGBoost,1,MW_g_mol,9,0.13331444918268587
+XGBoost,1,carbon_number,0,0.20871669049818742
+XGBoost,1,carbon_number,1,0.1927152896082549
+XGBoost,1,carbon_number,2,0.15117298115599542
+XGBoost,1,carbon_number,3,0.21574062953645057
+XGBoost,1,carbon_number,4,0.20470519997127057
+XGBoost,1,carbon_number,5,0.21296469771330884
+XGBoost,1,carbon_number,6,0.26282850942506664
+XGBoost,1,carbon_number,7,0.24619924475472432
+XGBoost,1,carbon_number,8,0.15502315846148584
+XGBoost,1,carbon_number,9,0.1873747065464808
+XGBoost,1,PFSA,0,-0.011270875709388783
+XGBoost,1,PFSA,1,-0.02302105833426893
+XGBoost,1,PFSA,2,-0.00908179754782612
+XGBoost,1,PFSA,3,-0.020696371855463136
+XGBoost,1,PFSA,4,-0.01406218090908884
+XGBoost,1,PFSA,5,-0.015477288411177126
+XGBoost,1,PFSA,6,-0.011901902218120264
+XGBoost,1,PFSA,7,-0.015580780296817087
+XGBoost,1,PFSA,8,-0.02582719012207013
+XGBoost,1,PFSA,9,-0.03156670653471494
+XGBoost,1,mz,0,0.024303200765809607
+XGBoost,1,mz,1,0.024660834936308107
+XGBoost,1,mz,2,0.04733238654200478
+XGBoost,1,mz,3,0.0285414942982547
+XGBoost,1,mz,4,0.03420430119386875
+XGBoost,1,mz,5,0.04490464739344546
+XGBoost,1,mz,6,0.025882339789802145
+XGBoost,1,mz,7,0.02476288842721741
+XGBoost,1,mz,8,0.011637147096662748
+XGBoost,1,mz,9,0.04301711804612729
+XGBoost,1,feed_pH,0,-0.02531017516992007
+XGBoost,1,feed_pH,1,-0.04414363193709958
+XGBoost,1,feed_pH,2,-0.044993107912216
+XGBoost,1,feed_pH,3,-0.022480560195767718
+XGBoost,1,feed_pH,4,-0.07445631148722309
+XGBoost,1,feed_pH,5,-0.047069805281533705
+XGBoost,1,feed_pH,6,-0.03871944075697342
+XGBoost,1,feed_pH,7,-0.04927609099996055
+XGBoost,1,feed_pH,8,-0.04831407455054326
+XGBoost,1,feed_pH,9,-0.09589058882100354
+XGBoost,1,ionic_strength_mM,0,0.02815518603937528
+XGBoost,1,ionic_strength_mM,1,0.01938382584325582
+XGBoost,1,ionic_strength_mM,2,0.022617936306823072
+XGBoost,1,ionic_strength_mM,3,0.019626977902610587
+XGBoost,1,ionic_strength_mM,4,0.019389730816350426
+XGBoost,1,ionic_strength_mM,5,0.026827488880536987
+XGBoost,1,ionic_strength_mM,6,0.032134176603986875
+XGBoost,1,ionic_strength_mM,7,0.022809525781537165
+XGBoost,1,ionic_strength_mM,8,0.027293965774864093
+XGBoost,1,ionic_strength_mM,9,0.01855797636615053
+XGBoost,1,divalent_cation_mM,0,0.025675883899463292
+XGBoost,1,divalent_cation_mM,1,0.019867780417927805
+XGBoost,1,divalent_cation_mM,2,0.02850946055596948
+XGBoost,1,divalent_cation_mM,3,0.02564961734157467
+XGBoost,1,divalent_cation_mM,4,0.01841879186309292
+XGBoost,1,divalent_cation_mM,5,0.02507367600884358
+XGBoost,1,divalent_cation_mM,6,0.029924883833769678
+XGBoost,1,divalent_cation_mM,7,0.022968083812478723
+XGBoost,1,divalent_cation_mM,8,0.0270746836587894
+XGBoost,1,divalent_cation_mM,9,0.03445675792719993
+XGBoost,1,pressure_bar,0,0.0721033268307476
+XGBoost,1,pressure_bar,1,0.0667613313193196
+XGBoost,1,pressure_bar,2,0.06303514131585874
+XGBoost,1,pressure_bar,3,0.05845877805814392
+XGBoost,1,pressure_bar,4,0.038292299373620886
+XGBoost,1,pressure_bar,5,0.06201395228013962
+XGBoost,1,pressure_bar,6,0.04877794707833616
+XGBoost,1,pressure_bar,7,0.035921458695835407
+XGBoost,1,pressure_bar,8,0.047762945523445066
+XGBoost,1,pressure_bar,9,0.04270718158564635
+XGBoost,1,feed_conc_ug_L,0,-0.005755557987456639
+XGBoost,1,feed_conc_ug_L,1,-0.0032501569272211928
+XGBoost,1,feed_conc_ug_L,2,0.0039082364439813055
+XGBoost,1,feed_conc_ug_L,3,-0.008434451054244119
+XGBoost,1,feed_conc_ug_L,4,-0.014354190187867544
+XGBoost,1,feed_conc_ug_L,5,0.0046413386158498104
+XGBoost,1,feed_conc_ug_L,6,0.009514699261047088
+XGBoost,1,feed_conc_ug_L,7,-0.0182035676653286
+XGBoost,1,feed_conc_ug_L,8,-0.006215312120898542
+XGBoost,1,feed_conc_ug_L,9,0.0072832921515749716
+XGBoost,1,DOC_mg_L,0,-0.032617939128476325
+XGBoost,1,DOC_mg_L,1,-0.03547927706306486
+XGBoost,1,DOC_mg_L,2,-0.03318481310659982
+XGBoost,1,DOC_mg_L,3,-0.023817537985947435
+XGBoost,1,DOC_mg_L,4,-0.021910367126173114
+XGBoost,1,DOC_mg_L,5,-0.02782233434157433
+XGBoost,1,DOC_mg_L,6,-0.03863899182479591
+XGBoost,1,DOC_mg_L,7,-0.02115900640046786
+XGBoost,1,DOC_mg_L,8,-0.020873288435592996
+XGBoost,1,DOC_mg_L,9,-0.027130832530564142
+XGBoost,1,PWP_LMH_bar,0,0.09893338292275666
+XGBoost,1,PWP_LMH_bar,1,0.08953241319187799
+XGBoost,1,PWP_LMH_bar,2,0.09183951830617176
+XGBoost,1,PWP_LMH_bar,3,0.07050262409547292
+XGBoost,1,PWP_LMH_bar,4,0.12146912247198105
+XGBoost,1,PWP_LMH_bar,5,0.10742689387252236
+XGBoost,1,PWP_LMH_bar,6,0.06860969328138444
+XGBoost,1,PWP_LMH_bar,7,0.08934134236852065
+XGBoost,1,PWP_LMH_bar,8,0.11081072773237566
+XGBoost,1,PWP_LMH_bar,9,0.059870811722033346
+XGBoost,2,mw,0,0.5185133739245054
+XGBoost,2,mw,1,0.49675217973424357
+XGBoost,2,mw,2,0.5164715660830022
+XGBoost,2,mw,3,0.4834260339691203
+XGBoost,2,mw,4,0.5170224194746873
+XGBoost,2,mw,5,0.5251132842033726
+XGBoost,2,mw,6,0.4476502564961913
+XGBoost,2,mw,7,0.6253072377164262
+XGBoost,2,mw,8,0.513154673052399
+XGBoost,2,mw,9,0.43014643502869054
+XGBoost,2,MW_g_mol,0,0.09924298273744347
+XGBoost,2,MW_g_mol,1,0.11140005246338625
+XGBoost,2,MW_g_mol,2,0.09286444319581633
+XGBoost,2,MW_g_mol,3,0.11653081286031042
+XGBoost,2,MW_g_mol,4,0.09777173810063167
+XGBoost,2,MW_g_mol,5,0.13712612489978027
+XGBoost,2,MW_g_mol,6,0.11345745984136335
+XGBoost,2,MW_g_mol,7,0.10760662800740062
+XGBoost,2,MW_g_mol,8,0.09456319175266992
+XGBoost,2,MW_g_mol,9,0.11496655344065165
+XGBoost,2,carbon_number,0,0.04950070771264592
+XGBoost,2,carbon_number,1,0.07741618483290702
+XGBoost,2,carbon_number,2,0.09167136732512082
+XGBoost,2,carbon_number,3,0.09344225699114062
+XGBoost,2,carbon_number,4,0.07480800112704178
+XGBoost,2,carbon_number,5,0.06709219713993841
+XGBoost,2,carbon_number,6,0.07180577741563543
+XGBoost,2,carbon_number,7,0.07497105172259244
+XGBoost,2,carbon_number,8,0.06910856367020768
+XGBoost,2,carbon_number,9,0.08021211534197836
+XGBoost,2,PFSA,0,6.60364390977497e-05
+XGBoost,2,PFSA,1,0.0020554925930691414
+XGBoost,2,PFSA,2,0.0014632667770887453
+XGBoost,2,PFSA,3,-0.0025026401071079896
+XGBoost,2,PFSA,4,-2.7875527892073926e-05
+XGBoost,2,PFSA,5,0.0025592838325785294
+XGBoost,2,PFSA,6,0.00164750757194565
+XGBoost,2,PFSA,7,-0.005645863825882724
+XGBoost,2,PFSA,8,-0.00019103046584190153
+XGBoost,2,PFSA,9,-0.0005687393366000659
+XGBoost,2,mz,0,0.10373447980182193
+XGBoost,2,mz,1,0.10287467057187383
+XGBoost,2,mz,2,0.11835676829352826
+XGBoost,2,mz,3,0.062436234614212216
+XGBoost,2,mz,4,0.1035662385928493
+XGBoost,2,mz,5,0.06716250155657977
+XGBoost,2,mz,6,0.07489382290434832
+XGBoost,2,mz,7,0.10692424977651482
+XGBoost,2,mz,8,0.10458406812476195
+XGBoost,2,mz,9,0.12950289121420955
+XGBoost,2,feed_pH,0,0.1622363659321695
+XGBoost,2,feed_pH,1,0.15291643681688005
+XGBoost,2,feed_pH,2,0.16244000430989347
+XGBoost,2,feed_pH,3,0.1654875268456717
+XGBoost,2,feed_pH,4,0.1568658605686727
+XGBoost,2,feed_pH,5,0.1762532570681511
+XGBoost,2,feed_pH,6,0.1265820387807559
+XGBoost,2,feed_pH,7,0.17455628009599
+XGBoost,2,feed_pH,8,0.14151890927723387
+XGBoost,2,feed_pH,9,0.14269741683570702
+XGBoost,2,ionic_strength_mM,0,0.015653193556167455
+XGBoost,2,ionic_strength_mM,1,-0.011902437884020345
+XGBoost,2,ionic_strength_mM,2,-0.0019314937489819384
+XGBoost,2,ionic_strength_mM,3,-0.002417593979443522
+XGBoost,2,ionic_strength_mM,4,0.0026033857626781565
+XGBoost,2,ionic_strength_mM,5,-0.004566523614830564
+XGBoost,2,ionic_strength_mM,6,0.010505564583691895
+XGBoost,2,ionic_strength_mM,7,0.020491202614142168
+XGBoost,2,ionic_strength_mM,8,0.007191423361557647
+XGBoost,2,ionic_strength_mM,9,-0.0016040005381998679
+XGBoost,2,divalent_cation_mM,0,-0.046781716864694234
+XGBoost,2,divalent_cation_mM,1,-0.037068773225176876
+XGBoost,2,divalent_cation_mM,2,-0.036492899838491355
+XGBoost,2,divalent_cation_mM,3,-0.04102799466200502
+XGBoost,2,divalent_cation_mM,4,-0.03749689345697749
+XGBoost,2,divalent_cation_mM,5,-0.035762484098520564
+XGBoost,2,divalent_cation_mM,6,-0.0446437030114869
+XGBoost,2,divalent_cation_mM,7,-0.0376447804383373
+XGBoost,2,divalent_cation_mM,8,-0.03710923553369683
+XGBoost,2,divalent_cation_mM,9,-0.046510023598283046
+XGBoost,2,pressure_bar,0,0.009633282270819499
+XGBoost,2,pressure_bar,1,0.015250013486186598
+XGBoost,2,pressure_bar,2,0.02455285900872961
+XGBoost,2,pressure_bar,3,0.00016848709158878705
+XGBoost,2,pressure_bar,4,0.028619470903306632
+XGBoost,2,pressure_bar,5,0.021379404565585625
+XGBoost,2,pressure_bar,6,0.0067062271251446814
+XGBoost,2,pressure_bar,7,0.012191110879507638
+XGBoost,2,pressure_bar,8,0.0037560942483872983
+XGBoost,2,pressure_bar,9,0.017743262683593053
+XGBoost,2,feed_conc_ug_L,0,0.026150949785107347
+XGBoost,2,feed_conc_ug_L,1,0.005157619003537395
+XGBoost,2,feed_conc_ug_L,2,-0.0010443747202706355
+XGBoost,2,feed_conc_ug_L,3,-0.002558740532430326
+XGBoost,2,feed_conc_ug_L,4,0.020017781331521656
+XGBoost,2,feed_conc_ug_L,5,0.00951446190690608
+XGBoost,2,feed_conc_ug_L,6,0.0024485804928239263
+XGBoost,2,feed_conc_ug_L,7,0.011412401146983164
+XGBoost,2,feed_conc_ug_L,8,-0.0035617016109374955
+XGBoost,2,feed_conc_ug_L,9,-0.001939664746671621
+XGBoost,2,DOC_mg_L,0,-0.07530362866910023
+XGBoost,2,DOC_mg_L,1,-0.06774046248828636
+XGBoost,2,DOC_mg_L,2,-0.04240414748655874
+XGBoost,2,DOC_mg_L,3,-0.06319894167330209
+XGBoost,2,DOC_mg_L,4,-0.07003819128535405
+XGBoost,2,DOC_mg_L,5,-0.08207926256746978
+XGBoost,2,DOC_mg_L,6,-0.05040945988315748
+XGBoost,2,DOC_mg_L,7,-0.07904297781078007
+XGBoost,2,DOC_mg_L,8,-0.05309655450698114
+XGBoost,2,DOC_mg_L,9,-0.07652510381935707
+XGBoost,2,PWP_LMH_bar,0,0.06415732712015654
+XGBoost,2,PWP_LMH_bar,1,0.15264643574880787
+XGBoost,2,PWP_LMH_bar,2,0.13440168048428036
+XGBoost,2,PWP_LMH_bar,3,0.11917983117330289
+XGBoost,2,PWP_LMH_bar,4,0.10436955759485389
+XGBoost,2,PWP_LMH_bar,5,0.09246537185768655
+XGBoost,2,PWP_LMH_bar,6,0.1291665250754661
+XGBoost,2,PWP_LMH_bar,7,0.10445058687367015
+XGBoost,2,PWP_LMH_bar,8,0.0825648412772031
+XGBoost,2,PWP_LMH_bar,9,0.1164867400951024
+XGBoost,3,mw,0,0.1509859453996154
+XGBoost,3,mw,1,0.18835678650196397
+XGBoost,3,mw,2,0.22493236676750916
+XGBoost,3,mw,3,0.181086822512998
+XGBoost,3,mw,4,0.1940454602387811
+XGBoost,3,mw,5,0.17025961500568998
+XGBoost,3,mw,6,0.1878366786802399
+XGBoost,3,mw,7,0.2022085740185493
+XGBoost,3,mw,8,0.18103602363487892
+XGBoost,3,mw,9,0.21523961800529534
+XGBoost,3,MW_g_mol,0,-0.0011239601631083396
+XGBoost,3,MW_g_mol,1,0.05681470471428374
+XGBoost,3,MW_g_mol,2,0.0008248289527771346
+XGBoost,3,MW_g_mol,3,0.03693371047931682
+XGBoost,3,MW_g_mol,4,0.011364666088968023
+XGBoost,3,MW_g_mol,5,0.04369516527783701
+XGBoost,3,MW_g_mol,6,0.01028984994909199
+XGBoost,3,MW_g_mol,7,0.047623195019366404
+XGBoost,3,MW_g_mol,8,0.014073608798326087
+XGBoost,3,MW_g_mol,9,0.008659817788855606
+XGBoost,3,carbon_number,0,0.023169235186109582
+XGBoost,3,carbon_number,1,0.015034167139121757
+XGBoost,3,carbon_number,2,-0.0015171525269135344
+XGBoost,3,carbon_number,3,0.027975265398583193
+XGBoost,3,carbon_number,4,0.024318277241754727
+XGBoost,3,carbon_number,5,0.018931205544526875
+XGBoost,3,carbon_number,6,0.025487025184986578
+XGBoost,3,carbon_number,7,0.017652737487236614
+XGBoost,3,carbon_number,8,0.01339638854447589
+XGBoost,3,carbon_number,9,0.018641309795126904
+XGBoost,3,PFSA,0,-0.0018227355948907675
+XGBoost,3,PFSA,1,-0.0030747880852641796
+XGBoost,3,PFSA,2,-0.001245098594463534
+XGBoost,3,PFSA,3,-0.0007390950212584624
+XGBoost,3,PFSA,4,-0.001509061921743604
+XGBoost,3,PFSA,5,-0.0020812143628792246
+XGBoost,3,PFSA,6,-0.0013474214679799479
+XGBoost,3,PFSA,7,-0.004124352530435638
+XGBoost,3,PFSA,8,-0.003813036395397207
+XGBoost,3,PFSA,9,-0.0020487999431438864
+XGBoost,3,mz,0,-0.0017172427841017912
+XGBoost,3,mz,1,-0.006122874050819682
+XGBoost,3,mz,2,0.0049608926331828895
+XGBoost,3,mz,3,0.0051710924304911865
+XGBoost,3,mz,4,0.0030855537120926257
+XGBoost,3,mz,5,0.009467039335335992
+XGBoost,3,mz,6,0.020625865835658175
+XGBoost,3,mz,7,0.016285666201373616
+XGBoost,3,mz,8,-0.010357692548748743
+XGBoost,3,mz,9,0.0011525169792729884
+XGBoost,3,feed_pH,0,0.03854190088304288
+XGBoost,3,feed_pH,1,0.017750163770559046
+XGBoost,3,feed_pH,2,0.0234762517293301
+XGBoost,3,feed_pH,3,0.02409545625229348
+XGBoost,3,feed_pH,4,0.013613461271708704
+XGBoost,3,feed_pH,5,0.022786778173490063
+XGBoost,3,feed_pH,6,0.019680496304228634
+XGBoost,3,feed_pH,7,0.014920453031533998
+XGBoost,3,feed_pH,8,0.02762566550786638
+XGBoost,3,feed_pH,9,0.026467320695594543
+XGBoost,3,ionic_strength_mM,0,-0.015733261996019654
+XGBoost,3,ionic_strength_mM,1,-0.01913806101214577
+XGBoost,3,ionic_strength_mM,2,-0.01876963376679175
+XGBoost,3,ionic_strength_mM,3,-0.02582370985539606
+XGBoost,3,ionic_strength_mM,4,-0.01570754688309639
+XGBoost,3,ionic_strength_mM,5,-0.017941398008248788
+XGBoost,3,ionic_strength_mM,6,-0.016928818539853174
+XGBoost,3,ionic_strength_mM,7,-0.02024056891497006
+XGBoost,3,ionic_strength_mM,8,-0.020008092870516303
+XGBoost,3,ionic_strength_mM,9,-0.01860332892057892
+XGBoost,3,divalent_cation_mM,0,-0.0038292736754328427
+XGBoost,3,divalent_cation_mM,1,0.002649575126648762
+XGBoost,3,divalent_cation_mM,2,-0.0011020764168524488
+XGBoost,3,divalent_cation_mM,3,-0.00465021446388314
+XGBoost,3,divalent_cation_mM,4,0.0006338368275145001
+XGBoost,3,divalent_cation_mM,5,-0.0002794462030870637
+XGBoost,3,divalent_cation_mM,6,-0.0016905013647711131
+XGBoost,3,divalent_cation_mM,7,-0.0006629965452226161
+XGBoost,3,divalent_cation_mM,8,0.0043921048008987995
+XGBoost,3,divalent_cation_mM,9,0.00399149758381856
+XGBoost,3,pressure_bar,0,0.0002352709722018842
+XGBoost,3,pressure_bar,1,0.001743567225517828
+XGBoost,3,pressure_bar,2,-0.0002107579735628473
+XGBoost,3,pressure_bar,3,-0.004258179463021872
+XGBoost,3,pressure_bar,4,-0.001074299422475944
+XGBoost,3,pressure_bar,5,-0.004533680674001284
+XGBoost,3,pressure_bar,6,-0.006905079271969594
+XGBoost,3,pressure_bar,7,-0.003682755355021272
+XGBoost,3,pressure_bar,8,-0.0008437399419323199
+XGBoost,3,pressure_bar,9,0.006293881298346071
+XGBoost,3,feed_conc_ug_L,0,-0.028225704184390965
+XGBoost,3,feed_conc_ug_L,1,-0.03482082788657925
+XGBoost,3,feed_conc_ug_L,2,-0.024344535942430134
+XGBoost,3,feed_conc_ug_L,3,-0.029617526849438414
+XGBoost,3,feed_conc_ug_L,4,-0.01446899593823825
+XGBoost,3,feed_conc_ug_L,5,-0.0220786179643494
+XGBoost,3,feed_conc_ug_L,6,-0.02389050788891567
+XGBoost,3,feed_conc_ug_L,7,-0.03331428847708462
+XGBoost,3,feed_conc_ug_L,8,-0.02355168136078556
+XGBoost,3,feed_conc_ug_L,9,-0.04061257689197073
+XGBoost,3,DOC_mg_L,0,0.0014731627297577266
+XGBoost,3,DOC_mg_L,1,0.0003728343865680994
+XGBoost,3,DOC_mg_L,2,0.007343190242287356
+XGBoost,3,DOC_mg_L,3,0.0017245344102621019
+XGBoost,3,DOC_mg_L,4,-3.4219938013113627e-05
+XGBoost,3,DOC_mg_L,5,0.0004349762630971865
+XGBoost,3,DOC_mg_L,6,0.0009724535823552038
+XGBoost,3,DOC_mg_L,7,0.0003146801174003233
+XGBoost,3,DOC_mg_L,8,0.0016871953019333974
+XGBoost,3,DOC_mg_L,9,0.00022493650424026956
+XGBoost,3,PWP_LMH_bar,0,0.16106350628754507
+XGBoost,3,PWP_LMH_bar,1,0.19405343980997403
+XGBoost,3,PWP_LMH_bar,2,0.1799766037684396
+XGBoost,3,PWP_LMH_bar,3,0.20318122887623757
+XGBoost,3,PWP_LMH_bar,4,0.1633665340088407
+XGBoost,3,PWP_LMH_bar,5,0.20953366122393213
+XGBoost,3,PWP_LMH_bar,6,0.1907856961360579
+XGBoost,3,PWP_LMH_bar,7,0.17510580064496672
+XGBoost,3,PWP_LMH_bar,8,0.2341151691786324
+XGBoost,3,PWP_LMH_bar,9,0.16800425990799916
+XGBoost,4,mw,0,0.5424304512835572
+XGBoost,4,mw,1,0.47478322569734965
+XGBoost,4,mw,2,0.4150103493048456
+XGBoost,4,mw,3,0.527780924828912
+XGBoost,4,mw,4,0.47112230743122097
+XGBoost,4,mw,5,0.4370060082864293
+XGBoost,4,mw,6,0.48706587926138534
+XGBoost,4,mw,7,0.46438978971273204
+XGBoost,4,mw,8,0.40542749888753105
+XGBoost,4,mw,9,0.5083467499654366
+XGBoost,4,MW_g_mol,0,0.1388679792705645
+XGBoost,4,MW_g_mol,1,0.13078016129390757
+XGBoost,4,MW_g_mol,2,0.11813222283901015
+XGBoost,4,MW_g_mol,3,0.1658997313261188
+XGBoost,4,MW_g_mol,4,0.1137001149532384
+XGBoost,4,MW_g_mol,5,0.1252018949435585
+XGBoost,4,MW_g_mol,6,0.1505658413921087
+XGBoost,4,MW_g_mol,7,0.12118419066310959
+XGBoost,4,MW_g_mol,8,0.13219417322827576
+XGBoost,4,MW_g_mol,9,0.142463011365223
+XGBoost,4,carbon_number,0,0.056212404422182005
+XGBoost,4,carbon_number,1,0.07064142003375817
+XGBoost,4,carbon_number,2,0.050828008149817805
+XGBoost,4,carbon_number,3,0.0464390406784736
+XGBoost,4,carbon_number,4,0.05225112228563633
+XGBoost,4,carbon_number,5,0.040380095139495364
+XGBoost,4,carbon_number,6,0.06415136037895885
+XGBoost,4,carbon_number,7,0.06628993891394463
+XGBoost,4,carbon_number,8,0.06035349110839383
+XGBoost,4,carbon_number,9,0.04646262012990798
+XGBoost,4,PFSA,0,0.011816788008020107
+XGBoost,4,PFSA,1,0.012496789998604263
+XGBoost,4,PFSA,2,0.012316187224086561
+XGBoost,4,PFSA,3,0.014600917045543338
+XGBoost,4,PFSA,4,0.00824103023627698
+XGBoost,4,PFSA,5,0.010201137475475797
+XGBoost,4,PFSA,6,0.013484020397590446
+XGBoost,4,PFSA,7,0.009379831189909371
+XGBoost,4,PFSA,8,0.013904263987458698
+XGBoost,4,PFSA,9,0.010428740903507205
+XGBoost,4,mz,0,0.0612104197700567
+XGBoost,4,mz,1,0.05533683149199142
+XGBoost,4,mz,2,0.050026640147669
+XGBoost,4,mz,3,0.0364262793752661
+XGBoost,4,mz,4,0.06488154538175106
+XGBoost,4,mz,5,0.05760156359177471
+XGBoost,4,mz,6,0.05409017195169441
+XGBoost,4,mz,7,0.05643127564548489
+XGBoost,4,mz,8,0.0574114669829594
+XGBoost,4,mz,9,0.05610596340447793
+XGBoost,4,feed_pH,0,0.066180380557466
+XGBoost,4,feed_pH,1,0.08552900033814659
+XGBoost,4,feed_pH,2,0.10874499327823473
+XGBoost,4,feed_pH,3,0.1020798480523245
+XGBoost,4,feed_pH,4,0.09629061720885446
+XGBoost,4,feed_pH,5,0.09182859275950905
+XGBoost,4,feed_pH,6,0.11470315067952697
+XGBoost,4,feed_pH,7,0.0984671545649467
+XGBoost,4,feed_pH,8,0.09553209350851
+XGBoost,4,feed_pH,9,0.08652513774958037
+XGBoost,4,ionic_strength_mM,0,0.005194433393944542
+XGBoost,4,ionic_strength_mM,1,-0.010231719437660658
+XGBoost,4,ionic_strength_mM,2,0.006268078759129048
+XGBoost,4,ionic_strength_mM,3,-0.0017472953358820265
+XGBoost,4,ionic_strength_mM,4,0.0028828400293088308
+XGBoost,4,ionic_strength_mM,5,0.0025383601320597693
+XGBoost,4,ionic_strength_mM,6,-0.006473673547176095
+XGBoost,4,ionic_strength_mM,7,-0.002849389884312048
+XGBoost,4,ionic_strength_mM,8,0.00041203447161086704
+XGBoost,4,ionic_strength_mM,9,-0.011847565198615073
+XGBoost,4,divalent_cation_mM,0,-0.012284862719670109
+XGBoost,4,divalent_cation_mM,1,-0.015096040036905789
+XGBoost,4,divalent_cation_mM,2,-0.0028745200860351705
+XGBoost,4,divalent_cation_mM,3,0.006658294533965381
+XGBoost,4,divalent_cation_mM,4,-0.007333213628102131
+XGBoost,4,divalent_cation_mM,5,-0.0017517315422126423
+XGBoost,4,divalent_cation_mM,6,-0.013202717548619902
+XGBoost,4,divalent_cation_mM,7,-0.001067294057586654
+XGBoost,4,divalent_cation_mM,8,-0.007688634076112089
+XGBoost,4,divalent_cation_mM,9,-0.009198638145210047
+XGBoost,4,pressure_bar,0,0.018044641282364604
+XGBoost,4,pressure_bar,1,0.008663046345256054
+XGBoost,4,pressure_bar,2,0.024558932946739054
+XGBoost,4,pressure_bar,3,0.009089695317965552
+XGBoost,4,pressure_bar,4,0.0053428046315111555
+XGBoost,4,pressure_bar,5,0.003823997758241715
+XGBoost,4,pressure_bar,6,0.003205305549284221
+XGBoost,4,pressure_bar,7,0.0075518520224281405
+XGBoost,4,pressure_bar,8,0.01936449235252602
+XGBoost,4,pressure_bar,9,0.014783886480889463
+XGBoost,4,feed_conc_ug_L,0,0.028027911837819497
+XGBoost,4,feed_conc_ug_L,1,0.0458799172342953
+XGBoost,4,feed_conc_ug_L,2,0.04885499347903799
+XGBoost,4,feed_conc_ug_L,3,0.04088943325453931
+XGBoost,4,feed_conc_ug_L,4,0.029482177643371688
+XGBoost,4,feed_conc_ug_L,5,0.045161098786648646
+XGBoost,4,feed_conc_ug_L,6,0.0533313233197662
+XGBoost,4,feed_conc_ug_L,7,0.029725437632925233
+XGBoost,4,feed_conc_ug_L,8,0.02919991886936224
+XGBoost,4,feed_conc_ug_L,9,0.04033362218840575
+XGBoost,4,DOC_mg_L,0,0.003992407542183107
+XGBoost,4,DOC_mg_L,1,0.00813351042332433
+XGBoost,4,DOC_mg_L,2,0.0061483670554493
+XGBoost,4,DOC_mg_L,3,0.012502344569019996
+XGBoost,4,DOC_mg_L,4,0.007128251280488107
+XGBoost,4,DOC_mg_L,5,0.006756029247851125
+XGBoost,4,DOC_mg_L,6,0.007000277624596429
+XGBoost,4,DOC_mg_L,7,0.00466679473196141
+XGBoost,4,DOC_mg_L,8,0.006975981844491219
+XGBoost,4,DOC_mg_L,9,0.0072640170022104655
+XGBoost,4,PWP_LMH_bar,0,-0.009448701061406939
+XGBoost,4,PWP_LMH_bar,1,0.01011986572122947
+XGBoost,4,PWP_LMH_bar,2,0.03600214509441091
+XGBoost,4,PWP_LMH_bar,3,0.015930410071942958
+XGBoost,4,PWP_LMH_bar,4,0.04991054483543189
+XGBoost,4,PWP_LMH_bar,5,0.038138849141086006
+XGBoost,4,PWP_LMH_bar,6,0.019480520817351632
+XGBoost,4,PWP_LMH_bar,7,0.027955556359054
+XGBoost,4,PWP_LMH_bar,8,0.025696423968952775
+XGBoost,4,PWP_LMH_bar,9,0.005857516625362158
+SVR (RBF kernel),0,mw,0,0.024128291434686755
+SVR (RBF kernel),0,mw,1,-0.02993702192677694
+SVR (RBF kernel),0,mw,2,0.01636882411962637
+SVR (RBF kernel),0,mw,3,0.019406672232118116
+SVR (RBF kernel),0,mw,4,-0.001336119646312084
+SVR (RBF kernel),0,mw,5,-0.015555024528035588
+SVR (RBF kernel),0,mw,6,-0.02688644696386222
+SVR (RBF kernel),0,mw,7,-0.007756533400766208
+SVR (RBF kernel),0,mw,8,0.005686010583326628
+SVR (RBF kernel),0,mw,9,0.02792491586335566
+SVR (RBF kernel),0,MW_g_mol,0,0.11077837911068944
+SVR (RBF kernel),0,MW_g_mol,1,0.1136339734812899
+SVR (RBF kernel),0,MW_g_mol,2,0.10864469447319036
+SVR (RBF kernel),0,MW_g_mol,3,0.10510101486355938
+SVR (RBF kernel),0,MW_g_mol,4,0.1345531048243962
+SVR (RBF kernel),0,MW_g_mol,5,0.12203758475110649
+SVR (RBF kernel),0,MW_g_mol,6,0.1326237172671444
+SVR (RBF kernel),0,MW_g_mol,7,0.11916585394067547
+SVR (RBF kernel),0,MW_g_mol,8,0.10993019244482427
+SVR (RBF kernel),0,MW_g_mol,9,0.11331472103584528
+SVR (RBF kernel),0,carbon_number,0,0.24433093351483526
+SVR (RBF kernel),0,carbon_number,1,0.20908708256316555
+SVR (RBF kernel),0,carbon_number,2,0.2640737909720995
+SVR (RBF kernel),0,carbon_number,3,0.295837208154735
+SVR (RBF kernel),0,carbon_number,4,0.2725569582720614
+SVR (RBF kernel),0,carbon_number,5,0.2683629926690453
+SVR (RBF kernel),0,carbon_number,6,0.23987370704122413
+SVR (RBF kernel),0,carbon_number,7,0.21957309448115758
+SVR (RBF kernel),0,carbon_number,8,0.25811492922861967
+SVR (RBF kernel),0,carbon_number,9,0.24381811683404153
+SVR (RBF kernel),0,PFSA,0,-0.0005167290947062364
+SVR (RBF kernel),0,PFSA,1,-0.0011385469156117711
+SVR (RBF kernel),0,PFSA,2,-0.000556629520735985
+SVR (RBF kernel),0,PFSA,3,8.3161289144984e-05
+SVR (RBF kernel),0,PFSA,4,-5.4352581136285494e-05
+SVR (RBF kernel),0,PFSA,5,-0.0004348849262322263
+SVR (RBF kernel),0,PFSA,6,-0.0008994747866754027
+SVR (RBF kernel),0,PFSA,7,-0.0011279479194163944
+SVR (RBF kernel),0,PFSA,8,0.0003025514936020324
+SVR (RBF kernel),0,PFSA,9,6.347309636023368e-05
+SVR (RBF kernel),0,mz,0,0.008105453081288738
+SVR (RBF kernel),0,mz,1,0.014344773183093351
+SVR (RBF kernel),0,mz,2,-0.003915214319408111
+SVR (RBF kernel),0,mz,3,0.006245961833577951
+SVR (RBF kernel),0,mz,4,0.015921156593791008
+SVR (RBF kernel),0,mz,5,0.00032954996564060757
+SVR (RBF kernel),0,mz,6,0.01988913056021102
+SVR (RBF kernel),0,mz,7,0.03988498024442699
+SVR (RBF kernel),0,mz,8,0.01386651992364707
+SVR (RBF kernel),0,mz,9,0.009180340452325186
+SVR (RBF kernel),0,feed_pH,0,0.05500840798833495
+SVR (RBF kernel),0,feed_pH,1,0.04801980924414062
+SVR (RBF kernel),0,feed_pH,2,0.09872775636240516
+SVR (RBF kernel),0,feed_pH,3,0.08302090334667889
+SVR (RBF kernel),0,feed_pH,4,0.06081133238200609
+SVR (RBF kernel),0,feed_pH,5,0.06316137424907065
+SVR (RBF kernel),0,feed_pH,6,0.06565433603398552
+SVR (RBF kernel),0,feed_pH,7,0.0680506844240103
+SVR (RBF kernel),0,feed_pH,8,0.06252361441814536
+SVR (RBF kernel),0,feed_pH,9,0.10271869373368059
+SVR (RBF kernel),0,ionic_strength_mM,0,-0.01924339914256401
+SVR (RBF kernel),0,ionic_strength_mM,1,-0.023799205168572812
+SVR (RBF kernel),0,ionic_strength_mM,2,-0.020344266423382162
+SVR (RBF kernel),0,ionic_strength_mM,3,-0.01986337158803453
+SVR (RBF kernel),0,ionic_strength_mM,4,0.0004575446695513907
+SVR (RBF kernel),0,ionic_strength_mM,5,-0.008462117053191776
+SVR (RBF kernel),0,ionic_strength_mM,6,-0.03437883466873959
+SVR (RBF kernel),0,ionic_strength_mM,7,-0.013071709594936864
+SVR (RBF kernel),0,ionic_strength_mM,8,-0.01570782805259452
+SVR (RBF kernel),0,ionic_strength_mM,9,-0.010091618150423254
+SVR (RBF kernel),0,divalent_cation_mM,0,0.0011444133450717597
+SVR (RBF kernel),0,divalent_cation_mM,1,0.0008238480098079481
+SVR (RBF kernel),0,divalent_cation_mM,2,-0.006244048763160759
+SVR (RBF kernel),0,divalent_cation_mM,3,0.011859151596009698
+SVR (RBF kernel),0,divalent_cation_mM,4,-0.007344396148459387
+SVR (RBF kernel),0,divalent_cation_mM,5,-0.011177173686354291
+SVR (RBF kernel),0,divalent_cation_mM,6,0.006640358341665653
+SVR (RBF kernel),0,divalent_cation_mM,7,0.0031791850574393044
+SVR (RBF kernel),0,divalent_cation_mM,8,0.01690826662000644
+SVR (RBF kernel),0,divalent_cation_mM,9,-0.0037150816932853825
+SVR (RBF kernel),0,pressure_bar,0,-0.01924373629166065
+SVR (RBF kernel),0,pressure_bar,1,-0.015992621659234763
+SVR (RBF kernel),0,pressure_bar,2,-0.024639857345403415
+SVR (RBF kernel),0,pressure_bar,3,-0.015159424868288252
+SVR (RBF kernel),0,pressure_bar,4,-0.01708362597425339
+SVR (RBF kernel),0,pressure_bar,5,-0.022177894703287127
+SVR (RBF kernel),0,pressure_bar,6,-0.01673469740749678
+SVR (RBF kernel),0,pressure_bar,7,-0.021465878539273064
+SVR (RBF kernel),0,pressure_bar,8,-0.02660114902373989
+SVR (RBF kernel),0,pressure_bar,9,-0.021818349549854177
+SVR (RBF kernel),0,feed_conc_ug_L,0,0.0350911881733722
+SVR (RBF kernel),0,feed_conc_ug_L,1,0.037941050965709544
+SVR (RBF kernel),0,feed_conc_ug_L,2,0.03814225276555683
+SVR (RBF kernel),0,feed_conc_ug_L,3,0.0379203031887706
+SVR (RBF kernel),0,feed_conc_ug_L,4,0.038144921513893704
+SVR (RBF kernel),0,feed_conc_ug_L,5,0.03607144308405519
+SVR (RBF kernel),0,feed_conc_ug_L,6,0.03786906892672459
+SVR (RBF kernel),0,feed_conc_ug_L,7,0.03205241141910631
+SVR (RBF kernel),0,feed_conc_ug_L,8,0.03187181301358866
+SVR (RBF kernel),0,feed_conc_ug_L,9,0.03360317920931921
+SVR (RBF kernel),0,DOC_mg_L,0,-0.003849826301299597
+SVR (RBF kernel),0,DOC_mg_L,1,-0.005436191290906889
+SVR (RBF kernel),0,DOC_mg_L,2,-0.0058112166486596895
+SVR (RBF kernel),0,DOC_mg_L,3,-0.0007943595227535294
+SVR (RBF kernel),0,DOC_mg_L,4,-0.011116825469884573
+SVR (RBF kernel),0,DOC_mg_L,5,-0.006045462898844334
+SVR (RBF kernel),0,DOC_mg_L,6,-0.0021213080574066234
+SVR (RBF kernel),0,DOC_mg_L,7,-0.003455119003827112
+SVR (RBF kernel),0,DOC_mg_L,8,-0.008958258182576118
+SVR (RBF kernel),0,DOC_mg_L,9,-0.002105545484192617
+SVR (RBF kernel),0,PWP_LMH_bar,0,-0.027532186691524574
+SVR (RBF kernel),0,PWP_LMH_bar,1,-0.02992672575379396
+SVR (RBF kernel),0,PWP_LMH_bar,2,-0.03364568656669653
+SVR (RBF kernel),0,PWP_LMH_bar,3,-0.02260310919224484
+SVR (RBF kernel),0,PWP_LMH_bar,4,-0.027848780732501188
+SVR (RBF kernel),0,PWP_LMH_bar,5,-0.0325305671769659
+SVR (RBF kernel),0,PWP_LMH_bar,6,-0.026395254630090292
+SVR (RBF kernel),0,PWP_LMH_bar,7,-0.020755707285911917
+SVR (RBF kernel),0,PWP_LMH_bar,8,-0.026240087249760013
+SVR (RBF kernel),0,PWP_LMH_bar,9,-0.032264141180396444
+SVR (RBF kernel),1,mw,0,0.09031483449674049
+SVR (RBF kernel),1,mw,1,0.09311670792655213
+SVR (RBF kernel),1,mw,2,0.09517433987444213
+SVR (RBF kernel),1,mw,3,0.10323140904367845
+SVR (RBF kernel),1,mw,4,0.07515746059882844
+SVR (RBF kernel),1,mw,5,0.07487724384429495
+SVR (RBF kernel),1,mw,6,0.08721433553989388
+SVR (RBF kernel),1,mw,7,0.06939140278741818
+SVR (RBF kernel),1,mw,8,0.07899891776250179
+SVR (RBF kernel),1,mw,9,0.07041354635186725
+SVR (RBF kernel),1,MW_g_mol,0,0.017097323433027167
+SVR (RBF kernel),1,MW_g_mol,1,0.013917180691983888
+SVR (RBF kernel),1,MW_g_mol,2,0.013010996860372104
+SVR (RBF kernel),1,MW_g_mol,3,0.024014122770356083
+SVR (RBF kernel),1,MW_g_mol,4,0.02606678674909846
+SVR (RBF kernel),1,MW_g_mol,5,0.003162862168918368
+SVR (RBF kernel),1,MW_g_mol,6,0.01713255852896145
+SVR (RBF kernel),1,MW_g_mol,7,0.022071699956773716
+SVR (RBF kernel),1,MW_g_mol,8,0.01375751484456389
+SVR (RBF kernel),1,MW_g_mol,9,0.020446316097696315
+SVR (RBF kernel),1,carbon_number,0,0.5176782533647134
+SVR (RBF kernel),1,carbon_number,1,0.455775316485581
+SVR (RBF kernel),1,carbon_number,2,0.502427168524355
+SVR (RBF kernel),1,carbon_number,3,0.4362098050374147
+SVR (RBF kernel),1,carbon_number,4,0.4364785952252187
+SVR (RBF kernel),1,carbon_number,5,0.4977780999128719
+SVR (RBF kernel),1,carbon_number,6,0.459116517427517
+SVR (RBF kernel),1,carbon_number,7,0.5210621706476405
+SVR (RBF kernel),1,carbon_number,8,0.5129972042380292
+SVR (RBF kernel),1,carbon_number,9,0.526016204783215
+SVR (RBF kernel),1,PFSA,0,-0.0008427640070233222
+SVR (RBF kernel),1,PFSA,1,-0.0023848380353455045
+SVR (RBF kernel),1,PFSA,2,-0.0015405462498905287
+SVR (RBF kernel),1,PFSA,3,-0.0027450757082515542
+SVR (RBF kernel),1,PFSA,4,-0.0004891596740381754
+SVR (RBF kernel),1,PFSA,5,-0.0009526857339045014
+SVR (RBF kernel),1,PFSA,6,-0.002157671347664647
+SVR (RBF kernel),1,PFSA,7,-0.002768492283155455
+SVR (RBF kernel),1,PFSA,8,-0.0035530354751859283
+SVR (RBF kernel),1,PFSA,9,-0.0018142343141974715
+SVR (RBF kernel),1,mz,0,0.018831512486369828
+SVR (RBF kernel),1,mz,1,0.013009398561547147
+SVR (RBF kernel),1,mz,2,0.013393933975793804
+SVR (RBF kernel),1,mz,3,0.010159330689344381
+SVR (RBF kernel),1,mz,4,0.009984622172202418
+SVR (RBF kernel),1,mz,5,0.013786667322998714
+SVR (RBF kernel),1,mz,6,0.009959931391155807
+SVR (RBF kernel),1,mz,7,0.009322304640394297
+SVR (RBF kernel),1,mz,8,0.013959745159550785
+SVR (RBF kernel),1,mz,9,0.017787541756000724
+SVR (RBF kernel),1,feed_pH,0,-0.037384068286084315
+SVR (RBF kernel),1,feed_pH,1,-0.041412656122036706
+SVR (RBF kernel),1,feed_pH,2,-0.03254184228577783
+SVR (RBF kernel),1,feed_pH,3,-0.04511950375810758
+SVR (RBF kernel),1,feed_pH,4,-0.02735886404226373
+SVR (RBF kernel),1,feed_pH,5,-0.04863056983224556
+SVR (RBF kernel),1,feed_pH,6,-0.042781728406989905
+SVR (RBF kernel),1,feed_pH,7,-0.03875294281439756
+SVR (RBF kernel),1,feed_pH,8,-0.025704053593812004
+SVR (RBF kernel),1,feed_pH,9,-0.03844222781678219
+SVR (RBF kernel),1,ionic_strength_mM,0,-0.017066049614551604
+SVR (RBF kernel),1,ionic_strength_mM,1,-0.014260872131645064
+SVR (RBF kernel),1,ionic_strength_mM,2,-0.022083832236787893
+SVR (RBF kernel),1,ionic_strength_mM,3,-0.005886474720396717
+SVR (RBF kernel),1,ionic_strength_mM,4,-0.011565747781902003
+SVR (RBF kernel),1,ionic_strength_mM,5,-0.01906291475090971
+SVR (RBF kernel),1,ionic_strength_mM,6,-0.0037893298926893193
+SVR (RBF kernel),1,ionic_strength_mM,7,-0.02399504868523228
+SVR (RBF kernel),1,ionic_strength_mM,8,-0.020063655031098526
+SVR (RBF kernel),1,ionic_strength_mM,9,-0.022158969503181858
+SVR (RBF kernel),1,divalent_cation_mM,0,0.010735379429030911
+SVR (RBF kernel),1,divalent_cation_mM,1,0.014228859350104206
+SVR (RBF kernel),1,divalent_cation_mM,2,0.02156034215400071
+SVR (RBF kernel),1,divalent_cation_mM,3,0.028576326195628443
+SVR (RBF kernel),1,divalent_cation_mM,4,0.018499251597557054
+SVR (RBF kernel),1,divalent_cation_mM,5,0.024870584431066045
+SVR (RBF kernel),1,divalent_cation_mM,6,0.01770236192990471
+SVR (RBF kernel),1,divalent_cation_mM,7,0.02493033367705655
+SVR (RBF kernel),1,divalent_cation_mM,8,0.018237054054466406
+SVR (RBF kernel),1,divalent_cation_mM,9,0.019522583930812742
+SVR (RBF kernel),1,pressure_bar,0,-0.01696575161573366
+SVR (RBF kernel),1,pressure_bar,1,-0.007170779738153166
+SVR (RBF kernel),1,pressure_bar,2,-0.006734941246772763
+SVR (RBF kernel),1,pressure_bar,3,-0.005981165430395063
+SVR (RBF kernel),1,pressure_bar,4,0.005597909665654099
+SVR (RBF kernel),1,pressure_bar,5,0.008886626202061931
+SVR (RBF kernel),1,pressure_bar,6,0.02040561344624814
+SVR (RBF kernel),1,pressure_bar,7,-0.06460244752762179
+SVR (RBF kernel),1,pressure_bar,8,-0.010688739753929588
+SVR (RBF kernel),1,pressure_bar,9,-0.002004630486364123
+SVR (RBF kernel),1,feed_conc_ug_L,0,0.0758733162968045
+SVR (RBF kernel),1,feed_conc_ug_L,1,0.050270551548718845
+SVR (RBF kernel),1,feed_conc_ug_L,2,0.06677184846754936
+SVR (RBF kernel),1,feed_conc_ug_L,3,0.07897598491188951
+SVR (RBF kernel),1,feed_conc_ug_L,4,0.07118135982339846
+SVR (RBF kernel),1,feed_conc_ug_L,5,0.06995459117804559
+SVR (RBF kernel),1,feed_conc_ug_L,6,0.06126943049921807
+SVR (RBF kernel),1,feed_conc_ug_L,7,0.07117671425632655
+SVR (RBF kernel),1,feed_conc_ug_L,8,0.0712565965529871
+SVR (RBF kernel),1,feed_conc_ug_L,9,0.05510033959554694
+SVR (RBF kernel),1,DOC_mg_L,0,-0.0010513548813593232
+SVR (RBF kernel),1,DOC_mg_L,1,-0.003617752201264035
+SVR (RBF kernel),1,DOC_mg_L,2,0.004528196797419892
+SVR (RBF kernel),1,DOC_mg_L,3,0.006553332541611501
+SVR (RBF kernel),1,DOC_mg_L,4,0.0037780421466784286
+SVR (RBF kernel),1,DOC_mg_L,5,-0.0002899757199489317
+SVR (RBF kernel),1,DOC_mg_L,6,0.0005422227321424389
+SVR (RBF kernel),1,DOC_mg_L,7,0.002668929424241684
+SVR (RBF kernel),1,DOC_mg_L,8,0.0032772563067943183
+SVR (RBF kernel),1,DOC_mg_L,9,-0.002724389070109634
+SVR (RBF kernel),1,PWP_LMH_bar,0,-0.004323357616120238
+SVR (RBF kernel),1,PWP_LMH_bar,1,-0.002262166874613003
+SVR (RBF kernel),1,PWP_LMH_bar,2,-0.001851111723211285
+SVR (RBF kernel),1,PWP_LMH_bar,3,-0.008474239370201753
+SVR (RBF kernel),1,PWP_LMH_bar,4,-0.0014512804713486815
+SVR (RBF kernel),1,PWP_LMH_bar,5,-0.0005404655961899207
+SVR (RBF kernel),1,PWP_LMH_bar,6,-0.005567927831694575
+SVR (RBF kernel),1,PWP_LMH_bar,7,0.0005957471663452507
+SVR (RBF kernel),1,PWP_LMH_bar,8,-0.002979473154601564
+SVR (RBF kernel),1,PWP_LMH_bar,9,-0.0057640960264712104
+SVR (RBF kernel),2,mw,0,0.7948363540323311
+SVR (RBF kernel),2,mw,1,0.7078285997199654
+SVR (RBF kernel),2,mw,2,0.7161758541426553
+SVR (RBF kernel),2,mw,3,0.7168638655020902
+SVR (RBF kernel),2,mw,4,0.7361788780018195
+SVR (RBF kernel),2,mw,5,0.7363181638893508
+SVR (RBF kernel),2,mw,6,0.6019053137182202
+SVR (RBF kernel),2,mw,7,0.6945354504751213
+SVR (RBF kernel),2,mw,8,0.612612562399653
+SVR (RBF kernel),2,mw,9,0.664118776791772
+SVR (RBF kernel),2,MW_g_mol,0,0.02382353532768522
+SVR (RBF kernel),2,MW_g_mol,1,0.03534914984829873
+SVR (RBF kernel),2,MW_g_mol,2,0.06710682549022362
+SVR (RBF kernel),2,MW_g_mol,3,0.04032260313984182
+SVR (RBF kernel),2,MW_g_mol,4,0.04600513199228651
+SVR (RBF kernel),2,MW_g_mol,5,0.03991704776422522
+SVR (RBF kernel),2,MW_g_mol,6,0.04285667497860768
+SVR (RBF kernel),2,MW_g_mol,7,0.047771006781021086
+SVR (RBF kernel),2,MW_g_mol,8,0.039509899184204444
+SVR (RBF kernel),2,MW_g_mol,9,0.04922589403559274
+SVR (RBF kernel),2,carbon_number,0,0.12246440051146901
+SVR (RBF kernel),2,carbon_number,1,0.13003309139304786
+SVR (RBF kernel),2,carbon_number,2,0.12308708459236817
+SVR (RBF kernel),2,carbon_number,3,0.12566228447838257
+SVR (RBF kernel),2,carbon_number,4,0.14327163543388388
+SVR (RBF kernel),2,carbon_number,5,0.08246203677633512
+SVR (RBF kernel),2,carbon_number,6,0.11352883186491414
+SVR (RBF kernel),2,carbon_number,7,0.09493112215767363
+SVR (RBF kernel),2,carbon_number,8,0.10227112382475889
+SVR (RBF kernel),2,carbon_number,9,0.12384534553730142
+SVR (RBF kernel),2,PFSA,0,-0.001521881521138413
+SVR (RBF kernel),2,PFSA,1,-0.0008770922062559805
+SVR (RBF kernel),2,PFSA,2,-0.004005001808586872
+SVR (RBF kernel),2,PFSA,3,-0.0028316326643922363
+SVR (RBF kernel),2,PFSA,4,-0.0012879190651398087
+SVR (RBF kernel),2,PFSA,5,-0.006022920841351587
+SVR (RBF kernel),2,PFSA,6,-0.0018974783012986052
+SVR (RBF kernel),2,PFSA,7,-0.0028732721188216015
+SVR (RBF kernel),2,PFSA,8,-0.004153083952439074
+SVR (RBF kernel),2,PFSA,9,-0.00754636074186843
+SVR (RBF kernel),2,mz,0,0.07724996563967967
+SVR (RBF kernel),2,mz,1,0.06264596651380372
+SVR (RBF kernel),2,mz,2,0.09757385234999383
+SVR (RBF kernel),2,mz,3,0.06528271831077093
+SVR (RBF kernel),2,mz,4,0.07641859876563406
+SVR (RBF kernel),2,mz,5,0.10164707835176956
+SVR (RBF kernel),2,mz,6,0.08756348250823853
+SVR (RBF kernel),2,mz,7,0.03144670112199677
+SVR (RBF kernel),2,mz,8,0.06087360731525293
+SVR (RBF kernel),2,mz,9,0.07539047661302312
+SVR (RBF kernel),2,feed_pH,0,0.10342167816348291
+SVR (RBF kernel),2,feed_pH,1,0.09787471907177547
+SVR (RBF kernel),2,feed_pH,2,0.07547529160590094
+SVR (RBF kernel),2,feed_pH,3,0.15093502676027826
+SVR (RBF kernel),2,feed_pH,4,0.11083227026333442
+SVR (RBF kernel),2,feed_pH,5,0.12014663766013456
+SVR (RBF kernel),2,feed_pH,6,0.11714759034434663
+SVR (RBF kernel),2,feed_pH,7,0.1480429997004309
+SVR (RBF kernel),2,feed_pH,8,0.1456361712015306
+SVR (RBF kernel),2,feed_pH,9,0.13538867339027538
+SVR (RBF kernel),2,ionic_strength_mM,0,0.059920626591489334
+SVR (RBF kernel),2,ionic_strength_mM,1,0.06220530334440544
+SVR (RBF kernel),2,ionic_strength_mM,2,0.05502005730791848
+SVR (RBF kernel),2,ionic_strength_mM,3,0.06043167155987339
+SVR (RBF kernel),2,ionic_strength_mM,4,0.0599381624796258
+SVR (RBF kernel),2,ionic_strength_mM,5,0.05888663007670569
+SVR (RBF kernel),2,ionic_strength_mM,6,0.049297269980372205
+SVR (RBF kernel),2,ionic_strength_mM,7,0.06364335793677056
+SVR (RBF kernel),2,ionic_strength_mM,8,0.06006951323956411
+SVR (RBF kernel),2,ionic_strength_mM,9,0.051209047042973355
+SVR (RBF kernel),2,divalent_cation_mM,0,-0.018244954119513324
+SVR (RBF kernel),2,divalent_cation_mM,1,-0.00820121524342099
+SVR (RBF kernel),2,divalent_cation_mM,2,-0.020511969282497544
+SVR (RBF kernel),2,divalent_cation_mM,3,-0.013519863868524551
+SVR (RBF kernel),2,divalent_cation_mM,4,-0.020274054003018405
+SVR (RBF kernel),2,divalent_cation_mM,5,-0.022490122480750108
+SVR (RBF kernel),2,divalent_cation_mM,6,-0.02000262880038184
+SVR (RBF kernel),2,divalent_cation_mM,7,-0.017039338112091018
+SVR (RBF kernel),2,divalent_cation_mM,8,-0.024451054158030505
+SVR (RBF kernel),2,divalent_cation_mM,9,-0.01625398031638059
+SVR (RBF kernel),2,pressure_bar,0,-0.06455185598038415
+SVR (RBF kernel),2,pressure_bar,1,-0.07010254549128558
+SVR (RBF kernel),2,pressure_bar,2,-0.07496117662856627
+SVR (RBF kernel),2,pressure_bar,3,-0.06800034534735233
+SVR (RBF kernel),2,pressure_bar,4,-0.07163923781742354
+SVR (RBF kernel),2,pressure_bar,5,-0.06902494552713834
+SVR (RBF kernel),2,pressure_bar,6,-0.06675245073058278
+SVR (RBF kernel),2,pressure_bar,7,-0.07460050915676586
+SVR (RBF kernel),2,pressure_bar,8,-0.0740734590381078
+SVR (RBF kernel),2,pressure_bar,9,-0.07434494185602314
+SVR (RBF kernel),2,feed_conc_ug_L,0,-0.13455726519564903
+SVR (RBF kernel),2,feed_conc_ug_L,1,-0.11402212669578404
+SVR (RBF kernel),2,feed_conc_ug_L,2,-0.0971895046237744
+SVR (RBF kernel),2,feed_conc_ug_L,3,-0.1138459998224568
+SVR (RBF kernel),2,feed_conc_ug_L,4,-0.11584244499589069
+SVR (RBF kernel),2,feed_conc_ug_L,5,-0.1155138081505358
+SVR (RBF kernel),2,feed_conc_ug_L,6,-0.1506954626626228
+SVR (RBF kernel),2,feed_conc_ug_L,7,-0.11795386636510996
+SVR (RBF kernel),2,feed_conc_ug_L,8,-0.12696437536495608
+SVR (RBF kernel),2,feed_conc_ug_L,9,-0.11061876124115344
+SVR (RBF kernel),2,DOC_mg_L,0,-0.11250467825434574
+SVR (RBF kernel),2,DOC_mg_L,1,-0.1100952926933233
+SVR (RBF kernel),2,DOC_mg_L,2,-0.10826280368812202
+SVR (RBF kernel),2,DOC_mg_L,3,-0.121864095780019
+SVR (RBF kernel),2,DOC_mg_L,4,-0.1295298816716346
+SVR (RBF kernel),2,DOC_mg_L,5,-0.08547520903459382
+SVR (RBF kernel),2,DOC_mg_L,6,-0.11218237698423428
+SVR (RBF kernel),2,DOC_mg_L,7,-0.09955003544069141
+SVR (RBF kernel),2,DOC_mg_L,8,-0.10213370792247078
+SVR (RBF kernel),2,DOC_mg_L,9,-0.11783856275364801
+SVR (RBF kernel),2,PWP_LMH_bar,0,-0.03020912864360925
+SVR (RBF kernel),2,PWP_LMH_bar,1,-0.03172199638088902
+SVR (RBF kernel),2,PWP_LMH_bar,2,-0.03853959724697287
+SVR (RBF kernel),2,PWP_LMH_bar,3,-0.03427673336371262
+SVR (RBF kernel),2,PWP_LMH_bar,4,-0.03170607536302783
+SVR (RBF kernel),2,PWP_LMH_bar,5,-0.02707731178114825
+SVR (RBF kernel),2,PWP_LMH_bar,6,-0.028852041390494687
+SVR (RBF kernel),2,PWP_LMH_bar,7,-0.03570519375365211
+SVR (RBF kernel),2,PWP_LMH_bar,8,-0.02646592441891893
+SVR (RBF kernel),2,PWP_LMH_bar,9,-0.0292217980123175
+SVR (RBF kernel),3,mw,0,0.5125190098894098
+SVR (RBF kernel),3,mw,1,0.4677679383311858
+SVR (RBF kernel),3,mw,2,0.4882113860478924
+SVR (RBF kernel),3,mw,3,0.487647843699066
+SVR (RBF kernel),3,mw,4,0.5027283921635087
+SVR (RBF kernel),3,mw,5,0.5058194349458226
+SVR (RBF kernel),3,mw,6,0.47705606633855047
+SVR (RBF kernel),3,mw,7,0.5224099647514583
+SVR (RBF kernel),3,mw,8,0.5025424835932873
+SVR (RBF kernel),3,mw,9,0.5581097071279127
+SVR (RBF kernel),3,MW_g_mol,0,-0.007842204811907116
+SVR (RBF kernel),3,MW_g_mol,1,-0.016386803742599043
+SVR (RBF kernel),3,MW_g_mol,2,-0.013812272799512693
+SVR (RBF kernel),3,MW_g_mol,3,-0.011262135746240243
+SVR (RBF kernel),3,MW_g_mol,4,-0.013299030369561815
+SVR (RBF kernel),3,MW_g_mol,5,-0.010176349680494412
+SVR (RBF kernel),3,MW_g_mol,6,-0.009695509820806247
+SVR (RBF kernel),3,MW_g_mol,7,-0.009162080899865477
+SVR (RBF kernel),3,MW_g_mol,8,-0.010198230094916716
+SVR (RBF kernel),3,MW_g_mol,9,-0.005732401775527807
+SVR (RBF kernel),3,carbon_number,0,0.052736466687021144
+SVR (RBF kernel),3,carbon_number,1,0.04712048155938586
+SVR (RBF kernel),3,carbon_number,2,0.05689561882335181
+SVR (RBF kernel),3,carbon_number,3,0.06727560759077478
+SVR (RBF kernel),3,carbon_number,4,0.04520044677915158
+SVR (RBF kernel),3,carbon_number,5,0.053979064501910146
+SVR (RBF kernel),3,carbon_number,6,0.05282732291509262
+SVR (RBF kernel),3,carbon_number,7,0.03493696330196516
+SVR (RBF kernel),3,carbon_number,8,0.048661901496883875
+SVR (RBF kernel),3,carbon_number,9,0.037344753648617224
+SVR (RBF kernel),3,PFSA,0,-0.0007299823330889632
+SVR (RBF kernel),3,PFSA,1,-0.00036871981218289385
+SVR (RBF kernel),3,PFSA,2,-0.0010533729709872874
+SVR (RBF kernel),3,PFSA,3,-0.0002852539530933118
+SVR (RBF kernel),3,PFSA,4,-0.0006450200445645704
+SVR (RBF kernel),3,PFSA,5,-0.0005384683546600932
+SVR (RBF kernel),3,PFSA,6,-0.0005023708625345735
+SVR (RBF kernel),3,PFSA,7,-0.0006361761894575491
+SVR (RBF kernel),3,PFSA,8,-0.000770213664335162
+SVR (RBF kernel),3,PFSA,9,-0.000276330036181327
+SVR (RBF kernel),3,mz,0,-0.005453704794357361
+SVR (RBF kernel),3,mz,1,0.0015400618582044334
+SVR (RBF kernel),3,mz,2,-0.007099085218694179
+SVR (RBF kernel),3,mz,3,-0.006975596549407048
+SVR (RBF kernel),3,mz,4,-0.0082275654734969
+SVR (RBF kernel),3,mz,5,-0.01045289111992298
+SVR (RBF kernel),3,mz,6,-0.004730582485756973
+SVR (RBF kernel),3,mz,7,-0.004873029351479263
+SVR (RBF kernel),3,mz,8,-0.0008290850753885914
+SVR (RBF kernel),3,mz,9,-0.003769500620330213
+SVR (RBF kernel),3,feed_pH,0,0.028817901421659964
+SVR (RBF kernel),3,feed_pH,1,0.006474640346215255
+SVR (RBF kernel),3,feed_pH,2,0.014296518964841298
+SVR (RBF kernel),3,feed_pH,3,0.013724853954647731
+SVR (RBF kernel),3,feed_pH,4,0.018058633603250218
+SVR (RBF kernel),3,feed_pH,5,0.015590319142398723
+SVR (RBF kernel),3,feed_pH,6,0.024655095234425772
+SVR (RBF kernel),3,feed_pH,7,0.016755130691985087
+SVR (RBF kernel),3,feed_pH,8,0.008794069039597341
+SVR (RBF kernel),3,feed_pH,9,0.01880223652722257
+SVR (RBF kernel),3,ionic_strength_mM,0,-0.0041128707685341714
+SVR (RBF kernel),3,ionic_strength_mM,1,-0.00870914408849599
+SVR (RBF kernel),3,ionic_strength_mM,2,-0.0046493047423297185
+SVR (RBF kernel),3,ionic_strength_mM,3,-0.002757736810730216
+SVR (RBF kernel),3,ionic_strength_mM,4,-0.0013729653185153845
+SVR (RBF kernel),3,ionic_strength_mM,5,-0.004033610480528971
+SVR (RBF kernel),3,ionic_strength_mM,6,-0.005734661584913869
+SVR (RBF kernel),3,ionic_strength_mM,7,-0.0046278833879613845
+SVR (RBF kernel),3,ionic_strength_mM,8,-0.007410878608116733
+SVR (RBF kernel),3,ionic_strength_mM,9,-0.008196967963828627
+SVR (RBF kernel),3,divalent_cation_mM,0,-0.005568595418519839
+SVR (RBF kernel),3,divalent_cation_mM,1,-0.00783608332284147
+SVR (RBF kernel),3,divalent_cation_mM,2,-0.004723673790088201
+SVR (RBF kernel),3,divalent_cation_mM,3,-0.005319087432222647
+SVR (RBF kernel),3,divalent_cation_mM,4,-0.004123608212254659
+SVR (RBF kernel),3,divalent_cation_mM,5,-0.004862496737232824
+SVR (RBF kernel),3,divalent_cation_mM,6,-0.0059095867267636715
+SVR (RBF kernel),3,divalent_cation_mM,7,-0.005255258392640072
+SVR (RBF kernel),3,divalent_cation_mM,8,-0.0040968484436582076
+SVR (RBF kernel),3,divalent_cation_mM,9,-0.0036425997771497576
+SVR (RBF kernel),3,pressure_bar,0,-0.019118867031088005
+SVR (RBF kernel),3,pressure_bar,1,-0.021356249543608374
+SVR (RBF kernel),3,pressure_bar,2,-0.012632611855419862
+SVR (RBF kernel),3,pressure_bar,3,-0.021850623705201855
+SVR (RBF kernel),3,pressure_bar,4,-0.016142855410879675
+SVR (RBF kernel),3,pressure_bar,5,-0.01931534378122246
+SVR (RBF kernel),3,pressure_bar,6,-0.013142030223403767
+SVR (RBF kernel),3,pressure_bar,7,-0.02052790261708226
+SVR (RBF kernel),3,pressure_bar,8,-0.018577523777661975
+SVR (RBF kernel),3,pressure_bar,9,-0.024294426419460113
+SVR (RBF kernel),3,feed_conc_ug_L,0,0.017075572122526417
+SVR (RBF kernel),3,feed_conc_ug_L,1,0.011897476329013612
+SVR (RBF kernel),3,feed_conc_ug_L,2,0.009731755207118331
+SVR (RBF kernel),3,feed_conc_ug_L,3,0.014264295971661678
+SVR (RBF kernel),3,feed_conc_ug_L,4,0.01349294032823356
+SVR (RBF kernel),3,feed_conc_ug_L,5,0.015903085350253865
+SVR (RBF kernel),3,feed_conc_ug_L,6,0.01026862531851791
+SVR (RBF kernel),3,feed_conc_ug_L,7,0.017989377621512315
+SVR (RBF kernel),3,feed_conc_ug_L,8,0.013709930679033255
+SVR (RBF kernel),3,feed_conc_ug_L,9,0.0068836427789390475
+SVR (RBF kernel),3,DOC_mg_L,0,0.0012615696426158118
+SVR (RBF kernel),3,DOC_mg_L,1,-2.91446242673965e-05
+SVR (RBF kernel),3,DOC_mg_L,2,0.0018206680192960345
+SVR (RBF kernel),3,DOC_mg_L,3,-0.0011781548472084014
+SVR (RBF kernel),3,DOC_mg_L,4,-0.0005152959582568339
+SVR (RBF kernel),3,DOC_mg_L,5,-0.0016202210600398947
+SVR (RBF kernel),3,DOC_mg_L,6,0.002250513189989145
+SVR (RBF kernel),3,DOC_mg_L,7,0.001522519958669033
+SVR (RBF kernel),3,DOC_mg_L,8,-0.00029159720826554825
+SVR (RBF kernel),3,DOC_mg_L,9,-0.00013222081010977327
+SVR (RBF kernel),3,PWP_LMH_bar,0,-0.004640806658670726
+SVR (RBF kernel),3,PWP_LMH_bar,1,0.0013365258419040238
+SVR (RBF kernel),3,PWP_LMH_bar,2,-0.014441802320669161
+SVR (RBF kernel),3,PWP_LMH_bar,3,-0.004632816985485455
+SVR (RBF kernel),3,PWP_LMH_bar,4,-0.011159469400146227
+SVR (RBF kernel),3,PWP_LMH_bar,5,-0.01001087662950495
+SVR (RBF kernel),3,PWP_LMH_bar,6,-0.008531264710990527
+SVR (RBF kernel),3,PWP_LMH_bar,7,-0.009943553509274672
+SVR (RBF kernel),3,PWP_LMH_bar,8,-0.0025595382742116257
+SVR (RBF kernel),3,PWP_LMH_bar,9,-0.0034596225564261784
+SVR (RBF kernel),4,mw,0,0.34367743660962335
+SVR (RBF kernel),4,mw,1,0.4003817280844184
+SVR (RBF kernel),4,mw,2,0.4038344498916562
+SVR (RBF kernel),4,mw,3,0.3519097467925143
+SVR (RBF kernel),4,mw,4,0.38446840354253253
+SVR (RBF kernel),4,mw,5,0.3897633625750765
+SVR (RBF kernel),4,mw,6,0.38430261178090896
+SVR (RBF kernel),4,mw,7,0.37936755822956836
+SVR (RBF kernel),4,mw,8,0.38830625113540385
+SVR (RBF kernel),4,mw,9,0.3841935838171602
+SVR (RBF kernel),4,MW_g_mol,0,0.02465644585037896
+SVR (RBF kernel),4,MW_g_mol,1,0.04573993715999003
+SVR (RBF kernel),4,MW_g_mol,2,0.04402821527426237
+SVR (RBF kernel),4,MW_g_mol,3,0.039558294892457324
+SVR (RBF kernel),4,MW_g_mol,4,0.018399250987051974
+SVR (RBF kernel),4,MW_g_mol,5,0.0056144879811953485
+SVR (RBF kernel),4,MW_g_mol,6,0.028169784820614607
+SVR (RBF kernel),4,MW_g_mol,7,0.014616651951320891
+SVR (RBF kernel),4,MW_g_mol,8,0.02159210963344016
+SVR (RBF kernel),4,MW_g_mol,9,0.03260525546277582
+SVR (RBF kernel),4,carbon_number,0,0.07224188056094916
+SVR (RBF kernel),4,carbon_number,1,0.12266074373118518
+SVR (RBF kernel),4,carbon_number,2,0.11106226891173476
+SVR (RBF kernel),4,carbon_number,3,0.10913339767713204
+SVR (RBF kernel),4,carbon_number,4,0.09798705478697356
+SVR (RBF kernel),4,carbon_number,5,0.09321957803097591
+SVR (RBF kernel),4,carbon_number,6,0.07615845899613827
+SVR (RBF kernel),4,carbon_number,7,0.10566889503718113
+SVR (RBF kernel),4,carbon_number,8,0.1019067122970625
+SVR (RBF kernel),4,carbon_number,9,0.09201925617880902
+SVR (RBF kernel),4,PFSA,0,-0.0036709988220662293
+SVR (RBF kernel),4,PFSA,1,-0.002298055063891913
+SVR (RBF kernel),4,PFSA,2,-0.0021097855328179316
+SVR (RBF kernel),4,PFSA,3,-0.0033553828063426216
+SVR (RBF kernel),4,PFSA,4,-0.0015783257281966057
+SVR (RBF kernel),4,PFSA,5,0.00017738465816397042
+SVR (RBF kernel),4,PFSA,6,-0.0019199424052392944
+SVR (RBF kernel),4,PFSA,7,-0.004475668810471456
+SVR (RBF kernel),4,PFSA,8,-0.002897691445455708
+SVR (RBF kernel),4,PFSA,9,-0.0035427055985188804
+SVR (RBF kernel),4,mz,0,0.011829856739315026
+SVR (RBF kernel),4,mz,1,0.010099887954953979
+SVR (RBF kernel),4,mz,2,0.006970642170623709
+SVR (RBF kernel),4,mz,3,0.005487500411247126
+SVR (RBF kernel),4,mz,4,0.0310624705323177
+SVR (RBF kernel),4,mz,5,0.012734171268691807
+SVR (RBF kernel),4,mz,6,0.03215494170964339
+SVR (RBF kernel),4,mz,7,0.00838987322107676
+SVR (RBF kernel),4,mz,8,0.026092719821220856
+SVR (RBF kernel),4,mz,9,0.023421372560493592
+SVR (RBF kernel),4,feed_pH,0,0.0658753514599475
+SVR (RBF kernel),4,feed_pH,1,0.06366866220794032
+SVR (RBF kernel),4,feed_pH,2,0.07209763718411633
+SVR (RBF kernel),4,feed_pH,3,0.0734497973504129
+SVR (RBF kernel),4,feed_pH,4,0.0705642080738289
+SVR (RBF kernel),4,feed_pH,5,0.06778840770588945
+SVR (RBF kernel),4,feed_pH,6,0.05878177714366495
+SVR (RBF kernel),4,feed_pH,7,0.07696451807948301
+SVR (RBF kernel),4,feed_pH,8,0.06872378537807988
+SVR (RBF kernel),4,feed_pH,9,0.06785573767780295
+SVR (RBF kernel),4,ionic_strength_mM,0,0.02895525078727046
+SVR (RBF kernel),4,ionic_strength_mM,1,0.031003058331891875
+SVR (RBF kernel),4,ionic_strength_mM,2,-0.0051057903995817
+SVR (RBF kernel),4,ionic_strength_mM,3,0.02538464245210159
+SVR (RBF kernel),4,ionic_strength_mM,4,0.03410594764202157
+SVR (RBF kernel),4,ionic_strength_mM,5,0.055224528435187104
+SVR (RBF kernel),4,ionic_strength_mM,6,0.03795076337359915
+SVR (RBF kernel),4,ionic_strength_mM,7,0.03356524421400131
+SVR (RBF kernel),4,ionic_strength_mM,8,0.044212974332825894
+SVR (RBF kernel),4,ionic_strength_mM,9,0.02257340995607071
+SVR (RBF kernel),4,divalent_cation_mM,0,-0.008478107576409544
+SVR (RBF kernel),4,divalent_cation_mM,1,-0.008041657763267152
+SVR (RBF kernel),4,divalent_cation_mM,2,0.0016164014640328572
+SVR (RBF kernel),4,divalent_cation_mM,3,0.015979492452638966
+SVR (RBF kernel),4,divalent_cation_mM,4,-0.01172168580869093
+SVR (RBF kernel),4,divalent_cation_mM,5,0.0087599344897894
+SVR (RBF kernel),4,divalent_cation_mM,6,0.010490021650438774
+SVR (RBF kernel),4,divalent_cation_mM,7,-0.0026820572492046724
+SVR (RBF kernel),4,divalent_cation_mM,8,0.004199145716966002
+SVR (RBF kernel),4,divalent_cation_mM,9,0.0003886087647612113
+SVR (RBF kernel),4,pressure_bar,0,-0.05131425182434046
+SVR (RBF kernel),4,pressure_bar,1,-0.05366696618201949
+SVR (RBF kernel),4,pressure_bar,2,-0.056826667419084265
+SVR (RBF kernel),4,pressure_bar,3,-0.05012540483961747
+SVR (RBF kernel),4,pressure_bar,4,-0.04946046658847625
+SVR (RBF kernel),4,pressure_bar,5,-0.0666445721273593
+SVR (RBF kernel),4,pressure_bar,6,-0.03884443465245113
+SVR (RBF kernel),4,pressure_bar,7,-0.04995555461803969
+SVR (RBF kernel),4,pressure_bar,8,-0.053940022732074544
+SVR (RBF kernel),4,pressure_bar,9,-0.05457653923927186
+SVR (RBF kernel),4,feed_conc_ug_L,0,0.02404245564293117
+SVR (RBF kernel),4,feed_conc_ug_L,1,0.013365145946709678
+SVR (RBF kernel),4,feed_conc_ug_L,2,0.011850319608787019
+SVR (RBF kernel),4,feed_conc_ug_L,3,0.00628104054484957
+SVR (RBF kernel),4,feed_conc_ug_L,4,0.017219733691497208
+SVR (RBF kernel),4,feed_conc_ug_L,5,0.009499520535702799
+SVR (RBF kernel),4,feed_conc_ug_L,6,0.01419196594576655
+SVR (RBF kernel),4,feed_conc_ug_L,7,0.01431012133016396
+SVR (RBF kernel),4,feed_conc_ug_L,8,0.017795142842914724
+SVR (RBF kernel),4,feed_conc_ug_L,9,0.010278322061133882
+SVR (RBF kernel),4,DOC_mg_L,0,-0.014209635659705566
+SVR (RBF kernel),4,DOC_mg_L,1,-0.0181405281710324
+SVR (RBF kernel),4,DOC_mg_L,2,-0.007007341467230366
+SVR (RBF kernel),4,DOC_mg_L,3,-0.013694934180741747
+SVR (RBF kernel),4,DOC_mg_L,4,-0.007952235188888768
+SVR (RBF kernel),4,DOC_mg_L,5,-0.005935634983506022
+SVR (RBF kernel),4,DOC_mg_L,6,-0.01221209409635593
+SVR (RBF kernel),4,DOC_mg_L,7,-0.01391938239199153
+SVR (RBF kernel),4,DOC_mg_L,8,-0.004093872291938139
+SVR (RBF kernel),4,DOC_mg_L,9,-0.010772172848978467
+SVR (RBF kernel),4,PWP_LMH_bar,0,-0.013864071820031354
+SVR (RBF kernel),4,PWP_LMH_bar,1,-0.005398452450540159
+SVR (RBF kernel),4,PWP_LMH_bar,2,-0.002914736939419793
+SVR (RBF kernel),4,PWP_LMH_bar,3,-0.01506368104934519
+SVR (RBF kernel),4,PWP_LMH_bar,4,-0.0017820572997683248
+SVR (RBF kernel),4,PWP_LMH_bar,5,-0.00941248667870398
+SVR (RBF kernel),4,PWP_LMH_bar,6,-0.023106183749046605
+SVR (RBF kernel),4,PWP_LMH_bar,7,-0.006211152708759715
+SVR (RBF kernel),4,PWP_LMH_bar,8,-0.0028963518098455987
+SVR (RBF kernel),4,PWP_LMH_bar,9,-0.013593828423446808

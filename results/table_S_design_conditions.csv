@@ -1,0 +1,106 @@
+model,PFAS,condition,MWCO at median prediction (Da),"80% bound, plug-in (Da)"
+B,PFBA,"pH 5, negative",120,60
+B,PFBA,"pH 6, negative",150,70
+B,PFBA,"pH 7, negative",190,90
+B,PFBA,"pH 8, negative",240,110
+B,PFBA,"pH 9, negative",300,140
+B,PFBA,"pH 7, positive",100,50
+B,PFBA,"pH 7, near neutral",220,100
+B,PFHxA,"pH 5, negative",210,100
+B,PFHxA,"pH 6, negative",260,120
+B,PFHxA,"pH 7, negative",330,160
+B,PFHxA,"pH 8, negative",420,200
+B,PFHxA,"pH 9, negative",530,250
+B,PFHxA,"pH 7, positive",170,80
+B,PFHxA,"pH 7, near neutral",390,190
+B,PFOA,"pH 5, negative",330,160
+B,PFOA,"pH 6, negative",420,200
+B,PFOA,"pH 7, negative",530,250
+B,PFOA,"pH 8, negative",670,320
+B,PFOA,"pH 9, negative",850,400
+B,PFOA,"pH 7, positive",280,130
+B,PFOA,"pH 7, near neutral",620,300
+B,PFBS,"pH 5, negative",150,70
+B,PFBS,"pH 6, negative",200,90
+B,PFBS,"pH 7, negative",250,120
+B,PFBS,"pH 8, negative",310,150
+B,PFBS,"pH 9, negative",400,190
+B,PFBS,"pH 7, positive",130,60
+B,PFBS,"pH 7, near neutral",290,140
+B,PFOS,"pH 5, negative",380,180
+B,PFOS,"pH 6, negative",480,230
+B,PFOS,"pH 7, negative",610,290
+B,PFOS,"pH 8, negative",770,360
+B,PFOS,"pH 9, negative",970,460
+B,PFOS,"pH 7, positive",320,150
+B,PFOS,"pH 7, near neutral",710,340
+A_excl_nominal,PFBA,"pH 5, negative",100,40
+A_excl_nominal,PFBA,"pH 6, negative",130,60
+A_excl_nominal,PFBA,"pH 7, negative",170,70
+A_excl_nominal,PFBA,"pH 8, negative",220,90
+A_excl_nominal,PFBA,"pH 9, negative",280,120
+A_excl_nominal,PFBA,"pH 7, positive",100,40
+A_excl_nominal,PFBA,"pH 7, near neutral",210,90
+A_excl_nominal,PFHxA,"pH 5, negative",190,80
+A_excl_nominal,PFHxA,"pH 6, negative",240,100
+A_excl_nominal,PFHxA,"pH 7, negative",310,130
+A_excl_nominal,PFHxA,"pH 8, negative",400,170
+A_excl_nominal,PFHxA,"pH 9, negative",510,220
+A_excl_nominal,PFHxA,"pH 7, positive",180,80
+A_excl_nominal,PFHxA,"pH 7, near neutral",380,160
+A_excl_nominal,PFOA,"pH 5, negative",310,130
+A_excl_nominal,PFOA,"pH 6, negative",400,170
+A_excl_nominal,PFOA,"pH 7, negative",510,220
+A_excl_nominal,PFOA,"pH 8, negative",660,280
+A_excl_nominal,PFOA,"pH 9, negative",840,360
+A_excl_nominal,PFOA,"pH 7, positive",290,120
+A_excl_nominal,PFOA,"pH 7, near neutral",630,270
+A_excl_nominal,PFBS,"pH 5, negative",140,60
+A_excl_nominal,PFBS,"pH 6, negative",180,80
+A_excl_nominal,PFBS,"pH 7, negative",230,100
+A_excl_nominal,PFBS,"pH 8, negative",290,120
+A_excl_nominal,PFBS,"pH 9, negative",370,160
+A_excl_nominal,PFBS,"pH 7, positive",130,60
+A_excl_nominal,PFBS,"pH 7, near neutral",280,120
+A_excl_nominal,PFOS,"pH 5, negative",360,150
+A_excl_nominal,PFOS,"pH 6, negative",460,200
+A_excl_nominal,PFOS,"pH 7, negative",590,250
+A_excl_nominal,PFOS,"pH 8, negative",760,330
+A_excl_nominal,PFOS,"pH 9, negative",980,420
+A_excl_nominal,PFOS,"pH 7, positive",340,140
+A_excl_nominal,PFOS,"pH 7, near neutral",730,310
+A,PFBA,"pH 5, negative",50,10
+A,PFBA,"pH 6, negative",80,20
+A,PFBA,"pH 7, negative",120,30
+A,PFBA,"pH 8, negative",180,40
+A,PFBA,"pH 9, negative",280,60
+A,PFBA,"pH 7, positive",50,10
+A,PFBA,"pH 7, near neutral",220,50
+A,PFHxA,"pH 5, negative",130,30
+A,PFHxA,"pH 6, negative",190,40
+A,PFHxA,"pH 7, negative",290,70
+A,PFHxA,"pH 8, negative",440,100
+A,PFHxA,"pH 9, negative",660,150
+A,PFHxA,"pH 7, positive",120,30
+A,PFHxA,"pH 7, near neutral",530,120
+A,PFOA,"pH 5, negative",270,60
+A,PFOA,"pH 6, negative",410,100
+A,PFOA,"pH 7, negative",630,150
+A,PFOA,"pH 8, negative",950,220
+A,PFOA,"pH 9, negative","1,400",330
+A,PFOA,"pH 7, positive",260,60
+A,PFOA,"pH 7, near neutral","1,100",270
+A,PFBS,"pH 5, negative",80,20
+A,PFBS,"pH 6, negative",120,30
+A,PFBS,"pH 7, negative",180,40
+A,PFBS,"pH 8, negative",280,60
+A,PFBS,"pH 9, negative",420,100
+A,PFBS,"pH 7, positive",80,20
+A,PFBS,"pH 7, near neutral",330,80
+A,PFOS,"pH 5, negative",350,80
+A,PFOS,"pH 6, negative",540,120
+A,PFOS,"pH 7, negative",820,190
+A,PFOS,"pH 8, negative","1,200",290
+A,PFOS,"pH 9, negative","1,900",430
+A,PFOS,"pH 7, positive",340,80
+A,PFOS,"pH 7, near neutral","1,500",350

@@ -1,0 +1,14 @@
+Factor,Unit,Effect,SE,CI95_lo,CI95_hi,Studies,Records,Basis,Series,Range,Studies_increase,Studies_decrease,Median_study_effect
+"Carbon number (PFCA, PFSA)",per CF2 unit,0.3109407226477984,0.03445695152245258,0.241696886121315,0.38018455917428173,50,1494,"Same membrane and coded conditions, different PFAS",,,,,
+Sulfonate vs carboxylate head (same carbon number),PFSA minus PFCA,0.3143498538962597,0.1476471011249534,0.01764189564163665,0.6110578121508827,50,1494,"Same membrane and coded conditions, different PFAS",,,,,
+Sulfonate vs carboxylate head (same number of perfluorinated carbons),PFSA minus PFCA,0.0034091312484608462,0.14005759848299035,-0.27804715043474626,0.284865412931668,50,1494,"Same membrane and coded conditions, different PFAS",,,,,
+Feed pH,per pH unit,0.30272253218074363,0.028169977556675344,0.24481831402708842,0.36062675033439884,27,822,"Same membrane and PFAS, one factor examined",201.0,2 to 11.3,24.0,3.0,0.22920382955777477
+"Divalent cations (Ca, Mg)",per log10(mM + 1),0.0775178044522872,0.4495317193175497,-0.8393081816775515,0.9943437905821259,32,933,"Same membrane and PFAS, one factor examined",116.0,0 to 100,21.0,11.0,0.8833479670336454
+"Monovalent cations (Na, K)",per log10(mM + 1),-0.01631592144376075,0.1955541423295986,-0.4162690499780934,0.38363720709057186,30,797,"Same membrane and PFAS, one factor examined",107.0,0 to 1000,16.0,14.0,0.17387313151814415
+Ionic strength,per log10(mM + 1),0.02014114719882105,0.19816101087489146,-0.3813711995021134,0.4216534938997555,38,1049,"Same membrane and PFAS, one factor examined",134.0,0 to 1000,21.0,17.0,0.17460935761406443
+DOC or humic acid,per 10 mg/L,0.33600633674728697,0.13855278268708415,0.0478700516456812,0.6241426218488928,22,464,"Same membrane and PFAS, one factor examined",64.0,0 to 50,16.0,6.0,0.5929027150678305
+Membrane charge: near neutral vs negative,class difference,0.4492213713706957,0.15594662914716642,0.14356597824224948,0.7548767644991419,3,42,"Across membranes (mixed model A); few studies, indicative only",,,,,
+Membrane charge: positive vs negative,class difference,-0.6432176979930302,0.12527263977905065,-0.8887520719599695,-0.3976833240260909,2,75,"Across membranes (mixed model A); few studies, indicative only",,,,,
+"Size ratio log10(MW/MWCO), model A",per log10 unit,1.712995389357378,0.15916800696840322,1.4010260956993077,2.0249646830154484,83,2355,"Across membranes (mixed model, random study intercept)",,,,,
+"Size ratio log10(MW/MWCO), model B",per log10 unit,3.1959674032177374,0.2438944715508925,2.717934238977988,3.6740005674574867,36,1301,"Across membranes (mixed model, random study intercept)",,,,,
+"Sulfonate vs carboxylate head (same number of perfluorinated carbons), model B",PFSA minus PFCA,-0.21234487395853766,0.06654667836969214,-0.34277636356313423,-0.08191338435394108,36,1301,"Across membranes (mixed model, random study intercept)",,,,,

@@ -1,0 +1,58 @@
+Model,Term,Estimate,SE,CI95,p
+B,Intercept,1.467,0.189,1.096 to 1.838,9e-15
+B,ratio,3.196,0.244,2.718 to 3.674,3.1e-39
+B,PFSA,-0.078,0.071,-0.216 to 0.061,0.27
+B,carbon_number,0.135,0.014,0.108 to 0.161,4.8e-23
+B,pos,-0.894,0.14,-1.168 to -0.620,1.6e-10
+B,neu,0.223,0.17,-0.110 to 0.555,0.19
+B,pH_c,0.326,0.028,0.271 to 0.381,1.6e-31
+B,pH_miss,0.467,0.141,0.191 to 0.744,0.00092
+B,sigma_u (between-study SD),0.799,,,
+B,sigma_e (residual SD),0.931,,,
+B,sigma_tot,1.227,,,
+B,ICC,0.424,,,
+B,Records,1301.0,,,
+B,Studies,36.0,,,
+A_excl_nominal,Intercept,1.343,0.138,1.073 to 1.613,1.6e-22
+A_excl_nominal,ratio,2.86,0.196,2.476 to 3.245,4.1e-48
+A_excl_nominal,PFSA,-0.048,0.055,-0.155 to 0.059,0.38
+A_excl_nominal,carbon_number,0.14,0.012,0.117 to 0.162,1.2e-33
+A_excl_nominal,pos,-0.702,0.123,-0.943 to -0.461,1.1e-08
+A_excl_nominal,neu,0.26,0.154,-0.042 to 0.562,0.091
+A_excl_nominal,pH_c,0.308,0.02,0.269 to 0.348,4.9e-53
+A_excl_nominal,pH_miss,0.444,0.097,0.254 to 0.634,4.8e-06
+A_excl_nominal,sigma_u (between-study SD),0.867,,,
+A_excl_nominal,sigma_e (residual SD),0.905,,,
+A_excl_nominal,sigma_tot,1.253,,,
+A_excl_nominal,ICC,0.478,,,
+A_excl_nominal,Records,2128.0,,,
+A_excl_nominal,Studies,76.0,,,
+A,Intercept,1.028,0.133,0.767 to 1.290,1.2e-14
+A,ratio,1.713,0.159,1.401 to 2.025,5.2e-27
+A,PFSA,0.056,0.052,-0.046 to 0.158,0.28
+A,carbon_number,0.185,0.01,0.164 to 0.205,1.1e-69
+A,pos,-0.643,0.125,-0.889 to -0.398,2.8e-07
+A,neu,0.449,0.156,0.144 to 0.755,0.004
+A,pH_c,0.31,0.019,0.272 to 0.347,1.9e-58
+A,pH_miss,0.419,0.095,0.233 to 0.605,1e-05
+A,sigma_u (between-study SD),0.904,,,
+A,sigma_e (residual SD),0.924,,,
+A,sigma_tot,1.293,,,
+A,ICC,0.489,,,
+A,Records,2355.0,,,
+A,Studies,83.0,,,
+C,Intercept,1.42,0.163,1.101 to 1.740,2.9e-18
+C,ratio,2.847,0.205,2.445 to 3.248,7e-44
+C,mz,0.001,0.002,-0.003 to 0.005,0.72
+C,pH_c,0.317,0.023,0.272 to 0.362,1.8e-43
+C,logIS,0.096,0.04,0.019 to 0.174,0.015
+C,PFSA,0.055,0.064,-0.071 to 0.181,0.39
+C,carbon_number,0.133,0.012,0.110 to 0.157,3e-28
+C,pos,-0.825,0.213,-1.243 to -0.408,0.00011
+C,neu,0.207,0.17,-0.125 to 0.540,0.22
+C,sigma_u (between-study SD),0.843,,,
+C,sigma_e (residual SD),0.892,,,
+C,sigma_tot,1.227,,,
+C,ICC,0.472,,,
+C,Records,1611.0,,,
+C,Studies,57.0,,,

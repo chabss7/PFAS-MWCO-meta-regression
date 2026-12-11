@@ -1,0 +1,7 @@
+Model,Random 80:20 R2,Random 80:20 MAE (%-points),Study-grouped 5-fold R2,Study-grouped 5-fold MAE (%-points),LOSO R2,LOSO MAE (%-points)
+Ridge (linear),0.44 (0.02),7.50,0.23,8.86,0.27,8.63
+Random forest,0.83 (0.02),3.38,0.23,8.91,0.26,8.70
+XGBoost,0.86 (0.01),3.11,0.23,8.64,0.24,8.52
+SVR (RBF kernel),0.80 (0.01),3.61,0.14,9.18,0.15,9.17
+TabPFN v3.5,0.91 (0.01),2.31,0.26,8.42,0.28,8.29
+No model (median of all records),0,10.00,0,10.00,0,10.00

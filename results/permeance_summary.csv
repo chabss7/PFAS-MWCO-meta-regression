@@ -1,0 +1,17 @@
+item,value,of,r,q25,q75,min,max,p,se,membranes,studies,LR,size_slope_with,size_slope_without,with_permeance_at_least_20,median_permeance,median_permeance_others
+records with permeance,1171.0,1301.0,,,,,,,,,,,,,,,
+studies with permeance,30.0,36.0,,,,,,,,,,,,,,,
+membranes with permeance,91.0,104.0,,,,,,,,,,,,,,,
+"membranes, Commercial",11.0,,0.06703549244783859,,,,,,,,,,,,,,
+"membranes, Laboratory",80.0,,0.0957086287995077,,,,,,,,,,,,,,
+permeance over membranes: median,15.7975,,,10.675,23.55,2.52,112.0,,,,,,,,,,
+"Pearson r, log10 permeance and log10 MWCO",0.12473515128469301,,,,,,,0.23877432223061223,,,,,,,,,
+"Spearman r, permeance and MWCO",0.17538326808082258,,,,,,,0.09634504477819537,,,,,,,,,
+within-study slope of log10 permeance on log10 MWCO,0.4000485942687647,,,,,,,,0.26926066100356927,87.0,26.0,,,,,,
+model B plus log10 permeance: coefficient,0.11577624778744855,,,,,,,,0.21966586341181094,,,0.27814684150507674,3.181462129142687,3.136857556045943,,,
+membranes with PFOA records,84.0,,,,,,,,,,27.0,,,,,,
+"Spearman r, median PFOA rejection and MWCO",-0.26276588750642194,,,,,,,0.015743786676757764,,,,,,,,,
+"Spearman r, median PFOA rejection and permeance",0.10056906800795977,,,,,,,0.3627011334418638,,,,,,,,,
+membranes with median PFOA rejection >= 90%,63.0,,,,,,,,,,,,,,23.0,,
+membranes with median PFOA rejection >= 95%,35.0,,,,,,,,,,,,,,12.0,,
+membranes with MWCO at or below the PFOA design MWCO for 95%,30.0,,,,,,,,,,,,,,,13.743931195,16.2

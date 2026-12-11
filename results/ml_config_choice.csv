@@ -1,0 +1,35 @@
+model,validation,config_index,config,times_chosen
+Ridge (linear),Repeated random 80:20 (10 repeats),0,{'alpha': 1.0},6
+Ridge (linear),Repeated random 80:20 (10 repeats),3,{'alpha': 10.0},4
+Ridge (linear),Study-grouped 5-fold (GroupKFold),5,{'alpha': 1000.0},5
+Ridge (linear),Leave-one-study-out,4,{'alpha': 100.0},1
+Ridge (linear),Leave-one-study-out,5,{'alpha': 1000.0},92
+Random forest,Repeated random 80:20 (10 repeats),1,"{'min_samples_leaf': 1, 'max_features': 1.0}",2
+Random forest,Repeated random 80:20 (10 repeats),4,"{'min_samples_leaf': 1, 'max_features': 0.5}",8
+Random forest,Study-grouped 5-fold (GroupKFold),3,"{'min_samples_leaf': 3, 'max_features': 0.5}",3
+Random forest,Study-grouped 5-fold (GroupKFold),4,"{'min_samples_leaf': 1, 'max_features': 0.5}",2
+Random forest,Leave-one-study-out,3,"{'min_samples_leaf': 3, 'max_features': 0.5}",53
+Random forest,Leave-one-study-out,4,"{'min_samples_leaf': 1, 'max_features': 0.5}",12
+Random forest,Leave-one-study-out,5,"{'min_samples_leaf': 10, 'max_features': 0.5}",28
+XGBoost,Repeated random 80:20 (10 repeats),7,"{'n_estimators': 750, 'learning_rate': 0.02751899949492501, 'max_depth': 6, 'min_child_weight': 4.627526719092902, 'subsample': 0.9451371760023961, 'colsample_bytree': 0.5362945561200279, 'reg_lambda': 1.468578840222081, 'reg_alpha': 0.0021680104655789}",10
+XGBoost,Study-grouped 5-fold (GroupKFold),1,"{'n_estimators': 900, 'learning_rate': 0.022438850601879466, 'max_depth': 6, 'min_child_weight': 1.1738504969171917, 'subsample': 0.5082638177642645, 'colsample_bytree': 0.8879621435201634, 'reg_lambda': 14.919759347481111, 'reg_alpha': 0.2670195766859461}",2
+XGBoost,Study-grouped 5-fold (GroupKFold),3,"{'n_estimators': 800, 'learning_rate': 0.016925177474211666, 'max_depth': 7, 'min_child_weight': 29.27622643007998, 'subsample': 0.7707306101245459, 'colsample_bytree': 0.5798271343224308, 'reg_lambda': 0.294940709693855, 'reg_alpha': 0.0012980119315177804}",1
+XGBoost,Study-grouped 5-fold (GroupKFold),4,"{'n_estimators': 100, 'learning_rate': 0.07455941285332239, 'max_depth': 2, 'min_child_weight': 12.576377568167715, 'subsample': 0.8076925557406269, 'colsample_bytree': 0.6302065325571301, 'reg_lambda': 29.337281168768463, 'reg_alpha': 8.381878382308905}",1
+XGBoost,Study-grouped 5-fold (GroupKFold),7,"{'n_estimators': 750, 'learning_rate': 0.02751899949492501, 'max_depth': 6, 'min_child_weight': 4.627526719092902, 'subsample': 0.9451371760023961, 'colsample_bytree': 0.5362945561200279, 'reg_lambda': 1.468578840222081, 'reg_alpha': 0.0021680104655789}",1
+XGBoost,Leave-one-study-out,0,"{'n_estimators': 400, 'learning_rate': 0.05, 'max_depth': 5, 'min_child_weight': 5.0, 'subsample': 0.8, 'colsample_bytree': 0.8, 'reg_lambda': 1.0, 'reg_alpha': 0.0}",2
+XGBoost,Leave-one-study-out,1,"{'n_estimators': 900, 'learning_rate': 0.022438850601879466, 'max_depth': 6, 'min_child_weight': 1.1738504969171917, 'subsample': 0.5082638177642645, 'colsample_bytree': 0.8879621435201634, 'reg_lambda': 14.919759347481111, 'reg_alpha': 0.2670195766859461}",38
+XGBoost,Leave-one-study-out,3,"{'n_estimators': 800, 'learning_rate': 0.016925177474211666, 'max_depth': 7, 'min_child_weight': 29.27622643007998, 'subsample': 0.7707306101245459, 'colsample_bytree': 0.5798271343224308, 'reg_lambda': 0.294940709693855, 'reg_alpha': 0.0012980119315177804}",23
+XGBoost,Leave-one-study-out,4,"{'n_estimators': 100, 'learning_rate': 0.07455941285332239, 'max_depth': 2, 'min_child_weight': 12.576377568167715, 'subsample': 0.8076925557406269, 'colsample_bytree': 0.6302065325571301, 'reg_lambda': 29.337281168768463, 'reg_alpha': 8.381878382308905}",10
+XGBoost,Leave-one-study-out,5,"{'n_estimators': 450, 'learning_rate': 0.07018867263540794, 'max_depth': 6, 'min_child_weight': 14.779180212868049, 'subsample': 0.6944607119895518, 'colsample_bytree': 0.48105790301344675, 'reg_lambda': 3.226282873489924, 'reg_alpha': 0.1263040538572921}",2
+XGBoost,Leave-one-study-out,6,"{'n_estimators': 450, 'learning_rate': 0.04286337608806726, 'max_depth': 4, 'min_child_weight': 32.449884084642065, 'subsample': 0.9670217579781248, 'colsample_bytree': 0.6146771180254421, 'reg_lambda': 0.9711325752151889, 'reg_alpha': 0.01938552487550625}",7
+XGBoost,Leave-one-study-out,7,"{'n_estimators': 750, 'learning_rate': 0.02751899949492501, 'max_depth': 6, 'min_child_weight': 4.627526719092902, 'subsample': 0.9451371760023961, 'colsample_bytree': 0.5362945561200279, 'reg_lambda': 1.468578840222081, 'reg_alpha': 0.0021680104655789}",11
+SVR (RBF kernel),Repeated random 80:20 (10 repeats),3,"{'C': 26.99237469964844, 'epsilon': 0.06582612236208862, 'gamma': 0.04454316403308544}",4
+SVR (RBF kernel),Repeated random 80:20 (10 repeats),9,"{'C': 74.71868950345238, 'epsilon': 0.2815657862887755, 'gamma': 0.04204172882653718}",6
+SVR (RBF kernel),Study-grouped 5-fold (GroupKFold),1,"{'C': 2.4462933791215273, 'epsilon': 0.7960262559627991, 'gamma': 0.0027069412997418386}",4
+SVR (RBF kernel),Study-grouped 5-fold (GroupKFold),6,"{'C': 1.570290996063589, 'epsilon': 0.018538875781431294, 'gamma': 0.01619343414120345}",1
+SVR (RBF kernel),Leave-one-study-out,1,"{'C': 2.4462933791215273, 'epsilon': 0.7960262559627991, 'gamma': 0.0027069412997418386}",89
+SVR (RBF kernel),Leave-one-study-out,4,"{'C': 0.06165147391190068, 'epsilon': 0.3213854545722012, 'gamma': 0.041155694962153225}",1
+SVR (RBF kernel),Leave-one-study-out,5,"{'C': 0.6129489296763024, 'epsilon': 0.377448241922824, 'gamma': 0.00812053210825192}",3
+TabPFN v3.5,Repeated random 80:20 (10 repeats),0,{},10
+TabPFN v3.5,Study-grouped 5-fold (GroupKFold),0,{},5
+TabPFN v3.5,Leave-one-study-out,0,{},93

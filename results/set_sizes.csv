@@ -1,0 +1,20 @@
+Item,Records (or value),Studies
+Database records,6838,135.0
+"Analysis set (in_analysis_set, NF and UF)",2697,93.0
+Within-membrane set (in_within_membrane_set),3022,101.0
+Model set A,2355,83.0
+Model set A: MWCO range (Da),118 to 1000,
+Model set A: feed pH not a single value (pH_miss = 1),569,33.0
+Model set B,1301,36.0
+Model set B: MWCO range (Da),135 to 930,
+Model set B: feed pH not a single value (pH_miss = 1),417,20.0
+Model set C,1611,57.0
+Model set C: MWCO range (Da),118 to 1000,
+Model set C: feed pH not a single value (pH_miss = 1),0,0.0
+Model set A_excl_nominal,2128,76.0
+Model set A_excl_nominal: MWCO range (Da),118 to 930,
+Model set A_excl_nominal: feed pH not a single value (pH_miss = 1),517,30.0
+Model set A: records with a manufacturer-nominal MWCO,227,8.0
+Analysis set NF / UF records,2584 / 113,
+Analysis set membranes / PFAS,226 / 38,
+Analysis set records with pore size only (no MWCO input),73,9.0

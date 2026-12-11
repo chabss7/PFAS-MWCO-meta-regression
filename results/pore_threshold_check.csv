@@ -1,0 +1,12 @@
+item,records,membranes,studies,share_reaching_90
+records with a reported pore diameter,858,75.0,26,
+"C <= 5, pore diameter below 0.4 nm",28,,5,0.2857142857142857
+"C <= 5, pore diameter at or above 0.4 nm",176,,16,0.2159090909090909
+"C >= 8, pore diameter below 0.4 nm",68,,6,0.9852941176470589
+"C >= 8, pore diameter at or above 0.4 nm",362,,24,0.861878453038674
+PFOA membranes with pore diameter at or above 0.4 nm,38,57.0,22,0.6666666666666666
+"C <= 5, pore diameter below 0.8 nm",169,,15,0.24260355029585798
+"C <= 5, pore diameter at or above 0.8 nm",35,,4,0.14285714285714285
+"C >= 8, pore diameter below 0.8 nm",334,,19,0.9041916167664671
+"C >= 8, pore diameter at or above 0.8 nm",96,,8,0.8020833333333334
+PFOA membranes with pore diameter at or above 0.8 nm,8,15.0,7,0.5333333333333333

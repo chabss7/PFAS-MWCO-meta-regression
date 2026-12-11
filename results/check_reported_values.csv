@@ -1,0 +1,239 @@
+check,reported,computed,status
+3.1 database records,6838.0,6838.0,OK
+3.1 database studies,135.0,135.0,OK
+Descriptive: studies since 2020,107.0,107.0,OK
+Descriptive: records curated in this study,4335.0,4335.0,OK
+S2.2 NF records,4708.0,4708.0,OK
+3.6 ceramic records,33.0,33.0,OK
+3.1 Tomsovic records changed,1731.0,1731.0,OK
+Descriptive: rejection differs > 0.5 pp,225.0,225.0,OK
+3.1 recoded as censored,340.0,340.0,OK
+Descriptive: zeta differs > 1 mV,884.0,884.0,OK
+3.1 MWCO added,2295.0,2295.0,OK
+Descriptive: PFCA records,1279.0,1279.0,OK
+Descriptive: short-chain records,1059.0,1059.0,OK
+3.1 MWCO measured in same study,1517.0,1517.0,OK
+Descriptive: non-anionic records in model B,50.0,50.0,OK
+Descriptive: model B records at feed pH of 3 or below,8.0,8.0,OK
+S8 polyamide separation layers in model B (%),79.0,79.0,OK
+Descriptive: probe not distinguished (%),90.0,90.0,OK
+3.5 ultrapure or model water (%),87.0,87.0,OK
+Table 1 model B records,1301.0,1301.0,OK
+Table 1 model A records,2355.0,2355.0,OK
+Table 1 model C records,1611.0,1611.0,OK
+3.2 size slope model B,3.2,3.2,OK
+3.2 slope bootstrap CI low,2.33,2.33,OK
+3.2 slope bootstrap CI high,4.39,4.39,OK
+3.5 slope model A without nominal,2.86,2.86,OK
+3.5 slope model A,1.71,1.71,OK
+3.2 ICC model B,0.42,0.42,OK
+Table S5 sd_u model B,0.8,0.8,OK
+Table S5 sd_e model B,0.93,0.93,OK
+"3.2 variance share of the electrostatic terms, model B (%)",8.0,8.0,OK
+3.2 chain-length coefficient,0.135,0.135,OK
+3.2 feed pH coefficient,0.33,0.33,OK
+3.2 positive charge coefficient,-0.89,-0.89,OK
+Descriptive: bootstrap resamples with the positive class,622.0,622.0,OK
+3.2 within-membrane carbon number effect,0.31,0.31,OK
+3.2 interaction LR,11.5,11.5,OK
+Table 2 PFBA design MWCO,190.0,190.0,OK
+Table 2 PFOA design MWCO,530.0,530.0,OK
+Table 2 PFOA bootstrap CI low,410.0,410.0,OK
+Table 2 PFOA bootstrap CI high,840.0,840.0,OK
+Table 2 PFOS design MWCO,610.0,610.0,OK
+Table 2 PFDA design MWCO,800.0,800.0,OK
+Table 2 PFOA P(R >= 90%) at MW,0.61,0.61,OK
+3.3 PFOA MWCO at P = 0.8,250.0,250.0,OK
+"3.3 PFOA MWCO at P = 0.8, CI low",190.0,190.0,OK
+"3.3 PFOA MWCO at P = 0.8, CI high",360.0,360.0,OK
+Table S4 PFOA at feed pH 9,850.0,850.0,OK
+3.3 PFOA on positive membrane,280.0,280.0,OK
+3.3 C <= 5 share at MWCO/MW 0.71 to 1.0 (%),32.0,32.0,OK
+3.3 C >= 6 share at MWCO/MW 0.71 to 1.0 (%),72.0,72.0,OK
+3.3 interaction model PFOA,570.0,570.0,OK
+"3.4 PFOA design MWCO, 95%",310.0,310.0,OK
+"3.4 PFOA design MWCO, 95%: CI low",230.0,230.0,OK
+"3.4 PFOA design MWCO, 95%: CI high",430.0,430.0,OK
+"3.4 PFOA design MWCO, 97%",210.0,210.0,OK
+"3.4 PFOA design MWCO, 99%",90.0,90.0,OK
+"Table S3 PFOS design MWCO, 95%",350.0,350.0,OK
+"Table S3 PFOS design MWCO, 97%",240.0,240.0,OK
+"Table S3 PFOS design MWCO, 99%",110.0,110.0,OK
+"Fig. 4 PFOA design MWCO, 98%",160.0,160.0,OK
+"3.4 PFOA design MWCO, 98%: CI low",100.0,100.0,OK
+"3.4 PFOA design MWCO, 98%: CI high",230.0,230.0,OK
+"3.4 PFOA, feed 1,000 ng/L to 100 ng/L",530.0,530.0,OK
+3.4 factor for 95%,1.7,1.7,OK
+3.4 factor for 99%,5.6,5.6,OK
+3.4 factor for 99%: CI high,10.7,10.7,OK
+"3.4 highest target within MWCO range, PFOA (%)",98.4,98.4,OK
+"3.4 highest target within MWCO range, PFBA (%)",93.4,93.4,OK
+"3.4 PFOA, feed 100 ng/L to 4 ng/L",260.0,260.0,OK
+"3.4 PFOA, feed 200 ng/L to 4 ng/L",160.0,160.0,OK
+3.4 change of the design MWCO per pH unit (%),26.0,26.0,OK
+3.4 change per pH unit: CI low (%),8.0,8.0,OK
+3.4 change per pH unit: CI high (%),48.0,48.0,OK
+3.4 feed concentration effect within membrane,0.18,0.18,OK
+3.4 feed concentration effect: CI low,0.02,0.02,OK
+3.4 feed concentration effect: CI high,0.34,0.34,OK
+S6 feed concentration effect: records,901.0,901.0,OK
+3.4 PFOA 90% design MWCO with concentration effect over 3 log units,360.0,360.0,OK
+S3 model B plus feed concentration: coefficient,0.19,0.19,OK
+S7 records with permeance,1171.0,1171.0,OK
+3.4 membranes with permeance,91.0,91.0,OK
+3.4 permeance and MWCO: Pearson r,0.12,0.12,OK
+S7 permeance on MWCO within studies,0.4,0.4,OK
+S7 permeance on MWCO within studies: standard error,0.27,0.27,OK
+S7 permeance coefficient in model B,0.12,0.12,OK
+3.4 membranes with PFOA rejection >= 90%,63.0,63.0,OK
+"3.4 of these, permeance >= 20",23.0,23.0,OK
+3.5 LOSO 95%: observed (%),41.0,41.0,OK
+3.5 LOSO 95%: predicted (%),45.0,45.0,OK
+Table S12 LOSO 80%: calibration slope,1.04,1.04,OK
+3.5 LOSO 95%: calibration slope,0.62,0.62,OK
+"3.5 LOSO 95%: calibration slope, CI low",0.27,0.27,OK
+"3.5 LOSO 95%: calibration slope, CI high",0.98,0.98,OK
+3.5 LOSO 99%: calibration slope,0.51,0.51,OK
+"3.5 LOSO 95%, MWCO <= design: observed (%)",63.0,63.0,OK
+"3.5 LOSO 95%, MWCO <= design: predicted (%)",75.0,75.0,OK
+"3.5 LOSO 99%, MWCO <= design: observed (%)",50.0,50.0,OK
+"3.5 LOSO 90%, P >= 0.8: observed (%)",86.0,86.0,OK
+"3.5 LOSO 90%, P >= 0.8: predicted (%)",92.0,92.0,OK
+"Table S12 LOSO 95%, P >= 0.8: observed (%)",78.0,78.0,OK
+"Table S12 LOSO 99%, P >= 0.8: observed (%)",58.0,58.0,OK
+S4.4 records with rejection >= 99%,194.0,194.0,OK
+"Table S12 Brier score, 99%",0.115,0.115,OK
+3.4 LOSO model A at 1 ug/L or less: records,276.0,276.0,OK
+3.4 LOSO model A at 1 ug/L or less: observed (%),61.0,61.0,OK
+3.4 LOSO model A at 1 ug/L or less: predicted (%),62.0,62.0,OK
+S4.4 LOSO model B at 1 ug/L or less: observed (%),68.0,68.0,OK
+S4.4 LOSO model B at 1 ug/L or less: predicted (%),66.0,66.0,OK
+3.4 LOSO model A above 100 ug/L: observed (%),79.0,79.0,OK
+3.4 LOSO model A above 100 ug/L: predicted (%),56.0,56.0,OK
+3.5 C <= 5 held-out: observed (%),26.0,26.0,OK
+3.5 C <= 5 held-out: predicted (%),41.0,41.0,OK
+3.5 C <= 5 held-out: records,337.0,337.0,OK
+"3.5 C <= 5 held-out: difference, CI low (pp)",-23.0,-23.0,OK
+"3.5 C <= 5 held-out: difference, CI high (pp)",-3.0,-3.0,OK
+"S4.4 within-study residual difference, short minus long",0.04,0.04,OK
+"3.5 C <= 5, laboratory and pH <= 7.5: observed (%)",24.0,24.0,OK
+"3.5 C <= 5, laboratory and pH <= 7.5: predicted (%)",35.0,35.0,OK
+"3.5 C <= 5, laboratory and pH <= 7.5: difference, CI low (pp)",-21.0,-21.0,OK
+"3.5 C <= 5, laboratory and pH <= 7.5: difference, CI high (pp)",4.0,4.0,OK
+"S4.4 C <= 5, laboratory and pH <= 7.5: mean residual",0.0,0.0,OK
+"S4.4 C <= 5, feed pH above 7.5: mean residual",-0.78,-0.78,OK
+"S4.4 C >= 6, commercial: mean residual",-0.67,-0.67,OK
+3.5 short-chain indicator,-0.22,-0.22,OK
+3.5 PFBA design MWCO with indicator,170.0,170.0,OK
+3.5 PFBS design MWCO with indicator,220.0,220.0,OK
+"3.5 LOSO model B, ultrapure water: observed (%)",64.0,64.0,OK
+"3.5 LOSO model B, ultrapure water: predicted (%)",67.0,67.0,OK
+"3.5 LOSO model B, real water: records",223.0,223.0,OK
+"3.5 LOSO model B, real water: studies",9.0,9.0,OK
+"3.5 LOSO model B, real water: observed (%)",57.0,57.0,OK
+"3.5 LOSO model B, real water: predicted (%)",72.0,72.0,OK
+"3.5 LOSO model B, real water: difference, CI low (pp)",-30.0,-30.0,OK
+"3.5 LOSO model B, real water: difference, CI high (pp)",-1.0,-1.0,OK
+3.5 real-water studies with a negative mean residual,9.0,9.0,OK
+"S4.4 LOSO model B, real water: mean residual",-0.62,-0.62,OK
+"3.5 LOSO model B, synthetic background: observed (%)",62.0,62.0,OK
+"3.5 LOSO model B, synthetic background: predicted (%)",53.0,53.0,OK
+S4.4 real water without the study with the lowest mean residual: mean residual,-0.37,-0.37,OK
+"S4.4 real water, laboratory and pH <= 7.5: mean residual",-0.36,-0.36,OK
+"S4.4 LOSO model A, real water: observed (%)",58.0,58.0,OK
+"S4.4 LOSO model A, real water: predicted (%)",69.0,69.0,OK
+3.5 real-water indicator,-0.53,-0.53,OK
+3.5 real-water indicator: standard error,0.12,0.12,OK
+S4.4 real-water indicator with commercial indicator,-0.53,-0.53,OK
+3.5 PFOA design MWCO in real water,390.0,390.0,OK
+3.5 PFOA design MWCO in the other feeds,580.0,580.0,OK
+3.5 PFOA design MWCO in real water: CI low,270.0,270.0,OK
+3.5 PFOA design MWCO in real water: CI high,750.0,750.0,OK
+3.5 PFOA design MWCO in the other feeds: CI low,440.0,440.0,OK
+3.5 PFOA design MWCO in the other feeds: CI high,920.0,920.0,OK
+3.5 bootstrap resamples with a lower design MWCO in real water (%),92.0,92.0,OK
+S4.4 real-water indicator: bootstrap CI low,-0.85,-0.85,OK
+S4.4 real-water indicator: bootstrap CI high,0.5,0.5,OK
+"S4.4 PFOA design MWCO, real water over other feeds",0.68,0.68,OK
+"S4.4 PFOA design MWCO, real water over other feeds: CI low",0.5,0.5,OK
+"S4.4 PFOA design MWCO, real water over other feeds: CI high",1.37,1.37,OK
+S4.4 PFBA design MWCO in real water: CI low,90.0,90.0,OK
+S4.4 PFBA design MWCO in real water: CI high,300.0,300.0,OK
+S4.4 PFOS design MWCO in real water: CI low,290.0,290.0,OK
+S4.4 PFOS design MWCO in real water: CI high,850.0,850.0,OK
+S4.4 PFBA design MWCO in real water,140.0,140.0,OK
+S4.4 PFOS design MWCO in real water,450.0,450.0,OK
+3.5 real water within the same membrane and PFAS,-0.55,-0.55,OK
+3.5 real water within the same membrane and PFAS: standard error,0.16,0.16,OK
+3.5 real water within the same membrane and PFAS: studies,8.0,8.0,OK
+3.5 real water without the study with the lowest mean residual: difference (pp),-7.0,-7.0,OK
+"3.5 real water without that study: difference, CI low (pp)",-16.0,-16.0,OK
+"3.5 real water without that study: difference, CI high (pp)",0.0,0.0,OK
+2.1 approximate values in model B (%),89.0,89.0,OK
+3.5 records left without approximate values,137.0,137.0,OK
+3.5 size slope without approximate values,1.49,1.49,OK
+3.5 size slope without approximate values: standard error,0.99,0.99,OK
+3.5 PFOA design MWCO without approximate values (rounded to 100 Da),1300.0,1300.0,OK
+3.4 NF and RO membranes with permeance,180.0,180.0,OK
+"3.4 rejection on permeance, NF and RO: slope",-1.65,-1.65,OK
+"3.4 rejection on permeance, NF and RO: CI low",-2.59,-2.59,OK
+"3.4 rejection on permeance, NF and RO: CI high",-0.71,-0.71,OK
+"3.4 rejection on permeance, commercial NF: slope",-2.59,-2.59,OK
+"3.4 rejection on permeance, commercial NF: CI low",-4.55,-4.55,OK
+"3.4 rejection on permeance, commercial NF: CI high",-0.63,-0.63,OK
+"3.4 rejection on permeance, laboratory-made NF: slope",0.1,0.1,OK
+"3.4 rejection on permeance, laboratory-made NF: CI low",-0.94,-0.94,OK
+"3.4 rejection on permeance, laboratory-made NF: CI high",1.15,1.15,OK
+"3.4 rejection on permeance, model B: slope",0.28,0.28,OK
+"3.4 rejection on permeance, model B: CI low",-0.64,-0.64,OK
+"3.4 rejection on permeance, model B: CI high",1.2,1.2,OK
+"S7 rejection on permeance, NF: slope",-0.55,-0.55,OK
+"S7 rejection on permeance, NF outside model B: slope",-1.8,-1.8,OK
+"S7 rejection on permeance, NF and RO: within-study slope",-1.68,-1.68,OK
+S5 C >= 8 at pore diameter >= 0.4 nm: reaching 90% (%),86.0,86.0,OK
+S5 C >= 8 at pore diameter >= 0.4 nm: records,362.0,362.0,OK
+3.5 C <= 5 at pore diameter < 0.4 nm: reaching 90% (%),29.0,29.0,OK
+3.5 C <= 5 at pore diameter < 0.4 nm: records,28.0,28.0,OK
+3.5 C >= 8 at pore diameter >= 0.8 nm: reaching 90% (%),80.0,80.0,OK
+S5 C <= 5 at pore diameter < 0.8 nm: reaching 90% (%),24.0,24.0,OK
+S5 PFOA membranes with pore diameter >= 0.4 nm,57.0,57.0,OK
+"S5 of these, median PFOA rejection >= 90%",38.0,38.0,OK
+3.5 model A without study N57: slope,2.55,2.55,OK
+S4.3 commercial indicator,-0.02,-0.02,OK
+"S4.3 commercial indicator, between-study",-0.73,-0.73,OK
+3.5 commercial x ratio interaction,-0.78,-0.78,OK
+"3.5 PFOA, commercial membranes",550.0,550.0,OK
+S4.3 nested model LR,121.6,121.6,OK
+S4.3 nested model slope,2.69,2.69,OK
+S4.3 nested model PFOA,540.0,540.0,OK
+S4.3 nested model PFOA at P = 0.8,230.0,230.0,OK
+S4.3 right-censored chain coefficient,0.163,0.163,OK
+S4.3 right-censored PFOA,550.0,550.0,OK
+S4.3 right-censored PI lower limit (%),42.0,42.0,OK
+Table S6 approximate values excluded: slope,1.49,1.49,OK
+Table S6 model A with censored at lower bounds: slope,1.47,1.47,OK
+Table S6 Bayesian PFOA,530.0,530.0,OK
+"3.5 LOSO model B, MWCO <= design: observed (%)",76.0,76.0,OK
+"3.5 LOSO model B, MWCO <= design: predicted (%)",77.0,77.0,OK
+3.5 LOSO model B Brier score,0.183,0.183,OK
+3.5 LOSO model B calibration slope,0.73,0.73,OK
+Table S7 LOSO model B commercial: observed (%),76.0,76.0,OK
+Table S7 LOSO model C calibration slope,0.94,0.94,OK
+Table S9 LOSO four carbon atoms: observed (%),24.0,24.0,OK
+3.5 TabPFN random-split R2,0.91,0.91,OK
+S5 Ridge random-split R2,0.44,0.44,OK
+S5 random forest LOSO R2,0.26,0.26,OK
+3.5 TabPFN LOSO R2,0.28,0.28,OK
+3.5 SVR LOSO R2,0.15,0.15,OK
+3.5 mixed model A LOSO R2 (same records),0.2,0.2,OK
+S5 random forest MWCO dependence,1.94,1.94,OK
+S5 TabPFN MWCO dependence,1.05,1.05,OK
+3.6 polyelectrolyte x ratio interaction,5.53,5.53,OK
+S4.3 polyelectrolyte interaction without the largest study,4.79,4.79,OK
+S4.3 polyelectrolyte bootstrap CI low,3.5,3.5,OK
+S4.3 polyelectrolyte bootstrap CI high,11.9,11.9,OK
+"3.5 PFOA, polyelectrolyte layers",380.0,380.0,OK
+S4.3 RO included: model A slope,2.19,2.19,OK
+S4.3 RO included: model A without nominal slope,2.79,2.79,OK
+S4.3 RO included: lowest ML LOSO R2,0.1,0.1,OK
+S4.3 RO included: highest ML LOSO R2,0.32,0.32,OK

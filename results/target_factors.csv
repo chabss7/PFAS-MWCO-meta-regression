@@ -1,0 +1,16 @@
+item,PFAS,value,feed_for_4_ngL,lo,hi
+highest target within MWCO range (%),PFBA,93.37221028899026,60.351944983338925,,
+highest target within MWCO range (%),PFPeA,95.56970244505992,90.28738928697314,,
+highest target within MWCO range (%),PFHxA,96.91328235036806,129.58749241210825,,
+highest target within MWCO range (%),HFPO-DA (GenX),97.11306430299021,138.55521631961128,,
+highest target within MWCO range (%),PFHpA,97.78263913697171,180.39463339932584,,
+highest target within MWCO range (%),PFOA,98.36928333918091,245.29092613739863,,
+highest target within MWCO range (%),PFNA,98.77824965975636,327.3991312498684,,
+highest target within MWCO range (%),PFDA,99.07079845455837,430.4771144239646,,
+highest target within MWCO range (%),PFBS,95.42037726077749,87.34343913837509,,
+highest target within MWCO range (%),PFHxS,97.59936976278473,166.62291168339164,,
+highest target within MWCO range (%),PFOS,98.64012478026874,294.144634887197,,
+"factor relative to 90%, target 95%",all,1.7131647550744493,,1.480054883171217,2.0911631572172777
+"factor relative to 90%, target 97%",all,2.512768197513012,,1.9562952080535196,3.5346879200446715
+"factor relative to 90%, target 98%",all,3.3902314675655627,,2.433159736177413,5.328472275885539
+"factor relative to 90%, target 99%",all,5.627140712452349,,3.519178803993584,10.669916078435891

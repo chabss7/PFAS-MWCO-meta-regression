@@ -1,0 +1,2 @@
+validation,share_above_q05,share_above_q10,share_above_q20,share_above_q50,n_q20_ge_90,share_reaching_90_if_q20_ge_90
+Leave-one-study-out,0.9377339231030963,0.8952024498128616,0.8019734603606669,0.5294317795168425,868,0.8836405529953917

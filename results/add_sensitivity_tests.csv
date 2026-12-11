@@ -1,0 +1,10 @@
+analysis,term,estimate,se,note,lo,hi
+Commercial-membrane indicator,com,-0.018558428513902554,0.1430692454637964,"357 commercial records from 5 studies; mixed studies: N08, T62",,
+Commercial-membrane indicator without the mixed studies (between-study contrast),com,-0.7327844028390833,0.5013937576693533,"1052 records, 34 studies",,
+Commercial x size ratio interaction,ratio:com,-0.7765205926407215,0.32288439990896134,,,
+Polyelectrolyte x size ratio interaction,ratio:PE,5.533245356413958,0.5718143255131869,208 records from 6 studies; MWCO 221 to 357 Da,,
+Polyelectrolyte x size ratio interaction without study T62,ratio:PE,4.792854220430901,1.3041223867340956,study T62 contributed 168 records,,
+"Polyelectrolyte x size ratio interaction, cluster bootstrap (300 resamples)",ratio:PE,5.26701479607457,,valid resamples 299; positive in 99%,3.520305173890273,11.90825598252061
+Rejections at 99.5% treated as right-censored,carbon_number,0.16299806710872242,,"111 records from 11 studies at the limit; 60 iterations, mean of the last 40",,
+Random intercepts for study and membrane within study versus study only (ML),LR,121.59035459223378,,p = 2.8e-28; AIC 3498 versus 3617; membrane SD 0.41,,
+Size ratio x carbon number interaction versus main model (ML),LR,11.505857647698576,,p = 6.9e-04; AIC 3608 versus 3617,,
