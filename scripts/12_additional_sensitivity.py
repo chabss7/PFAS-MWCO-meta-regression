@@ -1,4 +1,4 @@
-"""Step 12: additional sensitivity analyses of model B reported in Sections 3.3 to 3.5 and S4.3 and in Table S6.
+"""Step 12: additional sensitivity analyses of model B reported in Sections 3.3 to 3.6 and S4.3 and in Table S6.
 
   * Commercial membranes: indicator for commercial membranes added to model B; the same indicator estimated without
     the two studies that tested both commercial and laboratory-made membranes (between-study contrast only); and an

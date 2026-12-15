@@ -1,22 +1,22 @@
 check,reported,computed,status
-3.1 database records,6838.0,6838.0,OK
-3.1 database studies,135.0,135.0,OK
+2.1 database records,6838.0,6838.0,OK
+2.1 database studies,135.0,135.0,OK
 Descriptive: studies since 2020,107.0,107.0,OK
-Descriptive: records curated in this study,4335.0,4335.0,OK
+S2.2 records curated in this study,4335.0,4335.0,OK
 S2.2 NF records,4708.0,4708.0,OK
 3.6 ceramic records,33.0,33.0,OK
 3.1 Tomsovic records changed,1731.0,1731.0,OK
-Descriptive: rejection differs > 0.5 pp,225.0,225.0,OK
+3.1 rejection differs > 0.5 pp,225.0,225.0,OK
 3.1 recoded as censored,340.0,340.0,OK
-Descriptive: zeta differs > 1 mV,884.0,884.0,OK
+3.1 zeta differs > 1 mV,884.0,884.0,OK
 3.1 MWCO added,2295.0,2295.0,OK
-Descriptive: PFCA records,1279.0,1279.0,OK
-Descriptive: short-chain records,1059.0,1059.0,OK
+S2.2 PFCA records,1279.0,1279.0,OK
+S2.2 short-chain records,1059.0,1059.0,OK
 3.1 MWCO measured in same study,1517.0,1517.0,OK
-Descriptive: non-anionic records in model B,50.0,50.0,OK
-Descriptive: model B records at feed pH of 3 or below,8.0,8.0,OK
+S2.2 non-anionic records in model B,50.0,50.0,OK
+S2.2 model B records at feed pH of 3 or below,8.0,8.0,OK
 S8 polyamide separation layers in model B (%),79.0,79.0,OK
-Descriptive: probe not distinguished (%),90.0,90.0,OK
+S2.2 probe not distinguished (%),90.0,90.0,OK
 3.5 ultrapure or model water (%),87.0,87.0,OK
 Table 1 model B records,1301.0,1301.0,OK
 Table 1 model A records,2355.0,2355.0,OK
@@ -33,7 +33,7 @@ Table S5 sd_e model B,0.93,0.93,OK
 3.2 chain-length coefficient,0.135,0.135,OK
 3.2 feed pH coefficient,0.33,0.33,OK
 3.2 positive charge coefficient,-0.89,-0.89,OK
-Descriptive: bootstrap resamples with the positive class,622.0,622.0,OK
+S2.2 bootstrap resamples with the positive class,622.0,622.0,OK
 3.2 within-membrane carbon number effect,0.31,0.31,OK
 3.2 interaction LR,11.5,11.5,OK
 Table 2 PFBA design MWCO,190.0,190.0,OK
@@ -62,7 +62,7 @@ Table S4 PFOA at feed pH 9,850.0,850.0,OK
 "Fig. 4 PFOA design MWCO, 98%",160.0,160.0,OK
 "3.4 PFOA design MWCO, 98%: CI low",100.0,100.0,OK
 "3.4 PFOA design MWCO, 98%: CI high",230.0,230.0,OK
-"3.4 PFOA, feed 1,000 ng/L to 100 ng/L",530.0,530.0,OK
+"Fig. 4b PFOA, feed 1,000 ng/L to 100 ng/L",530.0,530.0,OK
 3.4 factor for 95%,1.7,1.7,OK
 3.4 factor for 99%,5.6,5.6,OK
 3.4 factor for 99%: CI high,10.7,10.7,OK
@@ -122,7 +122,8 @@ S4.4 LOSO model B at 1 ug/L or less: predicted (%),66.0,66.0,OK
 "3.5 C <= 5, laboratory and pH <= 7.5: difference, CI high (pp)",4.0,4.0,OK
 "S4.4 C <= 5, laboratory and pH <= 7.5: mean residual",0.0,0.0,OK
 "S4.4 C <= 5, feed pH above 7.5: mean residual",-0.78,-0.78,OK
-"S4.4 C >= 6, commercial: mean residual",-0.67,-0.67,OK
+"3.5 C >= 6, feed pH above 7.5: mean residual",-0.76,-0.76,OK
+"3.5 C >= 6, commercial: mean residual",-0.67,-0.67,OK
 3.5 short-chain indicator,-0.22,-0.22,OK
 3.5 PFBA design MWCO with indicator,170.0,170.0,OK
 3.5 PFBS design MWCO with indicator,220.0,220.0,OK
@@ -205,8 +206,8 @@ S4.3 commercial indicator,-0.02,-0.02,OK
 "3.5 PFOA, commercial membranes",550.0,550.0,OK
 S4.3 nested model LR,121.6,121.6,OK
 S4.3 nested model slope,2.69,2.69,OK
-S4.3 nested model PFOA,540.0,540.0,OK
-S4.3 nested model PFOA at P = 0.8,230.0,230.0,OK
+Table S6 nested model PFOA,540.0,540.0,OK
+S3 nested model PFOA at P = 0.8,230.0,230.0,OK
 S4.3 right-censored chain coefficient,0.163,0.163,OK
 S4.3 right-censored PFOA,550.0,550.0,OK
 S4.3 right-censored PI lower limit (%),42.0,42.0,OK
@@ -226,12 +227,12 @@ S5 random forest LOSO R2,0.26,0.26,OK
 3.5 TabPFN LOSO R2,0.28,0.28,OK
 3.5 SVR LOSO R2,0.15,0.15,OK
 3.5 mixed model A LOSO R2 (same records),0.2,0.2,OK
-S5 random forest MWCO dependence,1.94,1.94,OK
-S5 TabPFN MWCO dependence,1.05,1.05,OK
-3.6 polyelectrolyte x ratio interaction,5.53,5.53,OK
+Table S10 random forest MWCO dependence,1.94,1.94,OK
+Table S10 TabPFN MWCO dependence,1.05,1.05,OK
+S4.3 polyelectrolyte x ratio interaction,5.53,5.53,OK
 S4.3 polyelectrolyte interaction without the largest study,4.79,4.79,OK
-S4.3 polyelectrolyte bootstrap CI low,3.5,3.5,OK
-S4.3 polyelectrolyte bootstrap CI high,11.9,11.9,OK
+3.6 polyelectrolyte bootstrap CI low,3.5,3.5,OK
+3.6 polyelectrolyte bootstrap CI high,11.9,11.9,OK
 "3.5 PFOA, polyelectrolyte layers",380.0,380.0,OK
 S4.3 RO included: model A slope,2.19,2.19,OK
 S4.3 RO included: model A without nominal slope,2.79,2.79,OK
